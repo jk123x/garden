@@ -29,7 +29,7 @@ photos:
 notes: "VARIETY CONFIRMED Aug 2026: Acacia leprosa 'Scarlet Blaze' — the red flowers settle it (the only red-flowered wattle in cultivation; famous Melbourne chance find, floral emblem candidate stuff). Jay loves this tree. What the ID means: naturally semi-weeping with a flexible leader — a slumped, willowy posture is partly just what it does, wind assist or not. It is also SHORT-LIVED: 7-15 years is the realistic span, so enjoy it hard and take cuttings/succession seriously in a few years. Managing the slump: do NOT try to winch it upright (snaps roots on an established tree); instead use the October post-flowering prune to lighten the heavy side and reduce sail so the lean stops progressing. Old stakes sit against the trunk — check any remaining ties aren't girdling and cut them off if the tree is self-supporting at the base. Watch-fors on an aging leprosa: borer holes/gum or sawdust frass on the trunk, and sudden branch dieback — either one is worth a photo. Low phosphorus feeds only."
 log:
   - date: "2026-11-12"
-    entry: "Jay sent two through-the-window shots (IMG_4387/4388) two weeks after the prune, asking if it needs water. Verdict: no. Foliage is bright green, flat and glossy, the droop is the weeping habit, and the thin dangling strings are seed pods from the spring flowering. About 35mm fell in the previous fortnight and zone 1 is running every 3 days. Small orange points on some leaf tips, uniform and not spreading: cosmetic. Nothing to do; the 10 Dec regrowth check stands."
+    entry: "Jay sent two through-the-window shots (IMG_4387/4388) two weeks after the prune, asking if it needs water, and pointed out a lot of brown tips and yellowing leaves. Zoomed in he is right: a 3-5mm brown tip on a good share of the leaves on the window arm, blades green behind it, plus a scatter of lime-yellow older leaves. Read: not thirst (about 35mm in the previous fortnight, zone 1 every 3 days). Most likely exposure after losing half the canopy (leaves that grew in shade now in full sun and against hot glass, 28 degrees on 10 Nov) plus normal old-leaf shedding while it carries seed pods. The 9 Nov PowerFeed can may have added a little tip burn. No extra water, no feed. Recheck row set for 26 Nov."
     category: general
   - date: "2026-11-09"
     entry: "Given one can of PowerFeed at 2ml/L (Jay, not the plan: natives get Osmocote Native only). One liquid dose on an acacia is not a problem, it fixes its own nitrogen and is far less phosphorus-sensitive than the banksia. Adjustment: no more feed of any kind this season, the 2027 Osmocote Native round stands. Eco-Seaweed is the only thing to pour on it from here."
@@ -68,6 +68,11 @@ tasks:
     task: "Prune after flowering (secateurs, scissors on thin tips). A quarter of the canopy at most, never more: whips above the neighbour's gutter line back to a green side shoot, anything resting on the westringia lifted 30-50cm clear, tips touching the window back to a green side shoot. Every cut just above green, wattles don't reshoot from bare wood. Nothing at or below the Z-kink, leave the lean alone"
     category: prune
     completed: "2026-10"
+  - months:
+      - 11
+    day: 26
+    task: "Brown-tip recheck on the window arm: look at the same leaves from inside. Brown still only on the last few mm and new shoots showing = fine, nothing to do. Brown now a third of the way down the leaf, or one whole arm gone yellow = send a photo before doing anything. Do not water it"
+    category: general
   - months:
       - 12
     day: 10
