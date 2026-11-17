@@ -28,6 +28,9 @@ photos:
     caption: April 2026 assessment
 notes: "VARIETY CONFIRMED Aug 2026: Acacia leprosa 'Scarlet Blaze' — the red flowers settle it (the only red-flowered wattle in cultivation; famous Melbourne chance find, floral emblem candidate stuff). Jay loves this tree. What the ID means: naturally semi-weeping with a flexible leader — a slumped, willowy posture is partly just what it does, wind assist or not. It is also SHORT-LIVED: 7-15 years is the realistic span, so enjoy it hard and take cuttings/succession seriously in a few years. Managing the slump: do NOT try to winch it upright (snaps roots on an established tree); instead use the October post-flowering prune to lighten the heavy side and reduce sail so the lean stops progressing. Old stakes sit against the trunk — check any remaining ties aren't girdling and cut them off if the tree is self-supporting at the base. Watch-fors on an aging leprosa: borer holes/gum or sawdust frass on the trunk, and sudden branch dieback — either one is worth a photo. Low phosphorus feeds only."
 log:
+  - date: "2026-11-17"
+    entry: "Irrigation switched off again after the single 13 Nov run (Jay). The tree is on rain alone, and the front beds have read dry under rain before, so the 19 Nov recheck row now carries a water trigger: under 10mm in the previous week = one can."
+    category: general
   - date: "2026-11-13"
     entry: "Zone 1 ran on schedule (Jay, 14 Nov: irrigation is fine). First irrigation the tree has had in about a month; every 3 days from here."
     category: water
@@ -74,7 +77,7 @@ tasks:
   - months:
       - 11
     day: 19
-    task: "Brown-tip recheck, whole tree: look at the same leaves from the window and at the cut ends up top. Brown still only the last few mm and new shoots showing behind the cuts = holding, nothing to do. Brown now a third of the way down the leaves, leaves dropping in numbers, or one whole arm browning = send a photo before doing anything. Zone 1 covers the water, do not feed it"
+    task: "Brown-tip recheck, whole tree: look at the same leaves from the window and at the cut ends up top. Brown still only the last few mm and new shoots showing behind the cuts = holding, nothing to do. Brown now a third of the way down the leaves, leaves dropping in numbers, or one whole arm browning = send a photo before doing anything. Irrigation is off: if the week before brought under 10mm of rain (weather strip on the dashboard), give it one slow can of plain water at the base. Do not feed it"
     category: general
   - months:
       - 12
