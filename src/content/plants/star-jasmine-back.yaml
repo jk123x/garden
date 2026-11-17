@@ -3,10 +3,13 @@ type: climber
 location: Back (north) fence
 zones:
   - 4
-health: "11 Nov 2026: the mature section behind the table is a solid wall in full flower under the passionfruit cap (IMG_4346, IMG_4353). The studio run past the raised beds is a thin one-leader espalier, flowering along every wire, with the wires above the fence line mostly bare (IMG_4363-4365). That is the expected look after the one-leader thinning; the fill comes December to February."
+health: "17 Nov 2026 (IMG_4422-4424): the whole back wall is now a one-stem-per-wire espalier in flower, pruned from the solid wall it was. Passionfruit owns the top wire and the cap above the fence, jasmine every wire below. Thin by design right now; side shoots off each row fill it over summer. Top wires above the fence on the studio run still mostly bare."
 healthStatus: healthy
 lastAssessed: 2026-11
 log:
+  - date: "2026-11-17"
+    entry: "Whole back wall pruned (Jay, IMG_4422-4424): the dense wall behind the table is now a clean espalier, one jasmine stem per wire, flowering along every row. Rows are split with the passionfruit: the vine keeps the top wire and everything above the fence as its cap, the jasmine has every wire below (my read of the photos, Jay did the split). The passionfruit's bare rope stems still climb through the middle of the jasmine face to reach the cap, which is fine. Bee-hotel panel and the studio run past the raised beds done the same way. Done mid-flowering, so some flower went in the bin; no harm to the plant. Expect a shoot from most leaf joints along each row over the next weeks, that is the fill."
+    category: prune
   - date: "2026-11-11"
     entry: "Jay confirmed the bee-hotel panel behind the table and the stretch round to the frangipani corner (IMG_4345, IMG_4361) are part of this back run. Flowering on every wire, one leader per wire, top wire thin. Nothing needed, because the monthly cohort-ties row covers it."
     category: general
@@ -61,8 +64,14 @@ log:
   - date: "2026-07-21"
     entry: Tie removal pass started — roughly 25% of unnecessary ties removed across the jasmine sections.
     category: general
-image: /images/winter-2026/IMG_2285.jpg
+image: /images/spring-2026/IMG_4422.jpg
 photos:
+  - src: /images/spring-2026/IMG_4422.jpg
+    caption: "17 Nov 2026: the wall behind the table after the full prune. Passionfruit holds the top, jasmine one stem per wire below"
+  - src: /images/spring-2026/IMG_4423.jpg
+    caption: "17 Nov 2026: bee-hotel panel after the prune"
+  - src: /images/spring-2026/IMG_4424.jpg
+    caption: "17 Nov 2026: studio run past the raised beds after the prune"
   - src: /images/spring-2026/IMG_4345.jpg
     caption: "The bee-hotel panel behind the table (11 Nov 2026)"
   - src: /images/spring-2026/IMG_4361.jpg
