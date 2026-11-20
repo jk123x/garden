@@ -5,6 +5,8 @@ location: Library
 health: "Good: full, trailing and flowering in the red pot (Nov 2026). Centre slightly bare."
 healthStatus: good
 lastAssessed: 2026-11
+urgency: week
+nextAction: "Tidy the string of turtles (scissors): 1) snip every spent flower spike at its base; 2) cut any yellow, see-through or mushy strand back to firm patterned leaves; 3) shorten the longest stragglers by a third; 4) lay the healthy offcuts flat on the bare soil in the middle, leaves up, pressed in. Don't water over the top afterwards, stand the pot in a saucer of water instead, because wet leaves sitting on the soil are what turn to mush."
 image: /images/plants/IMG_0937.jpg
 photos:
   - src: /images/plants/IMG_4437.jpg
