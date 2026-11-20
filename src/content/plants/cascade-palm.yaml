@@ -5,7 +5,7 @@ location: Library
 health: "Spider mites back 20 Nov 2026: silvered fronds, dark flecks, webbing between fronds. Eco-oil program running (three sprays a week apart)."
 healthStatus: struggling
 lastAssessed: 2026-11
-nextAction: "Spray the cascade palm (purple pot) and the small bleached palm behind the money plant with eco-oil: 1) carry both out of the group, onto the deck in shade or a towel; 2) cut the small palm's white fronds off at the base; 3) wet every frond top and underside until it drips, stems too; 4) stand them back at least an arm's length from every other plant. Don't let the oil touch the ferns. There is webbing between the fronds, so the mites are breeding."
+nextAction: "Cut the old fronds off both library palms (purple pot and the small one behind the money plant): 1) carry both outside; 2) on each stem keep the unopened spear and the newest two fronds, cut every other frond off at its base; 3) bag the fronds and put them straight in the outside bin; 4) spray eco-oil over everything that is left, tops, undersides and stems; 5) stand them back an arm's length from every other plant. Don't cut a stem or a spear, a palm stem never reshoots. The mites live on the old fronds, so most of them leave with the bag."
 urgency: today
 image: /images/plants/IMG_4446.jpg
 photos:
@@ -15,6 +15,9 @@ photos:
     caption: "Library group, cascade palm in the purple pot (20 Nov 2026)"
 notes: "Chamaedorea cataractarum. Added to the catalogue Aug 2026 when Jay reported spider mites on it (raised by Jay — not a cataloguing reopen). Spider mites love exactly this plant in exactly these conditions: warm dry indoor air, winter heating season. Long-term prevention = humidity (pebble tray, occasional shower) and a glance at frond undersides for pale stippling whenever watering. Mite signs: fine speckled bronzing/silvering on fronds, webbing at frond tips and where leaflets meet the stem. Watering: evenly moist Oct-Mar (weekly-ish), top 3cm dry between drinks Apr-Sept."
 log:
+  - date: "2026-11-20"
+    entry: "Plan changed same day at Jay's suggestion (over the mite fight, both palms have new growth): cut the old fronds off, keep the spear plus the newest two fronds per stem, bin the rest, then eco-oil what is left. Follow-up sprays 27 Nov and 4 Dec stay."
+    category: general
   - date: "2026-11-20"
     entry: "Photo check (IMG_4446): spider mites are back. Fronds silvered grey-green with dark flecks and visible webbing between them. The small palm at the back of the same group is worse (fronds bleached white and pink). Eco-oil is the escalation written on this card; three sprays a week apart are scheduled. Whole library group was standing pot to pot, fronds interleaved."
     category: general
