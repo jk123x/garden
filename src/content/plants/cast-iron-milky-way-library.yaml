@@ -2,10 +2,13 @@ name: Cast Iron Plant (Milky Way)
 type: perennial
 indoor: true
 location: Library
-health: OK — good leaf density, some outer leaves bronzing at edges
-healthStatus: monitor
-lastAssessed: 2026-04
+health: "Good: dense, outgrowing its bowl (Nov 2026). One older leaf yellowing."
+healthStatus: good
+lastAssessed: 2026-11
 image: /images/plants/IMG_0944.jpg
+photos:
+  - src: /images/plants/IMG_4446.jpg
+    caption: "On the stand, spilling well past its bowl (20 Nov 2026)"
 notes: "Aspidistra elatior 'Milky Way'. The white speckles are normal — not yellowing. A couple of outer leaves show bronze edges which may indicate over-watering or mineral buildup. Flush soil in autumn and hold off feed. Watering: let it dry well between drinks; bronze leaf edges = too wet or salts."
 tasks:
   - months:
@@ -13,6 +16,9 @@ tasks:
     task: "Flush the pot: stand it in the shower and run lukewarm water through until three pots' worth has drained out the bottom. Washes out the fertiliser salts behind the bronze leaf edges. Then no feed until September"
     category: water
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4446): dense and healthy, far wider than its bowl on the stand. One older leaf yellowing with a brown edge. Repot candidate if Jay wants one (pot-bound, the opposite of the struggling cast irons)."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 6 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

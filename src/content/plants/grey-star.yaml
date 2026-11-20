@@ -2,10 +2,13 @@ name: Grey Star
 type: perennial
 indoor: true
 location: Library
-health: Stressed — severe leaf curl, brown edges, humidity critical
-healthStatus: struggling
-lastAssessed: 2026-04
+health: "Good: tall, leaves flat and open, no curl (Nov 2026)."
+healthStatus: good
+lastAssessed: 2026-11
 image: /images/plants/IMG_0934.jpg
+photos:
+  - src: /images/plants/IMG_4445.jpg
+    caption: "Big, flat open leaves, no curl (20 Nov 2026)"
 notes: "Ctenanthe setosa 'Grey Star'. Leaves curling inward as a drought/dry-air response. Purple undersides are normal. Keep away from any heating or air vents — dry air is the enemy. Watering and air: never let it fully dry, bottom-water weekly in winter. Dry air curls the leaves; keep it away from vents, pebble tray or a stint in the bathroom if edges crisp."
 tasks:
   - months:
@@ -16,6 +19,9 @@ tasks:
     task: "Mite and crisp check: leaf undersides for fine speckling or webbing (shower blast if found) and leaf edges for crisping (move it to the bathroom for a fortnight if so). Summer dry air is when this plant suffers"
     category: general
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4445): transformed since April. Tall, leaves open and flat, no curl or crisp edges. Leave it exactly where it is."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 9 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

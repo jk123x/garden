@@ -4,11 +4,17 @@ indoor: true
 location: Indoor (hanging)
 health: Healthy — thin pendulous stems, good fresh growth from the centre
 healthStatus: healthy
-lastAssessed: 2026-04
+lastAssessed: 2026-11
 image: /images/plants/IMG_0968.jpg
+photos:
+  - src: /images/plants/IMG_4442.jpg
+    caption: "New white pot, hanging in the wall corner (20 Nov 2026)"
 notes: "Likely Rhipsalis baccifera (Mistletoe Cactus) — thin needle-like green stems in a pale yellow rounded pot, suspended in a white macramé hanger. ID not fully confirmed; could also be a fine-stemmed Rhipsalis variety like R. cassutha. Update slug/name once identified. Watering: epiphyte, dries between drinks. Top cm dry in summer, every 3-4 weeks in winter."
 tasks: []
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4442): now in a white dimpled hanging pot in a wall corner. Small but dark green and dense. Dim spot, so expect slow growth. Nothing needed."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 5 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

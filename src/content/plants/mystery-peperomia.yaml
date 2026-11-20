@@ -2,13 +2,19 @@ name: Mystery Peperomia
 type: perennial
 indoor: true
 location: Library
-health: Recovering well — cluster of fresh new leaves emerging
-healthStatus: establishing
-lastAssessed: 2026-04
+health: "Good: full clump, flowering (Nov 2026). Leaves on the pale side from the bright sill."
+healthStatus: good
+lastAssessed: 2026-11
 image: /images/plants/IMG_0962.jpg
+photos:
+  - src: /images/plants/IMG_4439.jpg
+    caption: "From one tuft in April to this: red stems and tall flower spikes (20 Nov 2026)"
 notes: "Possibly a Peperomia variety. Was down to almost nothing; now producing a healthy cluster of glossy new leaves. Keep the momentum — water sparingly, avoid stem rot. Watering: sparingly, bottom-water, soil well dried between drinks. Stem rot is how peperomias die."
 tasks: []
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4439): huge recovery since April, a full clump with red stems throwing tall leafy flower spikes. Leaves lime rather than deep green (same bright sill as the money plant). Pot is already big for it: no repot."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 5 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

@@ -2,17 +2,22 @@ name: Rhipsalis Neves-Armondii
 type: succulent
 indoor: true
 location: Study (windowsill)
-health: "Thriving — full lush cascade. Aug 2026 photo: stems plump, deep even green, well hydrated. Heavy aerial-root production along the stems — normal epiphyte behaviour, possibly hinting at dry air; harmless."
-healthStatus: healthy
-lastAssessed: 2026-08
+health: "Thinner and paler than August (Nov 2026): bald crown, yellow-green strands, heavy aerial roots. Wants fresh mix."
+healthStatus: monitor
+lastAssessed: 2026-11
 image: /images/plants/rhipsalis-study-aug-2026.jpg
 photos:
+  - src: /images/plants/IMG_4441.jpg
+    caption: "Hanging in the window: thinner and paler than August, bald on top (20 Nov 2026)"
   - src: /images/plants/rhipsalis-study-aug-2026.jpg
     caption: On the study windowsill — plump green stems, aerial roots everywhere (23 Aug 2026)
   - src: /images/plants/IMG_0964.jpg
     caption: April 2026 assessment
 notes: "Epiphytic cactus. Dense trailing pencil-thin stems, white swirl pot. Location corrected Aug 2026: study windowsill (was filed as library — good news given the library pest cluster). The pale wiry threads along stems are aerial roots — normal for the species, NOT spider mite webbing (webbing = silk sheets spanning between stems + stippled foliage); snip for looks or leave. Brown papery stem tips = old growth points, cosmetic. Watering: dries between drinks. Top cm dry in summer, every 3-4 weeks in winter."
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4441): thinner and yellower than the August photo, crown bald so every strand hangs from the rim, heavy aerial roots, some buds. Read: tired old mix plus stronger spring sun in the window. Top repot candidate."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 4 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

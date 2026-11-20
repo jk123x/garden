@@ -4,6 +4,15 @@ indoor: true
 location: All rooms
 healthStatus: good
 lastAssessed: 2026-10
+photos:
+  - src: /images/plants/IMG_4443.jpg
+    caption: "Library group under the window (20 Nov 2026)"
+  - src: /images/plants/IMG_4444.jpg
+    caption: "Library group, close (20 Nov 2026)"
+  - src: /images/plants/IMG_4445.jpg
+    caption: "Library group, left side (20 Nov 2026)"
+  - src: /images/plants/IMG_4446.jpg
+    caption: "Library group, right side (20 Nov 2026)"
 notes: "Tracking entry, not a plant: the jobs every indoor plant shares, so they sit on ONE row instead of 23 copies. Rooms: Library (the pest hotspot, keep plants spaced apart), Study, Bathroom, Playroom, Front entrance. Products: PowerFeed PRO Series Tomatoes & Vegetables (the only indoor liquid feed; full rate 2ml/L, we use half), yellow sticky traps for fungus gnats, isopropyl alcohol on a cotton bud for scale. Rules: never oils on ferns; water by finger test, never by calendar; cold wet soil in winter is what kills indoor plants in Melbourne. Weekly scale fleck check (library) rides on the Japanese Holly Fern (Black Pot) card."
 tasks:
   - months:
@@ -38,6 +47,9 @@ tasks:
     task: "Quarter-turn and shuffle: give every pot a quarter turn so growth stays even, and move anything leaning hard toward the glass a step closer to it. Keep the library plants a hand's width apart from each other"
     category: general
 log:
+  - date: "2026-11-20"
+    entry: "Indoor photo set 20 Nov 2026 (IMG_4437-4446, src/images/plants). Standouts: spider mites back on the cascade palm and the small palm in the library group (job on the cascade palm card); library plants standing pot to pot with fronds interleaved; one holly fern frond with silvery patches next to the money plant; hanging window rhipsalis thinner and paler; money plant in the yellow pot bleached. Holly ferns, rabbit's foot fern, purple peperomia, grey star, Milky Way all look good."
+    category: general
   - date: "2026-10-17"
     entry: Card created in the 17 Oct 2026 audit. The 23 per-plant feed rows and ~90 copy-pasted watering/wipe/rotate/gnat rows were replaced by these five shared rows. October feed already done 16 Oct.
     category: general

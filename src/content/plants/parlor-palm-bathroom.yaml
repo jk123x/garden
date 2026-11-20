@@ -1,13 +1,19 @@
 name: Parlor Palm (Bathroom)
 type: palm
 indoor: true
-location: Bathroom
+location: Study (shelf)
 health: Healthy
 healthStatus: healthy
-lastAssessed: 2026-04
+lastAssessed: 2026-11
 image: /images/plants/IMG_0927.jpg
+photos:
+  - src: /images/plants/IMG_4440.jpg
+    caption: "Now on the study shelf in the tulip pot (20 Nov 2026)"
 notes: "Chamaedorea elegans. Bright green, full — benefits from the bathroom humidity. Watering: top 2cm dry, then a drink. Bathroom humidity does the rest."
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4440): the tulip-pot palm is now on the top study shelf (card still says bathroom in its name). Green and full, one new spear. Nothing needed."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 5 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

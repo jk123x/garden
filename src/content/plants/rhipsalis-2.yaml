@@ -4,13 +4,18 @@ indoor: true
 location: Study (wall-mounted)
 health: "OK — sculptural form, watch for etiolation if stems pale further. Aug 2026 photo: unchanged from April — still sparse/wild and slightly pale, not worse."
 healthStatus: monitor
-lastAssessed: 2026-08
+lastAssessed: 2026-11
 image: /images/plants/IMG_0965.jpg
 photos:
+  - src: /images/plants/IMG_4440.jpg
+    caption: "Wall bracket above the study shelf, thin and reaching (20 Nov 2026)"
   - src: /images/plants/rhipsalis-teres-aug-2026.jpg
     caption: On the study wall bracket — unchanged from April (23 Aug 2026)
 notes: "Wall-mounted in speckled pot. Angular branching stems, wild/sculptural growth. A slightly pale green — make sure it gets enough light. Location corrected Aug 2026: it's on the STUDY shelf wall (was filed as library). Watering: dries between drinks. Top cm dry in summer, every 3-4 weeks in winter. Pale stems = wants more light."
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4440): alive, still thin and reaching on the wall bracket. Low light spot, so slow sparse growth is the deal there."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 4 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

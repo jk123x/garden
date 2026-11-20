@@ -2,10 +2,13 @@ name: String of Turtles
 type: succulent
 indoor: true
 location: Library
-health: OK — sparse, would benefit from pinch-pruning for density
-healthStatus: monitor
-lastAssessed: 2026-04
+health: "Good: full, trailing and flowering in the red pot (Nov 2026). Centre slightly bare."
+healthStatus: good
+lastAssessed: 2026-11
 image: /images/plants/IMG_0937.jpg
+photos:
+  - src: /images/plants/IMG_4437.jpg
+    caption: "Red pot on the radiator shelf, full and flowering (20 Nov 2026)"
 notes: "Peperomia prostrata. Tiny round patterned leaves on trailing stems. Coverage is thin — pinch tips to encourage branching. Watering: dry between drinks, fortnightly or less in winter. Bright indirect light."
 tasks:
   - months:
@@ -14,6 +17,9 @@ tasks:
     task: "Pinch tips: snip the last 1cm off each trailing stem. Each pinched stem branches into two, which is how thin coverage becomes a mat"
     category: prune
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4437): now in a red pot, far fuller than April, lots of flower spikes. Centre of the pot is a little bare; trailing stems long."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 5 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general

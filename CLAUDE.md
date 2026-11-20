@@ -150,3 +150,10 @@ Plant YAMLs have a `log` field — array of `{ date, entry, category? }`. Use it
 - **Needle mat under the gymea (IMG_4375) = OLD BANKSIAS (Jay, 11 Nov).** I called it suspect asparagus fern; wrong. Low needle-leaf banksia growth at the gymea's foot plus a tuft by the front paws. Never flag it as a weed again; logged on the banksia card.
 - Feijoa: renovation verdict good (monitor → good). **Flower pinching is a 'Whenever you're passing' item** even when the monthly row is showing or done; leave it up through flowering, clear it when Jay says the flowers have stopped.
 - Bird's nest ferns went yellow-lime between Aug and Nov: watered + half-strength PowerFeed 11 Nov; sunburn (crisp brown patches mid-frond) is the thing to watch on the first 30° days.
+
+## 20 Nov 2026 indoor photo set
+
+- 10 photos (IMG_4437-4446, plus the crop IMG_4446-mites) in `src/images/plants/`, logged on the cards with 'Photo check'. Jay was about to repot a couple of indoor plants and review placement.
+- **Spider mites back on the cascade palm** (webbing between fronds) and on a small palm in the same library group (fronds bleached white/pink; no card of its own, don't open one unless Jay raises it). Eco-oil program on `cascade-palm.yaml`: Do now + day-gated rows 27 Nov and 4 Dec. The library group was standing pot to pot again.
+- **Card to photo mapping learned:** yellow ribbed pot at the window = `chinese-money-plant-library` (pale and bleached now); black pot beside it = `mystery-peperomia` (big recovery, flowering); string of turtles is in a red pot; the tulip-pot palm (`parlor-palm-bathroom`) now lives on the study shelf (location updated, name left); `mistletoe-cactus` is in a white dimpled pot in a wall corner; the white swirl hanging pot in the window = `rhipsalis-neves` (thinner and paler than Aug, top repot candidate).
+- Repot advice given: rhipsalis neves (fresh chunky mix, same pot), yellow-pot money plant (one size up, back from the glass), Milky Way cast iron optional. NOT the mystery peperomia (pot already big) and not the mite palms until the sprays are done.

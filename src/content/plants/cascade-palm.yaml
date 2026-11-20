@@ -2,11 +2,22 @@ name: Cascade Palm
 type: palm
 indoor: true
 location: Library
-health: Mite program CLOSED 11 Sept 2026 after four water blasts (21 + 29 Aug, 5 + 11 Sept). No visible stippling or webbing at the last rounds. Weekly underside glance continues with the library fleck check; recurrence = eco-oil, which is fine on palms.
-healthStatus: monitor
-lastAssessed: 2026-09
+health: "Spider mites back 20 Nov 2026: silvered fronds, dark flecks, webbing between fronds. Eco-oil program running (three sprays a week apart)."
+healthStatus: struggling
+lastAssessed: 2026-11
+nextAction: "Spray the cascade palm (purple pot) and the small bleached palm behind the money plant with eco-oil: 1) carry both out of the group, onto the deck in shade or a towel; 2) cut the small palm's white fronds off at the base; 3) wet every frond top and underside until it drips, stems too; 4) stand them back at least an arm's length from every other plant. Don't let the oil touch the ferns. There is webbing between the fronds, so the mites are breeding."
+urgency: today
+image: /images/plants/IMG_4446.jpg
+photos:
+  - src: /images/plants/IMG_4446-mites.jpg
+    caption: "Mites back: silvered fronds, dark flecks and webbing between the fronds (20 Nov 2026)"
+  - src: /images/plants/IMG_4446.jpg
+    caption: "Library group, cascade palm in the purple pot (20 Nov 2026)"
 notes: "Chamaedorea cataractarum. Added to the catalogue Aug 2026 when Jay reported spider mites on it (raised by Jay — not a cataloguing reopen). Spider mites love exactly this plant in exactly these conditions: warm dry indoor air, winter heating season. Long-term prevention = humidity (pebble tray, occasional shower) and a glance at frond undersides for pale stippling whenever watering. Mite signs: fine speckled bronzing/silvering on fronds, webbing at frond tips and where leaflets meet the stem. Watering: evenly moist Oct-Mar (weekly-ish), top 3cm dry between drinks Apr-Sept."
 log:
+  - date: "2026-11-20"
+    entry: "Photo check (IMG_4446): spider mites are back. Fronds silvered grey-green with dark flecks and visible webbing between them. The small palm at the back of the same group is worse (fronds bleached white and pink). Eco-oil is the escalation written on this card; three sprays a week apart are scheduled. Whole library group was standing pot to pot, fronds interleaved."
+    category: general
   - date: "2026-10-17"
     entry: "Card audit 17 Oct 2026: 4 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
     category: general
@@ -32,6 +43,16 @@ log:
     entry: "Spider mites found — pale stippling/webbing territory. First water blast done on discovery. Plan: repeat blasts every 3-4 days for 2 weeks, isolate from other plants, humidity up; escalate to eco-oil wipe only if they persist (safe on palms, never on ferns). Note: third indoor pest event of the winter (fern scale on the holly ferns + rabbit's foot/parlor palm, now mites) — dry heated air is driving all of it; the weekly scale fleck-check now doubles as a mite stipple-check across the collection. Lives in the LIBRARY — the same room as the scale epicentre (black-pot holly fern, rabbit's foot fern, the dead bird's nest). That room is now the confirmed pest hotspot: driest air or densest plant grouping, or both. Keep the library plants spaced apart, humidity up room-wide, and check every library plant on the weekly pass."
     category: spray
 tasks:
+  - months:
+      - 11
+    day: 27
+    task: "Second eco-oil spray on the cascade palm and the small palm beside it: every frond top and underside until it drips, stems too. Don't skip it because the fronds look clean: this round kills the mites that hatched since the first spray"
+    category: spray
+  - months:
+      - 12
+    day: 4
+    task: "Third and last eco-oil spray on the two library palms, tops and undersides. Then tap a frond over white paper: moving specks = keep spraying weekly; nothing moving = done, back to the watering-day glance"
+    category: spray
   - months:
       - 11
       - 12
