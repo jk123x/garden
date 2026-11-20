@@ -5,7 +5,7 @@ location: All rooms
 healthStatus: good
 lastAssessed: 2026-10
 urgency: today
-nextAction: "Buy at Bunnings: eco-oil, the 750ml ready-to-use spray bottle (pest aisle), for the two library palms. One bottle covers all three sprays. The eco-neem in the shed has expired, bin it."
+nextAction: "Repot session, the indoor plants you've picked: one pot size up (3-5cm wider) with drainage holes, Grow Better potting mix, plant at the same height it sat before, water once until it drains, then no feed for six weeks. Library plants last so nothing hitches a ride out of that room."
 photos:
   - src: /images/plants/IMG_4443.jpg
     caption: "Library group under the window (20 Nov 2026)"
@@ -17,11 +17,6 @@ photos:
     caption: "Library group, right side (20 Nov 2026)"
 notes: "Tracking entry, not a plant: the jobs every indoor plant shares, so they sit on ONE row instead of 23 copies. Rooms: Library (the pest hotspot, keep plants spaced apart), Study, Bathroom, Playroom, Front entrance. Products: PowerFeed PRO Series Tomatoes & Vegetables (the only indoor liquid feed; full rate 2ml/L, we use half), yellow sticky traps for fungus gnats, isopropyl alcohol on a cotton bud for scale. Rules: never oils on ferns; water by finger test, never by calendar; cold wet soil in winter is what kills indoor plants in Melbourne. Weekly scale fleck check (library) rides on the Japanese Holly Fern (Black Pot) card."
 tasks:
-  - months:
-      - 11
-      - 12
-    task: "Repot session, the indoor plants you've picked: one pot size up (3-5cm wider) with drainage holes, Grow Better potting mix, plant at the same height it sat before, water once until it drains, then no feed for six weeks. Library plants last so nothing hitches a ride out of that room"
-    category: plant
   - months:
       - 9
       - 10
