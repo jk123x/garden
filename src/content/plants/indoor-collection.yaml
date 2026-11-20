@@ -4,6 +4,8 @@ indoor: true
 location: All rooms
 healthStatus: good
 lastAssessed: 2026-10
+urgency: today
+nextAction: "Buy at Bunnings: eco-oil, the 750ml ready-to-use spray bottle (pest aisle), for the two library palms. One bottle covers all three sprays. The eco-neem in the shed has expired, bin it."
 photos:
   - src: /images/plants/IMG_4443.jpg
     caption: "Library group under the window (20 Nov 2026)"
@@ -47,6 +49,9 @@ tasks:
     task: "Quarter-turn and shuffle: give every pot a quarter turn so growth stays even, and move anything leaning hard toward the glass a step closer to it. Keep the library plants a hand's width apart from each other"
     category: general
 log:
+  - date: "2026-11-20"
+    entry: "Shopping: eco-oil ready-to-use needed for the library palm mite sprays. The eco-neem on hand has expired (Jay)."
+    category: general
   - date: "2026-11-20"
     entry: "Indoor photo set 20 Nov 2026 (IMG_4437-4446, src/images/plants). Standouts: spider mites back on the cascade palm and the small palm in the library group (job on the cascade palm card); library plants standing pot to pot with fronds interleaved; one holly fern frond with silvery patches next to the money plant; hanging window rhipsalis thinner and paler; money plant in the yellow pot bleached. Holly ferns, rabbit's foot fern, purple peperomia, grey star, Milky Way all look good."
     category: general
