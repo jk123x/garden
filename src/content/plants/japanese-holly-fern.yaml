@@ -5,6 +5,8 @@ location: Library
 health: Healthy — dense lush foliage, fronds arching well
 healthStatus: healthy
 lastAssessed: 2026-04
+urgency: week
+nextAction: "Tidy the three holly ferns (scissors): cut any frond that is brown-tipped, tatty or trailing on the floor right at the base, including the silvery-patched one next to the money plant. Look along the midribs for white flecks while you're in there. No sprays or oils on ferns."
 image: /images/plants/IMG_0969.jpg
 notes: "Cyrtomium falcatum. Round cream/tan pot on a dark plant stand. Lush, good density, fronds spreading nicely. The healthiest of the three Library holly ferns. Watering: evenly moist Oct-Mar, top 2cm dry between drinks Apr-Sept. Never oils on this fern."
 tasks:

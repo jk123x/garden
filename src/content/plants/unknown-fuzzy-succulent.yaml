@@ -5,6 +5,8 @@ location: Library
 health: OK — slightly leggy, a trim will bring it back in shape
 healthStatus: monitor
 lastAssessed: 2026-04
+urgency: week
+nextAction: "Cut the fuzzy succulent back (scissors): every stem down to a 5cm stub. It has flopped flat and bare, and it reshoots upright from the stubs. Don't water until new shoots show."
 image: /images/plants/IMG_0935.jpg
 notes: "Unidentified. Upright fuzzy stems — likely Tradescantia sillamontana (White Velvet). Some stems flopping; a small flower spike was visible. Benefits from pruning back to encourage bushier, upright growth. Watering: dry between drinks, monthly in winter. Bright light keeps it upright."
 tasks:

@@ -5,6 +5,8 @@ location: Library
 health: "Good: tall, leaves flat and open, no curl (Nov 2026)."
 healthStatus: good
 lastAssessed: 2026-11
+urgency: week
+nextAction: "Clear the dead stalks out of the grey star's pot (scissors): cut every dry brown stalk at soil level. Don't touch anything carrying a leaf."
 image: /images/plants/IMG_0934.jpg
 photos:
   - src: /images/plants/IMG_4445.jpg

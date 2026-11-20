@@ -5,6 +5,8 @@ location: Library
 health: "Good: dense, outgrowing its bowl (Nov 2026). One older leaf yellowing."
 healthStatus: good
 lastAssessed: 2026-11
+urgency: week
+nextAction: "Repot the Milky Way cast iron into potting mix: 1) pick a pot one size up (3-5cm wider) with drainage holes; 2) ease the whole root ball out in one piece and loosen only the outer roots with your fingers; 3) a layer of Grow Better potting mix in the bottom, plant in at the same height as before, fill round the sides and firm; 4) water once until it runs out the bottom; 5) cut the one yellow leaf at soil level. Don't bury the knuckly crown any deeper than it sat, and don't break the root ball apart, because cast irons sulk for months after root damage."
 image: /images/plants/IMG_0944.jpg
 photos:
   - src: /images/plants/IMG_4446.jpg
@@ -16,6 +18,9 @@ tasks:
     task: "Flush the pot: stand it in the shower and run lukewarm water through until three pots' worth has drained out the bottom. Washes out the fertiliser salts behind the bronze leaf edges. Then no feed until September"
     category: water
 log:
+  - date: "2026-11-20"
+    entry: "Jay: it has been happy in a very minimal setup from the shop (barely any visible soil in the pot) and is outgrowing it. Advised: fine to move into ordinary potting mix, one pot size up, root ball kept whole, water less often afterwards. Overrides the 23 Oct 'cast iron repots dropped' call for THIS plant only (that was about the struggling ones in oversized pots)."
+    category: general
   - date: "2026-11-20"
     entry: "Photo check (IMG_4446): dense and healthy, far wider than its bowl on the stand. One older leaf yellowing with a brown edge. Repot candidate if Jay wants one (pot-bound, the opposite of the struggling cast irons)."
     category: general
