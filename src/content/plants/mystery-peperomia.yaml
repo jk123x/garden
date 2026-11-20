@@ -6,14 +6,22 @@ health: "Good: full clump, flowering (Nov 2026). Leaves on the pale side from th
 healthStatus: good
 lastAssessed: 2026-11
 urgency: week
-nextAction: "Cut the tall shoots off the black-pot peperomia (scissors): follow each tall red stem down into the leafy clump and cut just above the first pair of leaves you reach. Take all of them, the spikes are flowers and the stems never thicken up. Don't cut into the low clump itself, that is the plant."
+nextAction: "Cut the tall shoots off the black-pot peperomia (scissors): 1) follow each tall red stem down into the leafy clump and cut just above the first pair of leaves you reach, take all of them; 2) pick the three leafiest offcuts, snip the flower spike off each, strip the bottom leaf and stand them in a glass of water on a bright sill. Don't cut into the low clump itself, that is the plant."
 image: /images/plants/IMG_0962.jpg
 photos:
   - src: /images/plants/IMG_4439.jpg
     caption: "From one tuft in April to this: red stems and tall flower spikes (20 Nov 2026)"
 notes: "Possibly a Peperomia variety. Was down to almost nothing; now producing a healthy cluster of glossy new leaves. Keep the momentum — water sparingly, avoid stem rot. Watering: sparingly, bottom-water, soil well dried between drinks. Stem rot is how peperomias die."
-tasks: []
+tasks:
+  - months:
+      - 12
+    day: 18
+    task: "Pot up the peperomia tops from the glass: white roots 2-3cm long = plant all three together in one small pot of potting mix, water once, then let it dry between drinks. No roots and a soft brown stem end = bin that one"
+    category: plant
 log:
+  - date: "2026-11-20"
+    entry: "Rerooting added at Jay's request: three leafy tops into water; pot-up check 18 Dec."
+    category: general
   - date: "2026-11-20"
     entry: "Photo check (IMG_4439): huge recovery since April, a full clump with red stems throwing tall leafy flower spikes. Leaves lime rather than deep green (same bright sill as the money plant). Pot is already big for it: no repot."
     category: general

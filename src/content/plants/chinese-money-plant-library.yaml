@@ -6,7 +6,7 @@ health: "Pale yellow-lime leaves with brown tips (Nov 2026): too much direct sun
 healthStatus: monitor
 lastAssessed: 2026-11
 urgency: week
-nextAction: "Two money plants: 1) yellow pot at the window: pinch off the bleached brown-edged leaves at the stem, pot it up one size in fresh potting mix, and put it back a hand's width from the glass; 2) dark pot in the library group: turn the pot so the lean faces away from the window. Don't strip green leaves, only the pale ones, because those never colour up again."
+nextAction: "Two money plants: 1) yellow pot at the window: pinch off the bleached brown-edged leaves at the stem, pot it up one size in fresh potting mix, and put it back a hand's width from the glass; 2) dark pot in the library group, reset the leaning trunk: cut the top off with 5-8cm of bare stem below the leaves, strip the lowest two leaves, stand it in a glass of water on a bright sill out of direct sun; 3) leave the stump in its pot and keep watering it, it reshoots. Don't strip green leaves off the yellow-pot one, only the pale ones, because those never colour up again."
 image: /images/plants/IMG_0963.jpg
 photos:
   - src: /images/plants/IMG_4438.jpg
@@ -14,11 +14,19 @@ photos:
 notes: "Pilea peperomioides. Lots of bright green coin leaves, some leaning to light — rotate regularly. Watering: top 2cm dry, then a drink. Weekly in summer, fortnightly in winter."
 tasks:
   - months:
+      - 12
+    day: 18
+    task: "Pot up the money plant top from the glass: roots 3-5cm long = plant it in a small pot of potting mix, stem buried to just under the lowest leaf, water once. Roots shorter than that = change the water and give it two more weeks. Check the old stump for new shoots while you're there"
+    category: plant
+  - months:
       - 9
       - 10
     task: "Pot up pups: any pup with 3+ leaves and 5cm of height = cut it off below the soil with a bit of root and pot it in its own small pot. Smaller than that = leave it another month. Give them away or fill gaps"
     category: general
 log:
+  - date: "2026-11-20"
+    entry: "Jay wants the cut-and-reroot jobs on the list (keen on indoor care while the garden is quiet until December). Dark-pot money plant reset added; pot-up check scheduled 18 Dec."
+    category: general
   - date: "2026-11-20"
     entry: "Photo check (IMG_4438): leaves pale yellow-lime with brown tips and edge marks, was deep bright green in April. Sits right against the glass. Read: sun bleach plus a crowded pot. Advised pulling it back from the glass and potting up one size."
     category: general
