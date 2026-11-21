@@ -6,9 +6,13 @@ health: "Good: dense, outgrowing its bowl (Nov 2026). One older leaf yellowing."
 healthStatus: good
 lastAssessed: 2026-11
 urgency: week
-nextAction: "Repot the Milky Way cast iron into potting mix: 1) pick a pot one size up (3-5cm wider) with drainage holes; 2) ease the whole root ball out in one piece and loosen only the outer roots with your fingers; 3) a layer of Grow Better potting mix in the bottom, plant in at the same height as before, fill round the sides and firm; 4) water once until it runs out the bottom; 5) cut the one yellow leaf at soil level. Don't bury the knuckly crown any deeper than it sat, and don't break the root ball apart, because cast irons sulk for months after root damage."
+nextAction: "Repot the Milky Way cast iron into potting mix: 1) pick a pot 5cm wider with drainage holes; 2) ease the whole clump out in one piece, don't pull the knuckly rhizomes apart; 3) a layer of Grow Better potting mix in the bottom, set the clump so the rhizomes sit at the surface exactly as they do now, half showing; 4) work mix down the sides and into the gaps with your fingers; 5) water once until it runs out the bottom; 6) cut the one yellow leaf at soil level. Don't bury the rhizomes, covered ones rot. Stand it out of direct sun afterwards."
 image: /images/plants/IMG_0944.jpg
 photos:
+  - src: /images/plants/IMG_4454.jpg
+    caption: "Why it needs a repot: rhizomes stacked on the surface and jammed against the rim, almost no mix left (21 Nov 2026)"
+  - src: /images/plants/IMG_4453.jpg
+    caption: "Whole plant before the repot, standing in direct sun (21 Nov 2026)"
   - src: /images/plants/IMG_4446.jpg
     caption: "On the stand, spilling well past its bowl (20 Nov 2026)"
 notes: "Aspidistra elatior 'Milky Way'. The white speckles are normal — not yellowing. A couple of outer leaves show bronze edges which may indicate over-watering or mineral buildup. Flush soil in autumn and hold off feed. Watering: let it dry well between drinks; bronze leaf edges = too wet or salts."
@@ -18,6 +22,9 @@ tasks:
     task: "Flush the pot: stand it in the shower and run lukewarm water through until three pots' worth has drained out the bottom. Washes out the fertiliser salts behind the bronze leaf edges. Then no feed until September"
     category: water
 log:
+  - date: "2026-11-21"
+    entry: "Photo check (IMG_4453/4454): repot CONFIRMED. The 'minimal setup' is not bark, it is the plant's own rhizomes: thick knuckly ones stacked on the surface and pressed against the pot rim, with almost no mix left between them. Not urgent (cast irons sit pot-bound for years) but it is at the limit. Also standing in direct sun in the photo: cast iron leaves scorch in direct sun."
+    category: general
   - date: "2026-11-20"
     entry: "Jay: the minimal setup is chunky bark or similar, not soil. Repot plan unchanged: keep the root ball and its bark whole, potting mix goes round the outside."
     category: general
