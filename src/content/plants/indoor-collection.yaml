@@ -5,7 +5,7 @@ location: All rooms
 healthStatus: good
 lastAssessed: 2026-10
 urgency: today
-nextAction: "Repot session, the indoor plants you've picked: one pot size up (3-5cm wider) with drainage holes, Grow Better potting mix, plant at the same height it sat before, water once until it drains, then no feed for six weeks. Library plants last so nothing hitches a ride out of that room."
+nextAction: "Buy first (Bunnings): one 25-30L bag of premium potting mix (red Premium standard ticks on the bag, an indoor one if they have it) and a small bag of orchid bark for the hanging rhipsalis. Repot session, the indoor plants you've picked: one pot size up (3-5cm wider) with drainage holes, premium potting mix, plant at the same height it sat before, water once until it drains, then no feed for six weeks. Library plants last so nothing hitches a ride out of that room."
 photos:
   - src: /images/plants/IMG_4443.jpg
     caption: "Library group under the window (20 Nov 2026)"
@@ -49,6 +49,9 @@ tasks:
     task: "Quarter-turn and shuffle: give every pot a quarter turn so growth stays even, and move anything leaning hard toward the glass a step closer to it. Keep the library plants a hand's width apart from each other"
     category: general
 log:
+  - date: "2026-11-22"
+    entry: "Jay: no good potting mix on hand, so the repots are waiting on a bag. Buy item added to the repot reminder."
+    category: general
   - date: "2026-11-20"
     entry: "Shopping: eco-oil ready-to-use needed for the library palm mite sprays. The eco-neem on hand has expired (Jay)."
     category: general
