@@ -8,6 +8,14 @@ healthStatus: good
 lastAssessed: 2026-11
 image: /images/winter-2026/IMG_2280.jpg
 photos:
+  - src: /images/spring-2026/IMG_4459.jpg
+    caption: "West path from the street end, in full flower. Posts plumb, the mesh line wanders (22 Nov 2026)"
+  - src: /images/spring-2026/IMG_4460.jpg
+    caption: "Mid-run close up: dense, flowering top to bottom, standing well proud of the palings (22 Nov 2026)"
+  - src: /images/spring-2026/IMG_4475.jpg
+    caption: "From the back end: thin trained leaders, mesh above the palings bowed, lower sheet leaning out at the foot (22 Nov 2026)"
+  - src: /images/spring-2026/IMG_4474.jpg
+    caption: "Same end, closer: old woody framework on the post, top mesh arching (22 Nov 2026)"
   - src: /images/winter-2026/IMG_2280.jpg
     caption: The side path — dense mid-run, bare trellis near end (6 Aug 2026)
   - src: /images/winter-2026/IMG_2281.jpg
@@ -58,6 +66,9 @@ tasks:
     repeat: monthly
     completed: 2026-11
 log:
+  - date: "2026-11-22"
+    entry: "Jay's photos IMG_4459/4460/4474/4475 (west path, both ends) with the question: is the misshapen fence stable enough now. Jasmine: full flower along the whole run, dense mid-run, thin trained single leaders at the back end with bare mesh still to fill, new runners on the top mesh. Structure as photographed: paling fence and the tall posts read plumb against the house and roof lines; what is out of shape is the steel mesh (top section above the palings bows and arches between posts, the mesh line wanders mid-run, one lower sheet at the back end leans out at the foot). Verdict given: mesh distortion is cosmetic, the posts carry the load and look sound; stable enough provided each post passes a push test and the leaning lower sheet is fixed or tied back. Keep growth above the paling line thin (that is the wind lever). No earlier fence discussion was on the card."
+    category: general
   - date: "2026-11-10"
     entry: "Richgro All Purpose fed along the run (Jay fed all three jasmine runs today). Replaces the December growth-push top-up; the second dose is now the January row."
     category: feed

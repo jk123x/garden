@@ -2,11 +2,9 @@ name: Cascade Palm
 type: palm
 indoor: true
 location: Library
-health: "Spider mites back 20 Nov 2026: silvered fronds, dark flecks, webbing between fronds. Eco-oil program running (three sprays a week apart)."
+health: "Spider mites back 20 Nov 2026 (silvered fronds, webbing). Eco-oil spray 1 done 22 Nov; sprays 2 and 3 due 29 Nov and 6 Dec."
 healthStatus: struggling
 lastAssessed: 2026-11
-nextAction: "Buy eco-oil first (750ml ready-to-use spray, Bunnings; the eco-neem has expired). Cut the old fronds off both library palms (purple pot and the small one behind the money plant): 1) carry both outside; 2) on each stem keep the unopened spear and the newest two fronds, cut every other frond off at its base; 3) bag the fronds and put them straight in the outside bin; 4) spray eco-oil over everything that is left, tops, undersides and stems; 5) stand them back an arm's length from every other plant. Don't cut a stem or a spear, a palm stem never reshoots. The mites live on the old fronds, so most of them leave with the bag."
-urgency: today
 image: /images/plants/IMG_4446.jpg
 photos:
   - src: /images/plants/IMG_4446-cut-guide.jpg
@@ -25,6 +23,9 @@ photos:
     caption: "Library group, cascade palm in the purple pot (20 Nov 2026)"
 notes: "Chamaedorea cataractarum. Added to the catalogue Aug 2026 when Jay reported spider mites on it (raised by Jay — not a cataloguing reopen). Spider mites love exactly this plant in exactly these conditions: warm dry indoor air, winter heating season. Long-term prevention = humidity (pebble tray, occasional shower) and a glance at frond undersides for pale stippling whenever watering. Mite signs: fine speckled bronzing/silvering on fronds, webbing at frond tips and where leaflets meet the stem. Watering: evenly moist Oct-Mar (weekly-ish), top 3cm dry between drinks Apr-Sept."
 log:
+  - date: "2026-11-22"
+    entry: "Eco-oil spray 1 done (Jay) on the library palms. Follow-up sprays moved to a week and two weeks from this one: 29 Nov and 6 Dec."
+    category: spray
   - date: "2026-11-20"
     entry: "Both palms watered today. Eco-neem in the shed has expired, so the sprays wait on a bottle of eco-oil (buy item on the Indoor Collection card). Cutting the old fronds can go ahead before the oil arrives."
     category: water
@@ -61,12 +62,12 @@ log:
 tasks:
   - months:
       - 11
-    day: 27
+    day: 29
     task: "Second eco-oil spray on the cascade palm and the small palm beside it: every frond top and underside until it drips, stems too. Don't skip it because the fronds look clean: this round kills the mites that hatched since the first spray"
     category: spray
   - months:
       - 12
-    day: 4
+    day: 6
     task: "Third and last eco-oil spray on the two library palms, tops and undersides. Then tap a frond over white paper: moving specks = keep spraying weekly; nothing moving = done, back to the watering-day glance"
     category: spray
   - months:
