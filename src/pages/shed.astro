@@ -1,0 +1,209 @@
+---
+import Layout from '../layouts/layout.astro';
+
+const shopping = [
+  { id: 'hooks', item: 'Pack of screw-in tool hooks', why: 'Long tools on the wall, hand tools by the door', price: 'about $15' },
+  { id: 'shelf', item: '2 shelf brackets and a plank', why: 'The one high shelf. Any offcut you already have will do for the plank', price: 'about $25' },
+  { id: 'tubs', item: '2 latching tubs (Ezy Storage 55L Bunker)', why: 'Open fertiliser bags. Buy one first and check the bags fit', price: 'about $25 each' },
+  { id: 'screws', item: 'Timber screws, 8g x 30mm', why: 'Hooks, brackets and the controller', price: 'about $8' },
+  { id: 'cleanout', item: 'Contractor bags, P2 dust mask, gloves', why: 'Clean-out day', price: 'about $25' },
+  { id: 'light', item: 'Rechargeable motion-sensor light (Click or Practa)', why: 'Only if the stuck-on one stays dead after fresh batteries or a charge', price: 'about $15' },
+];
+
+const borrow = ['A shop vac, borrowed if you can', 'A tarp or old sheet for the lawn', 'Drill or screwdriver', 'Fresh AA and AAA batteries for the light'];
+
+const steps = [
+  { id: 'empty', title: 'Empty it completely onto a tarp on the lawn', body: 'Pick a dry day. Everything comes out, including the mower. Gloves, closed shoes and long sleeves, and tip pots and boxes out before you reach into them. Redbacks love a shed like this.' },
+  { id: 'sort', title: 'Sort into four piles as it comes out', body: 'Goes back in the shed. Belongs somewhere else. Bin. Hazardous: paint, old chemicals, anything with no label.' },
+  { id: 'vac', title: 'Vacuum the webs and egg sacs, then sweep', body: 'Vacuum first, because a broom spreads the egg sacs around. Then sweep the floor and look for where water or bugs are getting in.' },
+  { id: 'controller', title: 'Screw the irrigation controller back on', body: 'Follow its cable while the shed is empty so you know where the power comes from. Details below.' },
+  { id: 'light', title: 'Fix the light', body: 'Pull it off the wall and check the back. Details below.' },
+  { id: 'fitout', title: 'Put up the hooks and the high shelf', body: 'Before anything goes back in. The wall the controller is on gets the long tools. The shelf goes on the opposite wall at head height.' },
+  { id: 'load', title: 'Load back only the keep pile', body: 'Mower first, nose in against the back wall. If something has no hook, no spot on the shelf and no tub, it does not go back in.' },
+  { id: 'dropoff', title: 'Take the paint and chemicals to a drop-off', body: 'Same week, so the hazardous pile does not move back in by default.' },
+];
+
+const homes = [
+  { what: 'Mower', where: 'Far end, nose in against the back wall. Nothing ever sits in its path to the door.' },
+  { what: 'Rake, spade, broom, long tools', where: 'Hooks on the controller wall, heads up.' },
+  { what: 'Eco-oil, Multiguard, PowerFeed, Eco-Seaweed, Epsom salts', where: 'The high shelf. Anything poisonous lives up here, out of a two-year-old\'s reach.' },
+  { what: 'Richgro, Osmocote Native, Sudden Impact, Experts Choice, potting mix', where: 'The two latching tubs on the floor under the shelf. Open bags on a shed floor go damp and bring rodents.' },
+  { what: 'Scissors, secateurs, hand fork', where: 'Hooks just inside the door, so you can grab them without stepping in.' },
+  { what: 'Irrigation spares', where: 'One small box on the shelf end nearest the controller.' },
+];
+
+const disposal = [
+  { what: 'Liquid paint', how: 'Never in the bin. Paintback takes it free at most transfer stations. Check the council site for the nearest one.' },
+  { what: 'Dried-out paint tins', how: 'Usually general rubbish with the lid off. Check the council site.' },
+  { what: 'Old garden chemicals and mystery bottles', how: 'Sustainability Victoria\'s Detox Your Home drop-offs take them free. Never down a drain.' },
+];
+---
+
+<Layout title="Shed — Garden">
+  <div class="animate-in">
+    <div class="mb-10">
+      <p class="font-medium text-terra uppercase tracking-widest text-sm mb-1">One-off job</p>
+      <h1 class="text-4xl font-semibold mb-3">Shed clean-out</h1>
+      <p class="text-ink-soft max-w-2xl">
+        Empty it, clean it, fix the light and the controller, then put back only what earns a spot.
+        The shed is 1.1m wide and 3m deep with timber walls, so everything hangs or sits against a
+        wall and the floor stays clear. Ticks on this page are remembered on this device.
+      </p>
+    </div>
+
+    <section class="mb-12">
+      <h2 class="font-display text-2xl font-semibold mb-4">Where everything goes</h2>
+      <div class="bg-paper rounded-xl border border-rule p-5">
+        <svg viewBox="0 0 680 300" role="img" aria-labelledby="shed-plan-title" class="w-full h-auto">
+          <title id="shed-plan-title">Floor plan of the shed seen from above: mower at the far end, long tools on one long wall, tubs under a high shelf on the other, hand tool hooks at the door</title>
+          <rect x="30" y="40" width="600" height="220" fill="var(--color-parchment)" stroke="var(--color-ink)" stroke-width="3" />
+          <line x1="630" y1="80" x2="630" y2="220" stroke="var(--color-parchment)" stroke-width="5" />
+          <line x1="630" y1="80" x2="672" y2="60" stroke="var(--color-ink-soft)" stroke-width="2" />
+          <path d="M 672 60 A 140 140 0 0 1 672 240" fill="none" stroke="var(--color-ink-faint)" stroke-width="1" stroke-dasharray="4 4" />
+
+          <rect x="42" y="92" width="110" height="116" rx="6" fill="var(--color-olive-soft)" stroke="var(--color-olive)" stroke-width="1.5" />
+          <text x="97" y="155" text-anchor="middle" font-size="16" font-weight="600" fill="var(--color-ink)">Mower</text>
+
+          <rect x="190" y="43" width="330" height="12" fill="var(--color-terra)" />
+          <text x="355" y="78" text-anchor="middle" font-size="15" fill="var(--color-ink)">Long tools on hooks, plus the controller</text>
+
+          <rect x="540" y="43" width="76" height="12" fill="var(--color-olive)" />
+          <text x="578" y="78" text-anchor="middle" font-size="15" fill="var(--color-ink)">Hand tools</text>
+
+          <rect x="190" y="178" width="116" height="78" rx="4" fill="var(--color-paper)" stroke="var(--color-ink-soft)" stroke-width="1.5" />
+          <rect x="314" y="178" width="116" height="78" rx="4" fill="var(--color-paper)" stroke="var(--color-ink-soft)" stroke-width="1.5" />
+          <text x="248" y="222" text-anchor="middle" font-size="15" fill="var(--color-ink)">Tub</text>
+          <text x="372" y="222" text-anchor="middle" font-size="15" fill="var(--color-ink)">Tub</text>
+          <rect x="182" y="206" width="256" height="50" fill="none" stroke="var(--color-terra)" stroke-width="1.5" stroke-dasharray="6 4" />
+          <text x="310" y="170" text-anchor="middle" font-size="15" fill="var(--color-ink)">High shelf above (dashed), tubs on the floor</text>
+
+          <text x="590" y="155" text-anchor="middle" font-size="15" fill="var(--color-ink-soft)">Door</text>
+          <text x="330" y="24" text-anchor="middle" font-size="14" fill="var(--color-ink-faint)">3m</text>
+          <text x="14" y="155" text-anchor="middle" font-size="14" fill="var(--color-ink-faint)" transform="rotate(-90 14 155)">1.1m</text>
+        </svg>
+        <p class="text-sm text-ink-soft mt-3 pt-3 border-t border-rule-light">
+          Seen from above, door on the right. The controller cannot move, so whichever long wall it is
+          on becomes the tool wall. The shelf and tubs go opposite. If it turns out to be the other
+          wall, flip the drawing.
+        </p>
+      </div>
+
+      <div class="mt-4 bg-paper rounded-xl border border-rule divide-y divide-rule-light">
+        {homes.map((h) => (
+          <div class="grid sm:grid-cols-[1fr_2fr] gap-x-6 gap-y-1 px-5 py-3">
+            <p class="font-semibold">{h.what}</p>
+            <p class="text-ink-soft">{h.where}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <div class="flex items-baseline justify-between gap-4 mb-4">
+        <h2 class="font-display text-2xl font-semibold">Shopping list, Bunnings</h2>
+        <p class="font-display text-xl font-semibold text-terra whitespace-nowrap">$120 to $140</p>
+      </div>
+      <div class="bg-paper rounded-xl border border-rule divide-y divide-rule-light">
+        {shopping.map((s) => (
+          <label class="flex gap-4 items-start px-5 py-3 cursor-pointer">
+            <input type="checkbox" data-check={`buy-${s.id}`} class="mt-1.5 w-5 h-5 accent-olive shrink-0" />
+            <span class="flex-1">
+              <span class="font-semibold" data-check-label>{s.item}</span>
+              <span class="block text-sm text-ink-soft">{s.why}</span>
+            </span>
+            <span class="text-sm text-ink-soft whitespace-nowrap pt-1">{s.price}</span>
+          </label>
+        ))}
+      </div>
+      <p class="text-sm text-ink-soft mt-3">
+        Prices are from online listings on 22 Nov 2026, check them in store. The total leaves out the
+        light. Have ready on the day: {borrow.join(', ').toLowerCase()}.
+      </p>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="font-display text-2xl font-semibold mb-4">Clean-out day, in this order</h2>
+      <ol class="bg-paper rounded-xl border border-rule divide-y divide-rule-light">
+        {steps.map((s, i) => (
+          <li>
+            <label class="flex gap-4 items-start px-5 py-4 cursor-pointer">
+              <input type="checkbox" data-check={`step-${s.id}`} class="mt-1.5 w-5 h-5 accent-olive shrink-0" />
+              <span class="font-display text-2xl font-semibold text-terra leading-none pt-0.5 w-6 shrink-0">{i + 1}</span>
+              <span class="flex-1">
+                <span class="font-semibold" data-check-label>{s.title}</span>
+                <span class="block text-ink-soft">{s.body}</span>
+              </span>
+            </label>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="font-display text-2xl font-semibold mb-4">The two repairs</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="bg-paper rounded-xl border border-rule p-5">
+          <h3 class="font-display text-xl font-semibold mb-2">Irrigation controller</h3>
+          <ol class="space-y-1.5 list-decimal pl-6">
+            <li>Follow the cable out of the bottom. A cord to a plug pack in a power point: unplug it. A cable going into the wall with no plug: it is hardwired, so leave the lower wiring cover shut.</li>
+            <li>Lift the unit off its top screw. Put a new timber screw into solid wood and hang the keyhole slot back on it.</li>
+            <li>Only if it still rocks: power off, open the wiring bay and put a second screw through the hole inside.</li>
+            <li>Power back on. Read the programme back against the <a href="/irrigation" class="text-olive font-semibold underline">Irrigation page</a> before closing the lid.</li>
+          </ol>
+        </div>
+        <div class="bg-paper rounded-xl border border-rule p-5">
+          <h3 class="font-display text-xl font-semibold mb-2">The light</h3>
+          <p class="mb-2">Pull the stuck-on light off the wall and look at the back.</p>
+          <div class="divide-y divide-rule-light border-t border-rule-light">
+            <div class="py-2"><span class="font-semibold">A battery door.</span> <span class="text-ink-soft">Fresh batteries. Green crust on the contacts means bin it.</span></div>
+            <div class="py-2"><span class="font-semibold">A USB port.</span> <span class="text-ink-soft">Charge it inside overnight.</span></div>
+            <div class="py-2"><span class="font-semibold">Still dead.</span> <span class="text-ink-soft">Buy the motion-sensor one and stick it above the door frame, so it comes on as you walk in.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="font-display text-2xl font-semibold mb-4">Paint, chemicals and bugs</h2>
+      <div class="bg-paper rounded-xl border border-rule divide-y divide-rule-light">
+        {disposal.map((d) => (
+          <div class="grid sm:grid-cols-[1fr_2fr] gap-x-6 gap-y-1 px-5 py-3">
+            <p class="font-semibold">{d.what}</p>
+            <p class="text-ink-soft">{d.how}</p>
+          </div>
+        ))}
+        <div class="grid sm:grid-cols-[1fr_2fr] gap-x-6 gap-y-1 px-5 py-3">
+          <p class="font-semibold">Bugs</p>
+          <p class="text-ink-soft">
+            The clean-out is the treatment: no clutter, nowhere to live. Skip bug bombs, they do little
+            to spiders and coat everything. If you spray a barrier round the door frame and floor
+            edges, keep the cat and the kids out until it is fully dry.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <p class="text-sm text-ink-faint border-t border-rule-light pt-4">
+      The rule that keeps it this way: nothing lives on the floor except the mower and the two tubs.
+    </p>
+  </div>
+</Layout>
+
+<script>
+  const KEY = 'shed-checks';
+  const saved: Record<string, boolean> = JSON.parse(localStorage.getItem(KEY) || '{}');
+  const paint = (box: HTMLInputElement) => {
+    const label = box.closest('label')?.querySelector('[data-check-label]');
+    label?.classList.toggle('line-through', box.checked);
+    label?.classList.toggle('text-ink-faint', box.checked);
+  };
+  document.querySelectorAll<HTMLInputElement>('[data-check]').forEach((box) => {
+    box.checked = !!saved[box.dataset.check!];
+    paint(box);
+    box.addEventListener('change', () => {
+      saved[box.dataset.check!] = box.checked;
+      localStorage.setItem(KEY, JSON.stringify(saved));
+      paint(box);
+    });
+  });
+</script>
