@@ -2,11 +2,9 @@ name: Cast Iron Plant (Milky Way)
 type: perennial
 indoor: true
 location: Library
-health: "Good: dense, outgrowing its bowl (Nov 2026). One older leaf yellowing."
+health: "Good: dense clump, repotted into potting mix late Nov 2026."
 healthStatus: good
 lastAssessed: 2026-11
-urgency: week
-nextAction: "Repot the Milky Way cast iron into potting mix: 1) pick a pot 5cm wider with drainage holes; 2) ease the whole clump out in one piece, don't pull the knuckly rhizomes apart; 3) a layer of premium potting mix in the bottom, set the clump so the rhizomes sit at the surface exactly as they do now, half showing; 4) work mix down the sides and into the gaps with your fingers; 5) water once until it runs out the bottom; 6) cut the one yellow leaf at soil level. Don't bury the rhizomes, covered ones rot. Stand it out of direct sun afterwards."
 image: /images/plants/IMG_0944.jpg
 photos:
   - src: /images/plants/IMG_4454.jpg
@@ -22,6 +20,9 @@ tasks:
     task: "Flush the pot: stand it in the shower and run lukewarm water through until three pots' worth has drained out the bottom. Washes out the fertiliser salts behind the bronze leaf edges. Then no feed until September"
     category: water
 log:
+  - date: "2026-11"
+    entry: "Repotted into potting mix (Jay reported 27 Nov 2026, date approx, some time 22-27 Nov). Water less often from here: the new mix holds far more water than the old bare-rhizome setup."
+    category: plant
   - date: "2026-11-21"
     entry: "Photo check (IMG_4453/4454): repot CONFIRMED. The 'minimal setup' is not bark, it is the plant's own rhizomes: thick knuckly ones stacked on the surface and pressed against the pot rim, with almost no mix left between them. Not urgent (cast irons sit pot-bound for years) but it is at the limit. Also standing in direct sun in the photo: cast iron leaves scorch in direct sun."
     category: general
