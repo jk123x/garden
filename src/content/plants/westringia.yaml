@@ -7,6 +7,9 @@ health: "10 Nov 2026: both domes renovated the same day. Dome 1 taken to the gro
 healthStatus: healthy
 lastAssessed: 2026-11
 log:
+  - date: "2026-11-30"
+    entry: "Jay asked whether to keep giving seaweed after 32mm of rain 27-29 Nov. Advice: the second can is still worth doing but not onto saturated soil; moved from 24 Nov to Thu 3 Dec once the ground has drained. That is the last can, then nothing until the 20 Dec scratch test."
+    category: general
   - date: "2026-11-10"
     entry: "Aftercare done on both crowns (Jay): tidied up, 18L watered on each with Eco-Seaweed after a 29° day. One-off soak only; from here zone 1 covers them, no more hand water. Stake skipped as optional. Next: second seaweed can 24 Nov, scratch test 20 Dec."
     category: water
@@ -66,9 +69,9 @@ tasks:
     category: prune
     completed: "2026-10"
   - months:
-      - 11
-    day: 24
-    task: "Second can of Eco-Seaweed on both westringia stumps (watering can), over the root zone not the cuts. Nothing else: no fertiliser, no extra water."
+      - 12
+    day: 3
+    task: "Second can of Eco-Seaweed on both westringia stumps (watering can), over the root zone not the cuts. Last one, the plan was two cans. Nothing else: no fertiliser, no extra water."
     category: feed
   - months:
       - 12
