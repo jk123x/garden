@@ -92,6 +92,7 @@ tasks:
     day: 18
     task: "Settle check on the new jasmine (planted 28 Oct in compost): look at where the stem meets the soil. Crown sunk below the surrounding ground = scrape bark and compost back off the stem so it sits in a shallow dish, no further. Crown standing proud with roots showing = tuck a handful of soil around them. Then confirm the dripper is wetting the root ball, not the gap beside it. No fertiliser, the compost is plenty"
     category: general
+    completed: "2026-11"
   - months:
       - 10
     task: "Thin the covered laundry end to one leader per wire (secateurs, then scissors). Wire by wire: 1) Where a wire carries 2-4 shoots, keep the lowest one that is twined on. 2) Trace each extra shoot back to where it leaves its parent stem and cut it there, at the base, never shortened. 3) Old brown stems with leaves and bud clusters stay, they carry the Christmas flowers. Swap one out only when it is barely growing and a vigorous new shoot from a different stem runs the same wire. Bare sections: keep every runner. No shearing the face, that is the January job"
@@ -124,6 +125,9 @@ tasks:
     category: mulch
     completed: 2026-09
 log:
+  - date: "2026-11-30"
+    entry: "Jay: the replacement jasmine planted 28 Oct is holding up ok, he believes. Settle check row closed."
+    category: general
   - date: "2026-11-11"
     entry: "One strong shoot tied straight up on each of the three young plants (Jay), sideways ties left as they were. From here: leave the climbers unpinched until the top wire and tie their side shoots along each wire at the monthly cohort-ties pass."
     category: general
