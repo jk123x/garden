@@ -3,12 +3,16 @@ type: fruit
 location: Backyard
 zones:
   - 4
-health: "11 Nov 2026 (IMG_4348): the compact bush by the studio door. Dense and pushing new flush; the older leaves still carry yellow blotches and pale margins (the known chlorosis, don't re-treat), the new growth is coming in green. All 2026 scale and ant programs closed."
+health: "30 Nov 2026 (IMG_4572): dense, vigorous, small green fruit set. Most leaves, including full-size ones from this spring, are blotchy: green along the veins, yellow-green patches between. That is a trace-element mottle (manganese/zinc type), not the old magnesium or scale story, and the grapefruit shows a milder version of the same thing. One trace element drench set as the job."
+urgency: week
+nextAction: "Trace elements on the orange and the grapefruit: 1) buy a small tub of citrus trace element mix at Bunnings, 2) mix one 9L can per tree at the label rate, 3) pour it over damp soil under the canopy, clear of the trunk. Don't double the rate; because more than the label burns roots. Same session as the December feed is fine"
 healthStatus: monitor
 lastAssessed: 2026-11
 notes: Larger backyard citrus near the sage. The leaf colour and density are genuinely good — this tree is getting what it needs. The Mexican Sage is growing right into its canopy though, which reduces airflow. When the sage gets its post-flowering cutback, that'll create space. Keep up regular feeding — citrus are heavy feeders. Last fed April 15 2026 — had been 2 months since the previous feed. Keep to a regular 6-8 week feeding schedule through the growing season.
 image: /images/winter-2026/IMG_2303.jpg
 photos:
+  - src: /images/spring-2026/IMG_4572.jpg
+    caption: "Blotchy yellow-green mottle between green veins, small fruit set (30 Nov 2026)"
   - src: /images/spring-2026/IMG_4348.jpg
     caption: "Orange (front left) and lime (behind, against the window) (11 Nov 2026)"
   - src: /images/winter-2026/IMG_2303.jpg
@@ -18,6 +22,9 @@ photos:
   - src: /images/plants/IMG_2086.jpg
     caption: After the oil + feed session, 30 Jul 2026
 log:
+  - date: "2026-11-30"
+    entry: "Photo check (IMG_4572): mottle between green veins on most leaves, new full-size ones included, so it is not just old leaves waiting to be replaced (supersedes the 11 Nov read). Trace-element pattern, manganese/zinc type. Grapefruit shows a milder version. One trace element drench on both trees set as the Do now job, response check on new growth 25 Jan."
+    category: general
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4348, IMG_4347), position confirmed by Jay: the orange is the compact bush by the studio door. Dense and flushing; older leaves still yellow-blotched, new flush green. Nothing needed, because the blotching is the known chlorosis on old leaves and they get replaced by the flush."
     category: general
@@ -70,6 +77,11 @@ log:
     entry: "Sugarcane mulched (approximate date, reconstructed 23 Oct 2026 from Jay's memory: 6-8 months before)."
     category: mulch
 tasks:
+  - months:
+      - 1
+    day: 25
+    task: "Trace element response check on the orange and grapefruit: look at leaves grown since the early December drench. Even green = done for the year. Still blotchy between the veins = one more 9L can of trace element mix per tree at the label rate, then stop. The old blotchy leaves never fix themselves, so only judge the new ones"
+    category: feed
   - months:
       - 9
     task: "Late-winter feed: Experts Choice fruit & citrus, LIGHT dose, scattered under the outer canopy edge (not against the trunk) and watered in. Light on purpose: soft nitrogen-fed growth is exactly what gall wasps lay eggs into."

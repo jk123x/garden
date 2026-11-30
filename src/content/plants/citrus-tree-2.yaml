@@ -3,7 +3,7 @@ type: fruit
 location: Backyard
 zones:
   - 4
-health: "30 Nov 2026 (IMG_4570, IMG_4571): tree is vigorous and has put on a big flush since the hard prune. The inner, older leaves are properly green, so the magnesium story is closed. The pale look now is all in the new outer leaves: lime-green with a darker green vein net, which is new growth still hardening plus a mild trace-element (manganese/iron) pattern. No more Epsom. One ripe fruit hanging and small green fruit set."
+health: "30 Nov 2026 (IMG_4570, IMG_4571): tree is vigorous and has put on a big flush since the hard prune. The inner, older leaves are properly green, so the magnesium story is closed. The pale look now is all in the new outer leaves: lime-green with a darker green vein net, which is new growth still hardening plus a mild trace-element (manganese/iron) pattern. No more Epsom. The orange shows the same pattern more strongly, so both trees get one trace element drench (job on the orange card). One ripe fruit hanging and small green fruit set."
 healthStatus: good
 lastAssessed: 2026-11
 image: /images/winter-2026/IMG_2291.jpg
@@ -24,6 +24,9 @@ photos:
     caption: April 2026 assessment
 notes: "Grapefruit — ID confirmed by Jay July 2026 (was 'unknown backyard citrus'). Fairly big tree out the back, near the deck. The pale lime-green tone compared to the orange suggests it's not getting enough nutrients — being treated with regular feeds + Epsom. Same citrus care as the others: light Experts Choice doses only (gall wasp caution), gall checks each winter/spring."
 log:
+  - date: "2026-11-30"
+    entry: "Plan revised same day after the orange photo (IMG_4572) showed the same vein-net pattern more strongly: trace element drench brought forward on both trees instead of waiting for a 28 Dec recheck. Job and the 25 Jan response check live on the orange card."
+    category: general
   - date: "2026-11-30"
     entry: "Colour check from photos (IMG_4570, IMG_4571): older inner leaves are green, so the 23 Oct Epsom worked and magnesium is done. The paleness is the new outer flush: big lime-green leaves with a green vein net. Read: new growth not yet hardened, a hungry tree mid-flush, and a mild manganese/iron-type pattern. Plan: no more Epsom, December light Experts Choice feed as scheduled, recheck the same leaves 28 Dec."
     category: general
@@ -139,8 +142,3 @@ tasks:
     task: "Epsom response check: the older leaves should have greened up since the 23 Oct magnesium dose. Greener = done, nothing more. Still pale all over, oldest leaves worst = it was nitrogen: Experts Choice fruit & citrus at HALF the bag rate at the dripline, watered in, and the December feed is then skipped"
     category: feed
     completed: 2026-11
-  - months:
-      - 12
-    day: 28
-    task: "Colour recheck on the big outer leaves: hold one up to the light. Even mid-green = done, the flush has hardened. Still lime with a dark green vein net = trace elements: 1) buy a citrus trace element mix (Bunnings, small tub), 2) mix one 9L can at the label rate, 3) pour it over the root zone on damp soil. Don't use Epsom again: the old leaves are green, so it isn't magnesium"
-    category: feed

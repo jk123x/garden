@@ -3,12 +3,14 @@ type: fruit
 location: Backyard
 zones:
   - 2
-health: "11 Nov 2026 (IMG_4348, IMG_4350): strong recovery from the 22 July gall renovation prune. Glossy dark new growth all over the frame, good density, no pale leaves. Minimal-care regime stands: no feed until 2027, hot-day hose row only."
-healthStatus: monitor
+health: "30 Nov 2026 (IMG_4573): the best-looking citrus out the back. Dense glossy dark green from the ground up, pale new flush at the tips (normal), small fruit set. Fully recovered from the 22 July gall renovation prune. Minimal-care regime stands: no feed until 2027, heat-day hose row only."
+healthStatus: good
 lastAssessed: 2026-11
 notes: "Growing next to sage plants near the back deck. LOW-PRIORITY TREE (Jay's call, July 2026): minimal-care regime after the gall renovation prune. Rules: no fertiliser until autumn 2027, no further pruning while it recovers, irrigation covers water. The one standing job is the annual winter gall snip (in tasks) — without it the gall load rebuilds and the tree goes back to producing nothing. Optional extras (whitewash, netting, leaf-miner oil) deliberately dropped. Leaf miner history: cosmetic, ignore. Gall ID rule: sausage swelling mid-stem between joints = gall; swelling at a branch fork = normal wood."
 image: /images/plants/IMG_2087.jpg
 photos:
+  - src: /images/spring-2026/IMG_4573.jpg
+    caption: "Dense dark glossy canopy, pale new tips, four months after the renovation (30 Nov 2026)"
   - src: /images/spring-2026/IMG_4348.jpg
     caption: "Lime against the window, regrown since the July renovation (11 Nov 2026)"
   - src: /images/winter-2026/IMG_2302.jpg
@@ -16,6 +18,9 @@ photos:
   - src: /images/plants/IMG_2087.jpg
     caption: After the gall renovation prune, Jul 2026
 log:
+  - date: "2026-11-30"
+    entry: "Photo check (IMG_4573): dense, dark and glossy all over, pale new flush at the tips only, small fruit set. Status monitor to good. Nothing needed, because the colour is even and the no-feed regime is clearly working."
+    category: general
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4348, IMG_4350), position confirmed by Jay: the lime is the taller tree against the studio window. Strong glossy regrowth all over the frame since the July renovation, no pale leaves. Status struggling to monitor. Nothing needed, because the minimal-care regime is working; still no feed until 2027."
     category: general
