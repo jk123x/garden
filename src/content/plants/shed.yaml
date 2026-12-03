@@ -8,6 +8,9 @@ urgency: later
 nextAction: "Shed clean-out: 1) Buy hooks, 2 shelf brackets and a plank, 2 latching tubs, 8g x 30mm timber screws, contractor bags, mask and gloves. 2) On a dry day empty everything onto a tarp and sort: keep, elsewhere, bin, hazardous. 3) Vacuum the webs, sweep, screw the controller back on, fix the light, put up the hooks and the high shelf, then load back only the keep pile. Don't bin liquid paint, it goes to a Paintback drop-off. Full plan and tick lists on the Shed page."
 notes: "Tracking entry, not a plant. The full clean-out plan, layout drawing, shopping list and repair steps live on the /shed page (planned 22 Nov 2026). Layout decided with Jay: he does not store much and does not want shelving units, so it is mower at the far end, long tools on hooks on the controller wall, ONE high plank shelf for the bottles and anything poisonous (toddler reach), two latching tubs under it for open fertiliser bags, hand-tool hooks at the door. Door swings out; Jay (187cm) stands comfortably inside. The light is a stuck-on battery or rechargeable unit, not wired. Jay does not know where the controller's power point is: follow the cable when the shed is empty. When Jay reports the clean-out done: log it, clear urgency/nextAction, set healthStatus good, and trim the /shed page down to the 'where everything goes' reference."
 log:
+  - date: "2026-12-03"
+    entry: "Jay: a mostly empty fertiliser bag was left open outside by the shed and some is spilt on the shed floor, same day as the flies in the taro corner. Advice: close or empty the bag today (flies, rats, and the two-year-old), sweep the spill whenever and scatter it on a bed. This is what the two latching tubs in the shed plan are for."
+    category: general
   - date: "2026-11-22"
     entry: "Clean-out planned in chat with Jay: layout, shopping list (about $120 to $140) and order of work written up on the /shed page. Nothing done yet."
     category: general

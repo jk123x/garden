@@ -4,27 +4,37 @@ location: Backyard back bed (one beside the citrus, one nearer the table) + prob
 zones:
   - 1
   - 4
-health: "11 Nov 2026 (IMG_4350, IMG_4367): two knee-to-waist-high mounds of soft needle foliage in the back bed, healthy green, a few small white flowers. The one beside the citrus has a thin skirt on the hose side."
+health: "1 Dec 2026 (IMG_4586-4590): trimmed, some sides cut deeper than 5-10cm to clear the neighbours. Every cut stem still carries leaves, no bare brown stubs, pale new tips already pushing. Healthy and growing fast; open and whippy rather than dense, which is what fast growth between trims looks like."
 healthStatus: healthy
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/spring-2026/IMG_4350.jpg
 photos:
+  - src: /images/spring-2026/IMG_4586.jpg
+    caption: "Beside the citrus, after the December trim (1 Dec 2026)"
+  - src: /images/spring-2026/IMG_4588.jpg
+    caption: "By the window behind the lamb's ear and kangaroo paws, after the trim (1 Dec 2026)"
+  - src: /images/spring-2026/IMG_4589.jpg
+    caption: "Beside the strawberries and yellow buttons, after the trim (1 Dec 2026)"
   - src: /images/spring-2026/IMG_4350.jpg
     caption: "The one beside the citrus, hose along its base (11 Nov 2026)"
   - src: /images/spring-2026/IMG_4367.jpg
     caption: "Both back-bed shrubs, left and centre (11 Nov 2026)"
-notes: "Westringia fruticosa (coastal rosemary), ID from the Nov 2026 photo round: soft needle leaves in whorls, small white flowers; Jay agrees and likes them. Card added at his request. Jay believes there is one out the front too: that fits the needle-leaf, lilac-flowered shrub by the front fence next to the chalk sticks (IMG_2268, IMG_2319), which was never ID'd (a lilac-flowered westringia variety). NOT the same plants as the big round front domes on the Westringia card. Native: Osmocote Native only, never Richgro. Tough, drought-hardy once established. Shape rule: light trims after each flush keep it dense; never cut into bare brown wood, it does not reshoot from it."
+notes: "Westringia fruticosa (coastal rosemary), ID from the Nov 2026 photo round: soft needle leaves in whorls, small white flowers; Jay agrees and likes them. Card added at his request. Jay believes there is one out the front too: that fits the needle-leaf, lilac-flowered shrub by the front fence next to the chalk sticks (IMG_2268, IMG_2319), which was never ID'd (a lilac-flowered westringia variety). NOT the same plants as the big round front domes on the Westringia card. Native: Osmocote Native only, never Richgro. Tough, drought-hardy once established. Shape rule: light trims after each flush keep it dense; never cut into bare brown wood, it does not reshoot from it. The test for any cut is leaves left below it on that stem, not a centimetre count, so cutting a side back harder to clear a neighbour is fine while the stub is still leafy (Jay did this 1 Dec 2026, all good). Fast grower: an extra trim any time Sept-March is fine whenever it leans on a neighbour."
 tasks:
   - months:
       - 12
       - 3
-    task: "Shape trim (scissors): grab-and-snip the outer 5-10cm of soft growth all over each shrub, following its natural mound. Stop where the stems turn bare and brown. Don't cut into bare wood; because coastal rosemary does not reshoot from it and a light trim after each flush is what keeps it dense"
+    task: "Shape trim (scissors): grab-and-snip the outer 5-10cm of soft growth all over each shrub, following its natural mound, and go deeper on any side leaning on a neighbour. Every cut must leave leaves below it on that stem. Don't cut into bare brown wood; because coastal rosemary does not reshoot from it and a trim after each flush is what keeps it dense"
     category: prune
+    completed: "2026-12"
   - months:
       - 9
     task: "Feed: Osmocote Native, one small handful scattered under each shrub and watered in. Don't use Richgro or any all-purpose feed; because natives burn on the phosphorus"
     category: feed
 log:
+  - date: "2026-12-01"
+    entry: "December shape trim done (Jay, IMG_4586-4590). Some sides cut back further than 5-10cm to protect nearby plants; the shrubs have been growing very fast. Photo check: all cuts landed in leafy growth, no bare wood exposed, nothing to fix. December row marked done."
+    category: prune
   - date: "2026-11-11"
     entry: "Hose-side skirt trimmed on the shrub beside the citrus (Jay), part of the hose-line tidy."
     category: prune

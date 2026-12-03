@@ -5,7 +5,7 @@ zones:
   - 1
 health: "11 Nov 2026 (IMG_4375): rosette bigger again, upright and healthy; a few old outer leaves yellow at the tips (normal cycling). No spear. The needle-leaf mat at its base is old banksia (Jay), leave it."
 healthStatus: healthy
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2265.jpg
 photos:
   - src: /images/spring-2026/IMG_4375-needles.jpg
@@ -18,19 +18,16 @@ photos:
     caption: In the banksia bed (6 Aug 2026)
   - src: /images/field/IMG_2110.jpg
     caption: First recorded, July 2026 (marked up on Field Notes)
-notes: "First recorded July 2026 — spotted during the feijoa photo session, previously assumed to be part of the dianella/kangaroo paw clumps but clearly a different plant: leaves are 5-8cm wide, soft and pleated, twice the width of anything else in the bed, rising from a thick fleshy rosette base (spiral wrap, not a dianella's flat fan). LEADING ID: young Doryanthes excelsa (gymea lily). Jay's observation seals the lean — it has never flowered and just holds its rosette shape year after year (like the front-yard bird's nest fern's habit). That's classic pre-maturity gymea: they sit as a static architectural rosette for 8-15 years before the first flower. A crinum would have flowered most summers by now. Care = exactly what Jay already does: nothing plus an occasional tidy of spent outer leaves at the base. Confirmation whenever it finally flowers: a 2-4m spear with a red head = gymea, white spidery clusters = crinum after all. Note for the future: a maturing gymea gets BIG (rosette 2m+ wide) — placement decision for future Jay."
+notes: "First recorded July 2026 — spotted during the feijoa photo session, previously assumed to be part of the dianella/kangaroo paw clumps but clearly a different plant: leaves are 5-8cm wide, soft and pleated, twice the width of anything else in the bed, rising from a thick fleshy rosette base (spiral wrap, not a dianella's flat fan). LEADING ID: young Doryanthes excelsa (gymea lily). Jay's observation seals the lean — it has never flowered and just holds its rosette shape year after year (like the front-yard bird's nest fern's habit). That's classic pre-maturity gymea: they sit as a static architectural rosette for 8-15 years before the first flower. A crinum would have flowered most summers by now. Care = exactly what Jay already does: nothing plus an occasional tidy of spent outer leaves at the base. Confirmation whenever it finally flowers: a 2-4m spear with a red head = gymea, white spidery clusters = crinum after all. Note for the future: a maturing gymea gets BIG (rosette 2m+ wide) — placement decision for future Jay. ID STATUS (3 Dec 2026): Jay doubts gymea, he has seen no dramatic flower in 6 years here. Not settled either way: gymeas are known for sitting 10+ years, sometimes decades, without flowering in Melbourne, especially with shade from a street tree, so no flower does not rule it out, while a crinum would have shown white flowers most summers. Only a flower names it. No watch row: a spear that size announces itself. Do not re-ask."
 tasks:
-  - months:
-      - 12
-      - 1
-      - 2
-    task: "Flower spear watch: look for a thick stalk rising from the centre of the rosette. If one appears, photograph it: a 2-4m spear with a red head confirms gymea, a shorter stem of white or pink trumpets means crinum. No stalk = nothing to do."
-    category: general
   - months:
       - 9
     task: "Feed: Osmocote Native, standard dose, scattered round the rosette and watered in. Gymeas need years of growth before they spear, feeding is how you shorten that"
     category: feed
 log:
+  - date: "2026-12-03"
+    entry: "Jay: no flower, and he does not think it is a gymea, having never seen a dramatic flower in the 6 years he has lived here. Flower spear watch row deleted (a 2-4m spear needs no reminder). ID left as probable, doubt recorded in notes."
+    category: general
   - date: "2026-11-11"
     entry: "Needle mat resolved (Jay): it is old banksia, not asparagus fern and not sedum. My weed call was wrong. Needle whorls on red-brown stems fit a low needle-leaf banksia. Nothing to pull, no regrowth watch."
     category: general

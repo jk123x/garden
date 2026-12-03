@@ -5,7 +5,7 @@ zones:
   - 4
 health: Pine bark mulch down April 2026 (debris cleared first). Moderate coverage growing along the west side fence and up into the pergola. Not as dense as the back fence but filling in. Stems healthy and climbing.
 healthStatus: good
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2280.jpg
 photos:
   - src: /images/spring-2026/IMG_4459.jpg
@@ -64,8 +64,11 @@ tasks:
     task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. tie the newest runners into the remaining bare trellis while they're still supple Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage."
     category: general
     repeat: monthly
-    completed: 2026-11
+    completed: "2026-12"
 log:
+  - date: "2026-12-01"
+    entry: "December training and cohort ties done (Jay, all three runs). December row marked done."
+    category: general
   - date: "2026-11-22"
     entry: "Jay's photos IMG_4459/4460/4474/4475 (west path, both ends) with the question: is the misshapen fence stable enough now. Jasmine: full flower along the whole run, dense mid-run, thin trained single leaders at the back end with bare mesh still to fill, new runners on the top mesh. Structure as photographed: paling fence and the tall posts read plumb against the house and roof lines; what is out of shape is the steel mesh (top section above the palings bows and arches between posts, the mesh line wanders mid-run, one lower sheet at the back end leans out at the foot). Verdict given: mesh distortion is cosmetic, the posts carry the load and look sound; stable enough provided each post passes a push test and the leaning lower sheet is fixed or tied back. Keep growth above the paling line thin (that is the wind lever). No earlier fence discussion was on the card."
     category: general

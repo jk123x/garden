@@ -5,7 +5,7 @@ zones:
   - 2
 health: "11 Nov 2026 (IMG_4344, IMG_4359, IMG_4362): much greener and denser than August across the middle. Worn to bare soil in two play spots, under the basketball hoop by the roller door and the strip in front of the raised beds, and the side path past the beds is a dirt track. Wear from feet, not disease. Mow + feed cadence is the whole program, no aerating, no reseeding."
 healthStatus: monitor
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/plants/IMG_0978.jpg
 photos:
   - src: /images/spring-2026/IMG_4344.jpg
@@ -25,6 +25,7 @@ tasks:
       - 12
     task: "Summer feed: Sudden Impact for Lawns at the bag rate, spread evenly and watered in the same day. Do it on a mild morning, never ahead of a 35° day or it burns. Eight weeks after the October feed"
     category: feed
+    completed: "2026-12"
   - months:
       - 4
     task: "Autumn feed: Sudden Impact for Lawns at the bag rate, evenly, watered in. The autumn feed is what holds buffalo's winter colour, so don't skip it. Last feed until October"
@@ -50,7 +51,7 @@ tasks:
     task: Mow only when it looks shaggy. Blade high, 40-50mm. Never take more than a third off in one cut
     category: general
     repeat: monthly
-    completed: "2026-11"
+    completed: "2026-12"
   - months:
       - 5
       - 6
@@ -69,6 +70,12 @@ tasks:
     category: general
     completed: 2026-11
 log:
+  - date: "2026-12-03"
+    entry: "Fed with Sudden Impact for Lawns (Jay). December feed row marked done. Next feed is the February row."
+    category: feed
+  - date: "2026-12-01"
+    entry: "Mowed (Jay). December mow row marked done."
+    category: general
   - date: "2026-11-11"
     entry: "Jay: he already moves the basketball hoop regularly so it never sits in one spot. Hoop-shuffle item withdrawn; the wear is just use. Don't suggest it again."
     category: general

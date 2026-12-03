@@ -18,18 +18,17 @@ photos:
     caption: Over the flower-bed corner (6 Aug 2026)
   - src: /images/plants/IMG_0982.jpg
     caption: April 2026 assessment
-notes: Hymenosporum flavum. 4+ metres tall. The sparse canopy that looked concerning in the original silhouette photo is actually partly by design — Jay pruned lower branches to improve light for understorey plants. The remaining leaves look dark green and healthy where visible in the newer photos (0981-0982). Still semi-deciduous so some thinning in autumn is expected. The tree structure looks fine — no major dieback or dead branches visible. Pruning dropped from the plan July 2026 — canopy is too high to reach safely and it doesn't need it; don't re-add prune tasks.
+notes: Hymenosporum flavum. About 6 metres tall (Jay, 1 Dec 2026), nothing on it is reachable, so no row may ever ask for a cut, including shortening a lateral. The sparse canopy that looked concerning in the original silhouette photo is actually partly by design — Jay pruned lower branches to improve light for understorey plants. The remaining leaves look dark green and healthy where visible in the newer photos (0981-0982). Still semi-deciduous so some thinning in autumn is expected. The tree structure looks fine — no major dieback or dead branches visible. Pruning dropped from the plan July 2026 — canopy is too high to reach safely and it doesn't need it; don't re-add prune tasks.
 tasks:
-  - months:
-      - 12
-    task: "Midday shade check on the orange: stand at the orange at midday and look at its crown. In the frangipani's long lateral's shadow = shorten that lateral by about a third, back to an upward side branch, never a stub (flowering is over by now, and a shorter limb snaps less in summer wind). While there, look at the lawn under the limb: a patch gone thin and open with bare soil between runners while the rest stays tight = same trigger, shorten the lateral. Orange crown in sun and lawn tight = leave the tree alone. The jasmine takes shade fine, ignore it."
-    category: prune
   - months:
       - 9
     task: "Feed: Richgro All Purpose, normal dose, scattered over the root zone out to the dripline and watered in. Keep it off the trunk."
     category: feed
     completed: 2026-07
 log:
+  - date: "2026-12-01"
+    entry: "December shade check on the orange deleted. Jay: the tree is about 6 metres tall and he cannot reach it to trim even if he wanted to. The long lateral stays as it is."
+    category: general
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4355, IMG_4356, IMG_4361): flowering heavily. Nothing needed, because it is healthy and the flower drop is just litter."
     category: general

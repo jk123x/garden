@@ -5,7 +5,7 @@ zones:
   - 2
 health: "30 Nov 2026 (IMG_4573): the best-looking citrus out the back. Dense glossy dark green from the ground up, pale new flush at the tips (normal), small fruit set. Fully recovered from the 22 July gall renovation prune. Minimal-care regime stands: no feed until 2027, heat-day hose row only."
 healthStatus: good
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 notes: "Growing next to sage plants near the back deck. LOW-PRIORITY TREE (Jay's call, July 2026): minimal-care regime after the gall renovation prune. Rules: no fertiliser until autumn 2027, no further pruning while it recovers, irrigation covers water. The one standing job is the annual winter gall snip (in tasks) — without it the gall load rebuilds and the tree goes back to producing nothing. Optional extras (whitewash, netting, leaf-miner oil) deliberately dropped. Leaf miner history: cosmetic, ignore. Gall ID rule: sausage swelling mid-stem between joints = gall; swelling at a branch fork = normal wood."
 image: /images/plants/IMG_2087.jpg
 photos:
@@ -18,6 +18,9 @@ photos:
   - src: /images/plants/IMG_2087.jpg
     caption: After the gall renovation prune, Jul 2026
 log:
+  - date: "2026-12-03"
+    entry: "Fed (Jay, with the orange and grapefruit). Product: the fruit and veg fertiliser from the shed (Jay; the Experts Choice bag). This is the first feed since the July 2026 renovation, ahead of the planned March 2027 one; the tree was dense, dark and fruiting on 30 Nov so it can carry it. No more feed before March."
+    category: feed
   - date: "2026-11-30"
     entry: "Photo check (IMG_4573): dense, dark and glossy all over, pale new flush at the tips only, small fruit set. Status monitor to good. Nothing needed, because the colour is even and the no-feed regime is clearly working."
     category: general
@@ -83,7 +86,7 @@ tasks:
     completed: 2026-07
   - months:
       - 3
-    task: "Autumn feed, the first feed since the 2026 gall renovation: Experts Choice fruit & citrus, LIGHT dose at the dripline, watered in. If the tree is still pushing pale soft shoots, wait a month; feed hardened growth, not the flush."
+    task: "Autumn feed: Experts Choice fruit & citrus, LIGHT dose at the dripline, watered in. If the tree is still pushing pale soft shoots, wait a month; feed hardened growth, not the flush."
     category: feed
     completed: 2026-07
   - months:

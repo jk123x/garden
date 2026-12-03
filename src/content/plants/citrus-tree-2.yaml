@@ -5,7 +5,7 @@ zones:
   - 4
 health: "30 Nov 2026 (IMG_4570, IMG_4571): tree is vigorous and has put on a big flush since the hard prune. The inner, older leaves are properly green, so the magnesium story is closed. The pale look now is all in the new outer leaves: lime-green with a darker green vein net, which is new growth still hardening plus a mild trace-element (manganese/iron) pattern. No more Epsom. The orange shows the same pattern more strongly, so both trees get one trace element drench (job on the orange card). One ripe fruit hanging and small green fruit set."
 healthStatus: good
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2291.jpg
 photos:
   - src: /images/spring-2026/IMG_4570.jpg
@@ -24,6 +24,12 @@ photos:
     caption: April 2026 assessment
 notes: "Grapefruit — ID confirmed by Jay July 2026 (was 'unknown backyard citrus'). Fairly big tree out the back, near the deck. The pale lime-green tone compared to the orange suggests it's not getting enough nutrients — being treated with regular feeds + Epsom. Same citrus care as the others: light Experts Choice doses only (gall wasp caution), gall checks each winter/spring."
 log:
+  - date: "2026-12-03"
+    entry: "December sunshade clearance prune done (Jay): a light tidy of the shoots reaching the retractable shade. December check row marked done; it comes back in February."
+    category: prune
+  - date: "2026-12-03"
+    entry: "Fed (Jay, with the orange and lime). December summer feed row marked done. Product: the fruit and veg fertiliser from the shed (Jay; the Experts Choice bag). The trace element drench (job on the orange card) is still open."
+    category: feed
   - date: "2026-11-30"
     entry: "Plan revised same day after the orange photo (IMG_4572) showed the same vein-net pattern more strongly: trace element drench brought forward on both trees instead of waiting for a 28 Dec recheck. Job and the 25 Jan response check live on the orange card."
     category: general
@@ -94,6 +100,7 @@ tasks:
       - 12
     task: "Summer feed: Experts Choice fruit & citrus, LIGHT dose, half what the bag says, scattered at the dripline and watered in. The tree was hard-pruned in Aug 2026 and will flush hard anyway; feeding it up just makes gall wasp bait."
     category: feed
+    completed: "2026-12"
   - months:
       - 3
     task: "Autumn feed: Experts Choice fruit & citrus, LIGHT dose at the dripline, watered in. Last feed before winter. Skip it if the tree is still pushing pale soft shoots from the summer feed: that is the gall wasp target, not a hungry tree."
@@ -119,6 +126,7 @@ tasks:
       - 2
     task: "Sunshade clearance check: any shoot within 20cm of the extended sunshade, cut it 40cm below the shade line to a bud, watershoots out at the limb. Clear = done."
     category: prune
+    completed: "2026-12"
   - months:
       - 7
       - 8

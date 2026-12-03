@@ -5,7 +5,7 @@ zones:
   - 4
 health: "11 Nov 2026 (IMG_4369-4372): laundry end dense, in full flower and bulging well off the fence. The three young plants are all alive, dark-leaved and flowering, set up as fans: sideways ties along the bottom two wires plus one climber each tied straight up (done 11 Nov). Weeded round all three the same day. Possum nibbling on the top wires accepted. Richgro down 10 Nov."
 healthStatus: monitor
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2312.jpg
 photos:
   - src: /images/spring-2026/IMG_4370.jpg
@@ -106,7 +106,7 @@ tasks:
     task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. tie the newest batch of runners into the remaining laundry-side gaps while they're still supple — each month's growth is a fresh chance to fill fence Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage."
     category: general
     repeat: monthly
-    completed: 2026-11
+    completed: "2026-12"
   - months:
       - 10
       - 11
@@ -125,6 +125,9 @@ tasks:
     category: mulch
     completed: 2026-09
 log:
+  - date: "2026-12-01"
+    entry: "December training and cohort ties done (Jay, all three runs). December row marked done."
+    category: general
   - date: "2026-11-30"
     entry: "Jay: the replacement jasmine planted 28 Oct is holding up ok, he believes. Settle check row closed."
     category: general

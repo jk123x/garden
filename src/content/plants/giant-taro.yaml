@@ -6,7 +6,7 @@ zones:
   - 4
 health: "11 Nov 2026 (IMG_4368): one plant with a creeping trunk. The old trunk lies along the ground and curves round to the upright growing end, which carries two leaves, smaller than the August pair. Jay half-buried the exposed length 11 Nov. Alive and pushing; the size comes back with heat."
 healthStatus: good
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2310.jpg
 photos:
   - src: /images/spring-2026/IMG_4368.jpg
@@ -51,7 +51,17 @@ tasks:
       - 12
     task: "Summer top-up: Richgro All Purpose, normal dose round the base, watered in. Heavy feeder in full growth, the September dose is spent by now"
     category: feed
+    completed: "2026-12"
 log:
+  - date: "2026-12-03"
+    entry: "Jay on the flies in the taro and shed corner: not tiny, they look almost like bushflies. Read: ordinary house or bush flies drawn by the fertiliser spread that day plus the torn passionfruit, not fruit fly (fruit fly is reddish-brown with yellow patches, not grey). Advice: fruit picked up and binned, fertiliser watered in and bark pulled back over it. Still thick after a week with a bad smell = something dead under or behind the shed."
+    category: general
+  - date: "2026-12-03"
+    entry: "Photo check (IMG_4607, IMG_4608, video IMG_4609): one full leaf and a new one unrolling, trunk firm, no rot at the base, fertiliser granules visible on the soil. Small flies resting on the shed wall and soil in this corner; not a taro problem, they are there for the torn passionfruit and the damp compost. Nothing needed on the plant."
+    category: general
+  - date: "2026-12-03"
+    entry: "Fed with Richgro All Purpose (Jay), same day as the muehlenbeckias. December top-up row marked done."
+    category: feed
   - date: "2026-11-11"
     entry: "CORRECTION (Jay): nothing fell off. The taro is one plant: the length lying on the bark is its own trunk, which runs along the ground and curves round to the upright growing end. It was sitting proud of the soil, so Jay half-buried it. My 'fallen trunk piece' read and the green-bin instruction were wrong. Advice given: leave the plant where it is, no move; a taro trunk that lies down roots along its length where it touches soil, which anchors and feeds it. Keep the buried part shallow and the growing tip clear."
     category: general

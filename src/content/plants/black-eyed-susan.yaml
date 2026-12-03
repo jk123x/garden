@@ -13,6 +13,9 @@ photos:
   - src: /images/spring-2026/IMG_4323.jpg
     caption: "First flowers open, 9 Nov 2026. Raised bed with the achillea and Caradonna reshoots behind"
 log:
+  - date: "2026-12-01"
+    entry: "Jay: not flowering yet, so no deadheading in December. December deadhead row hidden for the month; it comes back in January."
+    category: general
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4363, IMG_4358): the big clump is flowering. The bed's steel wall is bowed out of shape on the lawn side where it gets leaned and stepped on; cosmetic, nothing needed for the plant."
     category: general
@@ -53,3 +56,4 @@ tasks:
       - 3
     task: "Deadhead: the trigger is petals dropped and a bare dark cone left. Snip each spent stem back to the next side bud or leaf pair, not just the head. Cutting only the cone leaves a bare stalk and no new flower"
     category: general
+    completed: "2026-12"

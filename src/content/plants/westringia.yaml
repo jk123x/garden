@@ -5,8 +5,11 @@ zones:
   - 1
 health: "10 Nov 2026: both domes renovated the same day. Dome 1 taken to the ground (IMG_4328/4329), a 10-15cm woody crown with a few leafy basal sprigs. Dome 2 cut to about 30cm (IMG_4330/4331), a wide radiating crown of thick clean-cut poles with plenty of low leafy twigs around it, the better of the two. Caveat: dichondra threads through this bed, so some of the low green under both is groundcover, not the shrub. Verdict on reshooting due 20 Dec."
 healthStatus: healthy
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 log:
+  - date: "2026-12-03"
+    entry: "Second can of Eco-Seaweed on both stumps (Jay). That is the last one, seaweed plan complete. Row marked done. Next is the 20 Dec stump check."
+    category: feed
   - date: "2026-11-30"
     entry: "Jay asked whether to keep giving seaweed after 32mm of rain 27-29 Nov. Advice: the second can is still worth doing but not onto saturated soil; moved from 24 Nov to Thu 3 Dec once the ground has drained. That is the last can, then nothing until the 20 Dec scratch test."
     category: general
@@ -73,6 +76,7 @@ tasks:
     day: 3
     task: "Second can of Eco-Seaweed on both westringia stumps (watering can), over the root zone not the cuts. Last one, the plan was two cans. Nothing else: no fertiliser, no extra water."
     category: feed
+    completed: "2026-12"
   - months:
       - 12
     day: 20

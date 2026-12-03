@@ -3,7 +3,7 @@ type: groundcover
 location: Front (nature strip)
 health: First pass weeding done with the xact taproot puller, then mowed. Looking tidier but a second pass is needed once the deeper-rooted weeds regrow.
 healthStatus: good
-lastAssessed: 2026-05
+lastAssessed: 2026-12
 image: /images/plants/IMG_1020.jpg
 photos:
   - src: /images/winter-2026/IMG_2276.jpg
@@ -23,7 +23,7 @@ tasks:
     task: "Mow the nature strip (mower, blade high, catcher on): whenever it looks shaggy, and always before the weeds throw seed stalks. Catcher on so seed heads go in the green bin, not back onto the strip. Never take more than a third off in one cut"
     category: general
     repeat: monthly
-    completed: "2026-11"
+    completed: "2026-12"
   - months:
       - 9
       - 10
@@ -36,6 +36,9 @@ tasks:
     task: "Autumn weed pass (taproot puller): after the first proper autumn rain, pull every rosette before it seeds, then mow. Bare patches bigger than a hand = push in a few buffalo runners and keep them damp for a fortnight."
     category: general
 log:
+  - date: "2026-12-01"
+    entry: "Nature strip mowed (Jay). December mow row marked done."
+    category: general
   - date: "2026-11-11"
     entry: "Nature strip mowed (Jay)."
     category: general

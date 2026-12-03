@@ -7,7 +7,7 @@ health: "30 Nov 2026 (IMG_4572): dense, vigorous, small green fruit set. Most le
 urgency: week
 nextAction: "Trace elements on the orange and the grapefruit: 1) buy a small tub of citrus trace element mix at Bunnings, 2) mix one 9L can per tree at the label rate, 3) pour it over damp soil under the canopy, clear of the trunk. Don't double the rate; because more than the label burns roots. Same session as the December feed is fine"
 healthStatus: monitor
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 notes: Larger backyard citrus near the sage. The leaf colour and density are genuinely good — this tree is getting what it needs. The Mexican Sage is growing right into its canopy though, which reduces airflow. When the sage gets its post-flowering cutback, that'll create space. Keep up regular feeding — citrus are heavy feeders. Last fed April 15 2026 — had been 2 months since the previous feed. Keep to a regular 6-8 week feeding schedule through the growing season.
 image: /images/winter-2026/IMG_2303.jpg
 photos:
@@ -22,6 +22,9 @@ photos:
   - src: /images/plants/IMG_2086.jpg
     caption: After the oil + feed session, 30 Jul 2026
 log:
+  - date: "2026-12-03"
+    entry: "Fed (Jay, with the grapefruit and lime). December summer feed row marked done. Product: the fruit and veg fertiliser from the shed (Jay; the Experts Choice bag). The trace element drench is a separate job and still open."
+    category: feed
   - date: "2026-11-30"
     entry: "Photo check (IMG_4572): mottle between green veins on most leaves, new full-size ones included, so it is not just old leaves waiting to be replaced (supersedes the 11 Nov read). Trace-element pattern, manganese/zinc type. Grapefruit shows a milder version. One trace element drench on both trees set as the Do now job, response check on new growth 25 Jan."
     category: general
@@ -91,6 +94,7 @@ tasks:
       - 12
     task: "Summer feed: Experts Choice fruit & citrus, LIGHT dose, half what the bag says, scattered at the dripline and watered in. The tree was hard-pruned in Aug 2026 and will flush hard anyway; feeding it up just makes gall wasp bait."
     category: feed
+    completed: "2026-12"
   - months:
       - 3
     task: "Autumn feed: Experts Choice fruit & citrus, LIGHT dose at the dripline, watered in. Last feed before winter. Skip it if the tree is still pushing pale soft shoots from the summer feed: that is the gall wasp target, not a hungry tree."

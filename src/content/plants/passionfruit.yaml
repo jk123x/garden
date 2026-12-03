@@ -5,9 +5,11 @@ zones:
   - 4
 health: "11 Nov 2026 (IMG_4346, IMG_4350): the cap is a dense deep-green band along the whole top of the back fence, standing well proud of it, with a lot of green fruit set. Holding the top wire; no runners visibly diving into the jasmine face."
 healthStatus: good
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/plants/IMG_2175.jpg
 photos:
+  - src: /images/spring-2026/IMG_4606.jpg
+    caption: "Green fruit torn open and dropped beside the shed, animal feeding (3 Dec 2026)"
   - src: /images/spring-2026/IMG_4422.jpg
     caption: "17 Nov 2026: cap on the top wire, jasmine rows below after Jay's prune"
   - src: /images/spring-2026/IMG_4350.jpg
@@ -18,8 +20,23 @@ photos:
     caption: The east runner, already past the shed at the laundry side (6 Aug 2026)
   - src: /images/plants/IMG_2175.jpg
     caption: August 2026, after the winter prune
-notes: "Growing on the back (north) fence, tangled in with the star jasmine. The two climbers share the fence, so they compete — passionfruit leaves are larger and 3-lobed vs the jasmine's small glossy ovals. Passionfruit are short-lived (5-7 years) and heavy feeders. STANDING ARRANGEMENT (revised Aug 2026): the vine may run east past the shed as a TRAINED TOP-WIRE CAP over the patchy laundry-side run — two-storey model, same as the back fence: vine owns the top wire, jasmine owns the fence face below (new jasmines climb from the bottom, ~10m east, no conflict for years). Hard rules: the shed ROOF is forbidden (dead mats, gutters, ladder work — cut-and-pull strays while green); runners diving down the fence face come out at each winter prune; dropped fruit along that blind-corner run gets picked up and binned (fruit fly). Exit condition: when the vine declines (it's short-lived) or the jasmine reaches the top wire, the vine gives ground — it's the temporary storey."
+notes: "Growing on the back (north) fence, tangled in with the star jasmine. The two climbers share the fence, so they compete — passionfruit leaves are larger and 3-lobed vs the jasmine's small glossy ovals. Passionfruit are short-lived (5-7 years) and heavy feeders. STANDING ARRANGEMENT (revised Aug 2026): the vine may run east past the shed as a TRAINED TOP-WIRE CAP over the patchy laundry-side run — two-storey model, same as the back fence: vine owns the top wire, jasmine owns the fence face below (new jasmines climb from the bottom, ~10m east, no conflict for years). Hard rules: the shed roof is rake-only (plan agreed with Jay 1 Dec 2026: he cannot reach the roof by hand, so no ladder work, ever; vine that gets up there stays for the season, then at the winter prune the stems are cut at the top wire, the roof piece is left a few weeks to brown and go brittle, and it is raked down from the ground); runners diving down the fence face come out at each winter prune; dropped fruit along that blind-corner run gets picked up and binned (fruit fly). Exit condition: when the vine declines (it's short-lived) or the jasmine reaches the top wire, the vine gives ground — it's the temporary storey."
 log:
+  - date: "2026-12-03"
+    entry: "Dropped and torn fruit picked up on both sides of the shed (Jay). He will keep doing it himself through fruiting; the standing pickup item is removed at his request, don't put it back on the To do list."
+    category: general
+  - date: "2026-12-03"
+    entry: "Jay on the flies in the taro and shed corner: not tiny, they look almost like bushflies. Read: ordinary house or bush flies drawn by the fertiliser spread that day plus the torn passionfruit, not fruit fly (fruit fly is reddish-brown with yellow patches, not grey). Advice: fruit picked up and binned, fertiliser watered in and bark pulled back over it. Still thick after a week with a bad smell = something dead under or behind the shed."
+    category: general
+  - date: "2026-12-03"
+    entry: "Jay found a lot of torn-up green passionfruit on both sides of the shed (IMG_4606) and a cloud of small flies in the taro corner beside it. Read: possums or rats feeding on the roof-side fruit (one hollowed with the pith chewed, the rest dropped and shrivelled), and the flies are on the rotting fruit and the damp composted soil. Flies too small in the photos and video to name. Fruit pickup set as a standing job through fruiting; no netting or deterrents."
+    category: general
+  - date: "2026-12-03"
+    entry: "Fed (Jay), same session as the back citrus, with the fruit and veg fertiliser from the shed. December summer feed row marked done."
+    category: feed
+  - date: "2026-12-01"
+    entry: "December runner patrol done as far as reachable (Jay). Some vine is on the shed roof and stays there. Verdict given: low stakes, no ladder work. Cost is looks, leaf litter held on the roof and any fruit that drops up there. Plan agreed with Jay the same day (rake, he cannot reach the roof by hand): at the winter prune cut those stems at the top wire, let the roof piece brown off for a few weeks, rake it down from the ground. The old shed-roof-forbidden rule is downgraded to keep it off where reachable."
+    category: prune
   - date: "2026-11-17"
     entry: "Rows split with the back jasmine (Jay, IMG_4422): the vine keeps the top wire and the cap above the fence, the jasmine has every wire below. Cap is dense, deep green and carrying a lot of green fruit, some hanging down over the top jasmine row. The line to hold from here: any runner or tendril dropping below the top wire gets cut at the top wire while green (the Nov-Feb runner patrol row)."
     category: general
@@ -51,9 +68,13 @@ tasks:
   - months:
       - 8
       - 9
-    task: "Winter prune (secateurs): cut the tangle back by about a third, dead brown thatch out of the cap, runners diving down the fence face cut out, anything on the shed roof cut and pulled while green. Spare stems carrying green fruit until picked. Fruit forms on the new growth that follows, so this prune sets the crop."
+    task: "Winter prune (secateurs): cut the tangle back by about a third, dead brown thatch out of the cap, runners diving down the fence face cut out, anything on the shed roof: cut its stems at the top wire and leave the roof piece where it is to brown off (no ladder). Spare stems carrying green fruit until picked. Fruit forms on the new growth that follows, so this prune sets the crop."
     category: prune
     completed: 2026-08
+  - months:
+      - 10
+    task: "Rake the dead passionfruit off the shed roof (rake, from the ground): the roof piece cut loose at the winter prune is brown and brittle by now, so hook it with the rake and drag it down in sections, then green bin. Don't climb; because dry vine snaps and comes away without it. Nothing on the roof = nothing to do."
+    category: prune
   - months:
       - 9
     task: "Late-winter feed: Richgro All Purpose, generous dose (heavy feeder), spread over the whole root zone a metre out from the base and watered in. Never piled against the stem: collar rot."
@@ -63,6 +84,7 @@ tasks:
       - 12
     task: "Summer feed: Richgro All Purpose, generous dose over the root zone a metre out from the base, watered in. Flowers are setting fruit now and this is the feed that fills them. Never against the stem."
     category: feed
+    completed: "2026-12"
   - months:
       - 3
     task: "Autumn feed: Richgro All Purpose, normal dose over the root zone, watered in. Last feed before the vine slows; keeps the fruit still on the vine filling."
@@ -77,10 +99,10 @@ tasks:
       - 12
       - 1
       - 2
-    task: "Runner patrol: any runner heading onto the shed roof, or diving down the fence face into the jasmine's mesh, gets cut at the top wire and pulled while green. Left to autumn it dies into a mat you cannot pull. The top wire is the vine's only lane."
+    task: "Runner patrol: cut any runner diving down the fence face into the jasmine at the top wire and pull it out while green. Runners heading for the shed roof: cut the ones you can reach from the ground at the top wire and leave the cut-off piece to brown, it rakes off dry. Don't climb for the rest; because a bit of vine on the shed roof is untidy, not harmful."
     category: prune
     repeat: monthly
-    completed: 2026-11
+    completed: "2026-12"
   - months:
       - 2
       - 3

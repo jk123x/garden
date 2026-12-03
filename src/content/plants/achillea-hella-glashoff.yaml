@@ -41,7 +41,11 @@ tasks:
       - 2
     task: "Deadhead: once a flat head has gone brown, cut that stem back to the next side shoot or leaf below it, or cut the fresh ones for the vase, same effect. Cutting to a side shoot is what brings the second flush in Feb"
     category: prune
+    completed: "2026-12"
 log:
+  - date: "2026-12-01"
+    entry: "Jay: not flowering yet, so no deadheading in December. December deadhead row hidden for the month; it comes back in January."
+    category: general
   - date: "2026-11-09"
     entry: "Photos IMG_4323 and IMG_4324, 9 Nov 2026: ferny mounds healthy in both beds, no flower stems. Nothing needed until the December deadhead/vase row."
     category: general

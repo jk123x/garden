@@ -5,7 +5,7 @@ zones:
   - 1
 health: "Scale treatment CLOSED 8 Sept 2026: eco-oil rounds 1 (6 Aug) and 2 (21 Aug) done, ant-traffic check 8 Sept = no ants, cycle broken. A handful of lemons still ripening on the frame. In recovery from the heavy gall-prune: expect a big spring flush, which is prime gall wasp bait — keep feeds light."
 healthStatus: monitor
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2320.jpg
 photos:
   - src: /images/winter-2026/IMG_2320.jpg
@@ -18,6 +18,9 @@ photos:
     caption: April 2026 assessment
 notes: Front yard lemon tree. Confirmed producing lemons. Last fed April 15 2026 with fruit fertiliser (had been 2 months since previous feed). Epsom salts drench applied April 16 (pre-emptive, given the backyard citrus issues). Front yard conditions clearly suit it better than the backyard spot — possibly better airflow, different microclimate, not crowded by competing plants. Keep to a 6-8 week fruit fertiliser schedule through the growing season. Watch for citrus gall wasp in late winter/spring and prune out any galls before October.
 log:
+  - date: "2026-12-03"
+    entry: "Fed with the fruit and veg fertiliser from the shed (Jay; the Experts Choice bag), same as the back citrus. December summer feed row marked done."
+    category: feed
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4374, wide shot only): leafy with good colour and fruit hanging. Not a close assessment; no job raised."
     category: general
@@ -73,6 +76,7 @@ tasks:
       - 12
     task: "Summer feed: Experts Choice fruit & citrus, LIGHT dose, half what the bag says, scattered at the dripline and watered in. The tree was hard-pruned in Aug 2026 and will flush hard anyway; feeding it up just makes gall wasp bait."
     category: feed
+    completed: "2026-12"
   - months:
       - 3
     task: "Autumn feed: Experts Choice fruit & citrus, LIGHT dose at the dripline, watered in. Last feed before winter. Skip it if the tree is still pushing pale soft shoots from the summer feed: that is the gall wasp target, not a hungry tree."

@@ -5,8 +5,11 @@ zones:
   - 4
 health: "17 Nov 2026 (IMG_4422-4424): the whole back wall is now a one-stem-per-wire espalier in flower, pruned from the solid wall it was. Passionfruit owns the top wire and the cap above the fence, jasmine every wire below. Thin by design right now; side shoots off each row fill it over summer. Top wires above the fence on the studio run still mostly bare."
 healthStatus: healthy
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 log:
+  - date: "2026-12-01"
+    entry: "December training and cohort ties done (Jay, all three runs). December row marked done."
+    category: general
   - date: "2026-11-17"
     entry: "Whole back wall pruned (Jay, IMG_4422-4424): the dense wall behind the table is now a clean espalier, one jasmine stem per wire, flowering along every row. Rows are split with the passionfruit: the vine keeps the top wire and everything above the fence as its cap, the jasmine has every wire below (my read of the photos, Jay did the split). The passionfruit's bare rope stems still climb through the middle of the jasmine face to reach the cap, which is fine. Bee-hotel panel and the studio run past the raised beds done the same way. Done mid-flowering, so some flower went in the bin; no harm to the plant. Expect a shoot from most leaf joints along each row over the next weeks, that is the fill."
     category: prune
@@ -130,4 +133,4 @@ tasks:
     task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. lead the newest laterals into the remaining low gaps while supple Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage."
     category: general
     repeat: monthly
-    completed: 2026-11
+    completed: "2026-12"

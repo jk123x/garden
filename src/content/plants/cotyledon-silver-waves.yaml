@@ -4,9 +4,9 @@ indoor: false
 location: Front yard, near the gate
 zones:
   - 1
-health: Big and healthy, 24 Oct 2026 (IMG_4096). Nothing needed. Orange bell stalk expected from November.
+health: Big and healthy, 24 Oct 2026 (IMG_4096). Nothing needed. No flowers this season, the forming stalks were cut in spring 2026.
 healthStatus: good
-lastAssessed: 2026-10
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2332.jpg
 photos:
   - src: /images/field/IMG_4096.jpg
@@ -29,9 +29,13 @@ tasks:
   - months:
       - 12
       - 1
-    task: "Flower watch: a 30-60cm stalk with drooping orange bells is the main event. Photograph it, then once the bells drop, snip the stalk at the base"
+    task: "Flower watch: a 30-60cm stalk with drooping orange bells is the main event. The forming stalk looks like a weed: a thick grey-pink stem rising from the centre of a leaf rosette, with a nodding knob of buds at the tip. Leave it. Photograph it in flower, then once the bells drop, snip the stalk at the base"
     category: general
+    completed: "2026-12"
 log:
+  - date: "2026-12-03"
+    entry: "Jay thinks he cut the flower stalks off while they were forming, mistaking them for weeds (approx Nov 2026). No harm to the plant, just no orange bells this season; it flowers again next late spring. Flower watch row closed for this season and the look of a forming stalk written into it."
+    category: general
   - date: "2026-11-11"
     entry: "Flower watch row moved to Dec-Jan (Jay): no stalk showing yet and he doesn't want a wait-and-see item on the list in November."
     category: general

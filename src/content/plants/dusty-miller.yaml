@@ -7,6 +7,9 @@ health: "11 Nov 2026: in full yellow-button flower and about twice its winter sp
 healthStatus: healthy
 lastAssessed: 2026-11
 log:
+  - date: "2026-12-03"
+    entry: "Post-flowering shear moved from December to January (Jay): still in flower, the yellow buttons will not finish until then."
+    category: general
   - date: "2026-11-11"
     entry: "Hose-line trim done (Jay): flattened stems along the hose line and over the stepping stones snipped back to the standing clump."
     category: prune
@@ -42,8 +45,7 @@ photos:
 notes: "Tentative ID: Dusty Miller (Jacobaea maritima, syn. Senecio cineraria) — Jay doesn't know its origin, ID from July 2026 photos. Silver woolly leaves, small yellow clustered button flowers when mature. If correct, it's a bulletproof drought-hardy Mediterranean subshrub grown mainly for the silver foliage. The yellow flowers signal a mature plant; many gardeners shear them off to keep the silver foliage dense, but leaving them is harmless. Gets leggy over years — a light shear after flowering keeps it compact. Never needs water once established, dislikes wet feet, no feeding required. Confirm ID when convenient: woolly white felted leaves, deeply lobed, held on whitish stems."
 tasks:
   - months:
-      - 12
-    day: 1
+      - 1
     task: "Shear the mound once the yellow buttons finish (scissors): spent stalks plus the top few cm of foliage off all over, so the silver stays dense. Every cut leaves silver leaves below it. Cut into bare old wood and that stem stays bare. On the strawberry side, take the side stems back to the mound's own footprint, each cut to a leaf: the strawberries own the ground beyond it. No feed, no water, ever."
     category: prune
   - months:

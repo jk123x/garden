@@ -14,6 +14,7 @@ tasks:
       - 2
     task: "Deadhead: when a spike is mostly brown, cut it off just above the first pair of leaves below it, not just the tip. Cutting to leaves is what triggers the second flush. Do the whole clump in one go once about half the spikes are spent."
     category: prune
+    completed: "2026-12"
   - months:
       - 3
       - 4
@@ -31,6 +32,9 @@ tasks:
     category: general
     completed: 2026-09
 log:
+  - date: "2026-12-01"
+    entry: "Jay: not flowering yet, so no deadheading in December. December deadhead row hidden for the month; it comes back in January."
+    category: general
   - date: "2026-11-09"
     entry: "Photo IMG_4323, 9 Nov 2026: reshot from the crown, healthy, dark red stems, no spikes yet. Status dormant to good."
     category: general

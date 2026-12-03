@@ -7,6 +7,9 @@ health: "9 Nov 2026 (IMG_4324): healthy clump of toothed lance-shaped leaves in 
 healthStatus: good
 lastAssessed: 2026-11
 log:
+  - date: "2026-12-01"
+    entry: "Jay: not flowering yet, so no deadheading in December. December deadhead row hidden for the month; it comes back in January."
+    category: general
   - date: "2026-11-09"
     entry: "Photo IMG_4324, 9 Nov 2026: healthy, no buds. Nothing needed until the December deadhead/vase row."
     category: general
@@ -53,3 +56,4 @@ tasks:
       - 3
     task: "Deadhead: cut each spent flower back to the next bud or leaf pair down the stem, or cut the fresh ones for the vase, same effect. Leave the last autumn flush to form seed heads."
     category: general
+    completed: "2026-12"

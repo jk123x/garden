@@ -2,15 +2,11 @@ name: Irrigation (whole garden)
 type: groundcover
 location: Garden-wide
 healthStatus: good
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 irrigation:
-  stage: off
-  schedule: switched off, ran once on 13 Nov
-  since: "2026-11-17"
-urgency: week
-readyFrom: "2026-12-02"
-dueBy: "2026-12-03"
-nextAction: "Switch the controller back on for a 6am Thursday 3 Dec run: 1) turn the dial from Off to Auto; 2) read the days back: every 3 days, one start time, 6am; 3) check the times: zone 1 15 min, zone 2 12 min, zone 3 30 min, zone 4 60 min. Don't run it earlier, the ground is still full from the weekend rain."
+  stage: spring
+  schedule: every 3 days, first run Thu 3 Dec
+  since: "2026-12-01"
 notes: |-
   Tracking entry, not a plant — the garden-wide drip system run by a basic Rainbird controller. ZONE MAP (Jay's audit, 11 Sept 2026; each plant card carries its zone as a chip next to its location): ZONE 1 = POP-UP SPRINKLERS (not drip), the whole front yard: banksia, wattle, westringia domes, cushion bush, dianellas, gymea, chalk sticks + cotyledon, dichondra, front bird's nest fern, lemon, feijoa, all three fence muehlenbeckias (south, east and west fences are all front-yard), miscanthus, front kangaroo paws. ZONE 2 = the lawn pop-ups PLUS a drip line (found 17 Sept 2026, the shrubblers were buried in mulch): the newest flower bed nearest the house (the composted ex-tomato bed: echinacea Sombrero + the achillea's second half, one shrubbler), plus shrubblers at the LIME (best-covered of the back citrus) and through the Mexican sage / strawberry area, probably reaching the back kangaroo paws; those ground-cover areas also get zone 4 water. The orange and grapefruit stay on zone 4. Run time is set for the lawn (12 min, never more than 15) so each shrubbler on this zone delivers only ~5L a run; the frangipani, lily turf and bartlettina live off overspray, and anything on zone 2 that wants more in a heatwave gets a hose soak, never a longer zone 2 run. ZONE 3 = the other flower beds: the achillea's original bed, black eyed susan, Caradonna, and the cutting bed (echinacea + rudbeckia). ZONE 4 = everything else out the back: all three star jasmine runs (east, west, back; ~20 plants between them), the orange and grapefruit (the lime is zone 2), olive, passionfruit, giant taro, blue star fern, Mexican sage, lavender, dusty miller, rosemary, strawberry, native daisies, native violets, the tub-side lily turf, kangaroo paws out the back. Four zones total (confirmed by the audit). REPAIRS DONE 17 Sept 2026: every zone runs, every head checked. Spares in the shed: goof plugs, 4mm off-take barbs, 4mm joiners, riser stakes, 13mm + 19mm end plugs, drip punch plus PC shrubblers and 4mm tube (bought 23 Oct 2026, the full spares kit is now in the shed). Replacing a shrubbler: pull the old body off, hot-water the tube end 10 seconds, push the new one on to the hilt, clip the tube into a riser stake so the head sits above the mulch. Nature strip: not irrigated. Every outdoor plant is tagged; nature strip is unirrigated. Stations 5-6: Jay believes unused, checking. Runs spring/summer, off through autumn/winter (rain covers it). One tap/switch turns the whole thing on. The drip extension to the new east jasmines was plumbed in May 2026, so they're covered the moment it's on.
 
@@ -68,7 +64,8 @@ tasks:
     category: water
     completed: 2026-10
   - months:
-      - 12
+      - 1
+      - 2
     task: "Summer frequency: when the first 30°+ day is in the 7-day forecast, go to 3 days a week (e.g. Mon/Wed/Sat), run times unchanged. Only the frequency changes for heat, never the run time, or the lawn floods again."
     category: water
     heat: 30
@@ -76,6 +73,7 @@ tasks:
       - 12
     task: "Summer line walk: run each zone by hand and walk every line while it runs. Look for dry dripper ends, a puddle at a blown joint, and drippers at the two new east jasmines actually wetting their root zones. A dry dripper in a heatwave kills a plant in a week."
     category: water
+    completed: "2026-12"
   - months:
       - 4
     task: "Autumn wind-down: drop to 1 day a week once April days sit under 25°. Rain is doing more of the work now and wet April beds rot crowns in the flower beds."
@@ -85,6 +83,12 @@ tasks:
     task: "Turn the drip system OFF: once May rain is regular, close the one tap fully and set the controller to off, not paused. A tap left weeping through winter is what rots crowns in the flower beds. Rain covers everything until the spring turn-on."
     category: water
 log:
+  - date: "2026-12-01"
+    entry: "Jay: first run is Thu 3 Dec, and he wanted the irrigation rows off the To do list. December line walk row closed for the year without being done. Summer frequency row (3 days a week on a 30° forecast) moved from December to Jan-Feb; 32mm fell 27-29 Nov so the dry-week trigger is not met yet."
+    category: general
+  - date: "2026-12-01"
+    entry: "Jay switched the controller back on. Off since 17 Nov, last run 13 Nov. Programme as left: every 3 days, one 6am start, zone 1 15 min, zone 2 15 min, zone 3 30 min, zone 4 60 min. Restart do-now cleared."
+    category: water
   - date: "2026-11-30"
     entry: "Jay asked when to restart after the wet patch. Weather: 32mm fell 27-29 Nov, then dry with 24° Tue, 30° Wed, 32° Thu. Advice: first run Thu 3 Dec at 6am (about 12mm of evaporation gone by then, the 32° day is the one that dries the top 5cm), then every 3 days. Controller still off until Jay reports it on."
     category: general

@@ -36,7 +36,11 @@ tasks:
       - 3
     task: "Deadhead or cut for the vase: cut each spent flower back to the next bud or leaf pair down the stem. Leave the last flush standing in March, the seed heads feed the birds and the stems protect the crown"
     category: harvest
+    completed: "2026-12"
 log:
+  - date: "2026-12-01"
+    entry: "Jay: not flowering yet, so no deadheading in December. December deadhead row hidden for the month; it comes back in January."
+    category: general
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4364): clumps healthy and leafy, no buds yet, a few weeds through the straw. The black irrigation pipe has lifted and sits loose on top of the mulch with the drippers still in place. Nothing needed, because the drippers still reach the plants."
     category: general
