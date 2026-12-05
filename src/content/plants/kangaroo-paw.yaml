@@ -5,11 +5,17 @@ zones:
   - 1
   - 2
   - 4
-health: "11 Nov 2026 (IMG_4376, IMG_4377): front clumps in full red flower on tall stems, foliage clean green with no ink spot blackening visible. Back clump by the sage flowering too (IMG_4347)."
+health: "5 Dec 2026 (IMG_4637-4643): front clumps healthy and flowering hard, but many of the tall flower stalks have creased near the base and fallen over the path. Leaves clean apart from two or three small black spots on one leaf and a silver snail or leaf miner trail."
 healthStatus: good
-lastAssessed: 2026-11
+lastAssessed: 2026-12
+urgency: week
+nextAction: "Cut the fallen kangaroo paw stalks out the front (scissors): 1) any stalk lying on the ground or over the path, follow it down and cut it at the base, flowers go in a vase. 2) Leave every stalk that is leaning but not creased. 3) The one leaf with small black spots in the middle: cut it off at the base, green bin. Don't prop or tie the creased ones, because a creased stalk never stands back up."
 image: /images/plants/IMG_1021.jpg
 photos:
+  - src: /images/spring-2026/IMG_4639.jpg
+    caption: "Tall stalks fallen over the path after a wet, windy fortnight (5 Dec 2026)"
+  - src: /images/spring-2026/IMG_4640.jpg
+    caption: "The crease near the base of a fallen stalk (5 Dec 2026)"
   - src: /images/spring-2026/IMG_4377.jpg
     caption: "Front clumps in flower, clean foliage (11 Nov 2026)"
   - src: /images/winter-2026/IMG_2279.jpg
@@ -43,6 +49,9 @@ tasks:
     category: spray
     completed: "2026-11"
 log:
+  - date: "2026-12-05"
+    entry: "Jay: front paws drooping far more than past years (IMG_4637-4643). Read: the tallest flower stalks have creased near the base and fallen (lodging), plant itself healthy. Likely causes together: about 65mm of rain plus repeated 45-55 km/h gusts from 20 Nov to 4 Dec on fully loaded flower heads, soft fast stalks all grown in one spring flush after the August haircut with feed and fresh bark, and stalks leaning out of the shade toward the path. Advice: cut creased stalks at the base for the vase, leave leaning ones. A few small black spots on one leaf, cut that leaf. For next year the haircut goes back to March/April as scheduled so the stalks grow slower and sturdier."
+    category: general
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4376, IMG_4377, IMG_4347): flowering front and back with clean leaves. Nothing needed, because the post-haircut foliage shows no ink spot."
     category: general

@@ -179,3 +179,7 @@ Plant YAMLs have a `log` field — array of `{ date, entry, category? }`. Use it
 - **Westringia stumps:** second and last Eco-Seaweed can done 3 Dec on both. Next is the 20 Dec stump check.
 - **Heat-day watering advice (1 Dec):** the young east jasmines sit in shade down low and stay damp, so they are NOT a pre-water job after rain. Bartlettina, the grapefruit tub, strawberries and the front bird's nest ferns (can on the soil, never into the crown) are.
 - Unquoted YAML strings break on `: ` inside the text (bit twice this session, caught by `npm test`).
+
+## 5 Dec 2026 kangaroo paws
+
+- Front paws' tall flower stalks creased at the base and fell over the path (IMG_4639/4640 in `src/images/spring-2026/`). Plant healthy. Read as weather (about 65mm + repeated 45-55 km/h gusts, 20 Nov to 4 Dec) on soft stalks that all grew in one flush after the late August haircut. Do now job on the card: cut creased stalks at the base for the vase, leave leaners. When Jay reports it done: log, clear urgency/nextAction. The haircut belongs in March/April (the existing row), not August, so next year's stalks grow slower.
