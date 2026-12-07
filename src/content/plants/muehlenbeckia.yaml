@@ -49,7 +49,7 @@ tasks:
     task: "Monthly top shear: risers off flush, cap tight to the fence line — monthly is the sweet spot; the vine needs ~a month to convert each shear into new laterals, so more often just re-cuts the same growth. While there, tie down any long strand that reaches bare grate and pinch its tip Reachers (strands standing off the fence chasing light): cut to 5-10cm outside the wires whenever seen, don't re-tie them"
     category: prune
     repeat: monthly
-    completed: 2026-11
+    completed: 2026-12
   - months:
       - 3
       - 9
@@ -74,6 +74,9 @@ tasks:
     category: water
     heat: 35
 log:
+  - date: "2026-12-07"
+    entry: "December top shear done (Jay, all three fence vines trimmed the same session). Next pass is the January shear row."
+    category: prune
   - date: "2026-12-03"
     entry: "Tie check moved from December to January (Jay): the ties are fine for now. The March check stays."
     category: general

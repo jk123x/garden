@@ -48,13 +48,16 @@ tasks:
     task: "Coverage training: tie main stems flat to the wires on OUR face (loose figure-8, never woven through to her side — she shears it off), lead leaders horizontally into the bare run toward the front corner, shear our face back to ~10cm out from the wires so it stays a flat sheet not a blob, re-check ties after the neighbour's hedge-trim sessions — her trimming is free density IF the vine stays attached Reachers (strands standing off the fence chasing light): cut to 5-10cm outside the wires whenever seen, don't re-tie them"
     category: general
     repeat: monthly
-    completed: 2026-11
+    completed: 2026-12
   - months:
       - 12
     task: "Growth-push top-up: light dose of Richgro — the July feed is spent; the fence run is being pushed for coverage"
     category: feed
     completed: "2026-12"
 log:
+  - date: "2026-12-07"
+    entry: "December trim done on our face (Jay, all three fence vines trimmed the same session). Next pass is the January training row."
+    category: prune
   - date: "2026-12-03"
     entry: "Tie check moved from December to January (Jay): the ties are fine for now. The March check stays."
     category: general
