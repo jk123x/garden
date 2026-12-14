@@ -3,9 +3,7 @@ type: fruit
 location: Backyard
 zones:
   - 4
-health: "30 Nov 2026 (IMG_4572): dense, vigorous, small green fruit set. Most leaves, including full-size ones from this spring, are blotchy: green along the veins, yellow-green patches between. That is a trace-element mottle (manganese/zinc type), not the old magnesium or scale story, and the grapefruit shows a milder version of the same thing. One trace element drench set as the job."
-urgency: week
-nextAction: "Trace elements on the orange and the grapefruit: 1) buy a small tub of citrus trace element mix at Bunnings, 2) mix one 9L can per tree at the label rate, 3) pour it over damp soil under the canopy, clear of the trunk. Don't double the rate; because more than the label burns roots. Same session as the December feed is fine"
+health: "30 Nov 2026 (IMG_4572): dense, vigorous, small green fruit set. Most leaves, including full-size ones from this spring, are blotchy: green along the veins, yellow-green patches between. That is a trace-element mottle (manganese/zinc type), not the old magnesium or scale story, and the grapefruit shows a milder version of the same thing. Trace element drench done 11 Dec 2026; judge only the leaves grown after it."
 healthStatus: monitor
 lastAssessed: 2026-12
 notes: Larger backyard citrus near the sage. The leaf colour and density are genuinely good — this tree is getting what it needs. The Mexican Sage is growing right into its canopy though, which reduces airflow. When the sage gets its post-flowering cutback, that'll create space. Keep up regular feeding — citrus are heavy feeders. Last fed April 15 2026 — had been 2 months since the previous feed. Keep to a regular 6-8 week feeding schedule through the growing season.
@@ -22,6 +20,9 @@ photos:
   - src: /images/plants/IMG_2086.jpg
     caption: After the oil + feed session, 30 Jul 2026
 log:
+  - date: "2026-12-11"
+    entry: "Trace element drench done (Jay), orange and grapefruit in the one session. Do now job cleared. Response check on new growth is the 25 Jan row."
+    category: feed
   - date: "2026-12-03"
     entry: "Fed (Jay, with the grapefruit and lime). December summer feed row marked done. Product: the fruit and veg fertiliser from the shed (Jay; the Experts Choice bag). The trace element drench is a separate job and still open."
     category: feed
@@ -83,7 +84,7 @@ tasks:
   - months:
       - 1
     day: 25
-    task: "Trace element response check on the orange and grapefruit: look at leaves grown since the early December drench. Even green = done for the year. Still blotchy between the veins = one more 9L can of trace element mix per tree at the label rate, then stop. The old blotchy leaves never fix themselves, so only judge the new ones"
+    task: "Trace element response check on the orange and grapefruit: look at leaves grown since the 11 December drench. Even green = done for the year. Still blotchy between the veins = one more 9L can of trace element mix per tree at the label rate, then stop. The old blotchy leaves never fix themselves, so only judge the new ones"
     category: feed
   - months:
       - 9

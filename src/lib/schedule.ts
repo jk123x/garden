@@ -58,9 +58,14 @@ export type Placement = 'now' | 'wait' | 'pool';
 
 // A once-a-season job (completed "2026-09") stays hidden for the rest of that
 // year. A `repeat: monthly` job is only hidden for the month it was completed
-// in, so a monthly shear done 7 Oct comes back on 1 Nov.
+// in, so a monthly shear done 7 Oct comes back on 1 Nov. A heat row done on a
+// full date ("2026-12-11") is hidden for that hot spell only: that day + 2.
 export function isDone(task: TaskLike, today: Today): boolean {
   if (!task.completed) return false;
+  if (task.heat && task.completed.length === 10) {
+    const gap = (Date.parse(today.iso) - Date.parse(task.completed)) / 86400000;
+    return gap >= 0 && gap <= 2;
+  }
   if (task.repeat === 'monthly') return task.completed === today.iso.slice(0, 7);
   return task.completed.startsWith(String(today.year));
 }

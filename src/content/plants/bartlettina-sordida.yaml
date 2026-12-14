@@ -5,7 +5,7 @@ zones:
   - 2
 health: "Post-flowering prune done 9 Nov 2026 (IMG_4315): half a dozen stems at roughly 40cm, each cut above a leaf pair with a few leaves kept. Minor snail holes only. Fed the same day. Regrows fast over summer; nothing to do until the hot-day hose rows."
 healthStatus: healthy
-lastAssessed: 2026-11
+lastAssessed: 2026-12
 image: /images/spring-2026/IMG_4315.jpg
 photos:
   - src: /images/spring-2026/IMG_4360.jpg
@@ -47,7 +47,11 @@ tasks:
     task: "Hot-day hose: the big soft leaves flag by mid-afternoon on a 32°+ day. Hose the root zone slowly in the evening. It lives off the lawn zone's overspray, which is nowhere near enough in heat"
     category: water
     heat: 32
+    completed: "2026-12-11"
 log:
+  - date: "2026-12-11"
+    entry: "Root zone hosed the evening before a 34° day (Jay)."
+    category: water
   - date: "2026-11-11"
     entry: "Spring photo round (IMG_4360): two days after the prune, the stem by the lily turf carries big healthy leaves with a few snail holes. Nothing needed, because the holes are minor and the plant was fed on the 9th."
     category: general

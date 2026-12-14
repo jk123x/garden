@@ -3,11 +3,15 @@ type: tree
 location: Front yard
 zones:
   - 1
-health: "12 Nov 2026: brown tips (3-5mm) on pretty much every leaf across the tree plus scattered yellowing, two weeks after about half the foliage came off. Blades still green and glossy, seed pods set. Best fit is a dry spell: no irrigation for about a month from mid Oct, a near-rainless 10-23 Oct with days to 30 degrees, front beds dry on 11 Nov. Zone 1 schedule back from 13 Nov. Open, leggy small tree after the prune; new shoots behind the cuts are the verdict."
-healthStatus: monitor
-lastAssessed: 2026-11
+health: "11 Dec 2026 (IMG_4748-4754): regrowth check passed. Fresh lime-green shoots right behind a cut end (IMG_4751) and new pale tips through the top and middle of the crown. The drape on the house side has no new shoots but its leaves are dark, glossy and holding. No browning arm, no gum, no holes. The few yellow-edged brown-tipped leaves are the November dry-spell leaves being shed."
+healthStatus: good
+lastAssessed: 2026-12
 image: /images/winter-2026/IMG_2271.jpg
 photos:
+  - src: /images/spring-2026/IMG_4751.jpg
+    caption: "11 Dec 2026: new shoots breaking right behind an October cut end"
+  - src: /images/spring-2026/IMG_4752.jpg
+    caption: "11 Dec 2026: crown six weeks after the prune, pale new tips through the top"
   - src: /images/plants/IMG_4152.jpg
     caption: "28 Oct 2026: prune finished. Whips topped at the gutter line, westringia clear, open crown left to reflush"
   - src: /images/field/IMG_4122.jpg
@@ -28,6 +32,9 @@ photos:
     caption: April 2026 assessment
 notes: "VARIETY CONFIRMED Aug 2026: Acacia leprosa 'Scarlet Blaze' — the red flowers settle it (the only red-flowered wattle in cultivation; famous Melbourne chance find, floral emblem candidate stuff). Jay loves this tree. What the ID means: naturally semi-weeping with a flexible leader — a slumped, willowy posture is partly just what it does, wind assist or not. It is also SHORT-LIVED: 7-15 years is the realistic span, so enjoy it hard and take cuttings/succession seriously in a few years. Managing the slump: do NOT try to winch it upright (snaps roots on an established tree); instead use the October post-flowering prune to lighten the heavy side and reduce sail so the lean stops progressing. Old stakes sit against the trunk — check any remaining ties aren't girdling and cut them off if the tree is self-supporting at the base. Watch-fors on an aging leprosa: borer holes/gum or sawdust frass on the trunk, and sudden branch dieback — either one is worth a photo. Low phosphorus feeds only."
 log:
+  - date: "2026-12-11"
+    entry: "Regrowth check after the October prune (Jay, IMG_4748-4754): passed. New shoots behind a cut end on the window side, pale new tips through the top and middle. House-side drape not shooting but healthy dark foliage, small round bud clusters on it. Nothing to cut. 10 Dec check row marked done."
+    category: general
   - date: "2026-11-30"
     entry: "Jay: holding up ok, he believes. Brown-tip recheck row closed. About 32mm fell 27-29 Nov, so the dry-spell stress is off. The 10 Dec regrowth check behind the cuts is still the verdict."
     category: general
@@ -88,6 +95,7 @@ tasks:
     day: 10
     task: "Regrowth check after the October prune: look at the end of every cut arm for new shoots behind the cut. New growth everywhere = done, nothing else this year. An arm with no new shoots and browning leaves = cut it back to the next live side shoot; gum, sawdust or a round hole on it = borer, photo it"
     category: general
+    completed: "2026-12"
   - months:
       - 9
     task: "Feed: Osmocote Native at the bag rate over the root zone out to the drip line, then water in. Only ever this product, wattles are phosphorus-sensitive"

@@ -11,6 +11,14 @@ image: /images/plants/IMG_0920.jpg
 notes: "Multiple plants along the stone path, spreading via runners. The dark green colour and active runner production are good signs — the plants are establishing and expanding. Autumn runners that root in now will be strong producers next spring/summer. No obvious pest damage (slugs, aphids). Remove any yellowed leaves at the base to reduce fungal disease risk over the damp winter months. NO SNAIL BAIT in this patch, ever: the toddler grazes it (Jay, 11 Nov 2026). Hand-pick snails instead."
 tasks:
   - months:
+      - 12
+      - 1
+      - 2
+    task: "Hot-day hose: the evening before a 32°+ day, hose the soil under the strawberry leaves until it is wet a finger deep. Keep the water off the fruit, because wet berries rot. Shallow roots and ripening fruit cook first in heat, and the drip run alone does not carry them through it"
+    category: water
+    heat: 32
+    completed: "2026-12-11"
+  - months:
       - 3
     task: "Autumn feed: Richgro All Purpose, normal dose scattered between the plants and watered in. Autumn is when next spring's crowns build, so this is the feed that sets the crop."
     category: feed

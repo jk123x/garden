@@ -53,6 +53,7 @@ tasks:
     task: "Heat check: on any 32°+ day, poke a finger in beside the plant. Dry 3cm down = 5L from the can, slowly. Still shallow-rooted after the May dieback, so it feels heat before the established vines do."
     category: water
     heat: 32
+    completed: "2026-12-11"
 log:
   - date: "2026-12-07"
     entry: "December trim done (Jay, all three fence vines trimmed the same session). Next pass is the January training row."

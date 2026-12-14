@@ -106,6 +106,10 @@ describe('heat-gated rows', () => {
     expect(placeTask({ months: [12], heat: 35 }, sep5, hot)).toBe('pool');
     expect(placeTask({ ...hose, completed: '2026-12' }, dec20, hot)).toBe('pool');
   });
+  it('a full-date done-mark hides it for that hot spell only', () => {
+    expect(placeTask({ ...hose, completed: '2026-12-19' }, dec20, hot)).toBe('pool');
+    expect(placeTask({ ...hose, completed: '2026-12-11' }, dec20, hot)).toBe('now');
+  });
   it('sorts above every dated row', () => {
     expect(deadlineKey(hose, dec20)).toBeLessThan(deadlineKey({ months: [12], byDay: 1 }, dec20));
   });
