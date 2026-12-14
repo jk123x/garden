@@ -2,34 +2,33 @@
 import Layout from '../layouts/layout.astro';
 
 const shopping = [
-  { id: 'hooks', item: 'Pack of screw-in tool hooks', why: 'Long tools on the wall, hand tools by the door', price: 'about $15' },
-  { id: 'shelf', item: '2 shelf brackets and a plank', why: 'The one high shelf. Any offcut you already have will do for the plank', price: 'about $25' },
-  { id: 'tubs', item: '2 latching tubs (Ezy Storage 55L Bunker)', why: 'Open fertiliser bags. Buy one first and check the bags fit', price: 'about $25 each' },
-  { id: 'screws', item: 'Timber screws, 8g x 30mm', why: 'Hooks, brackets and the controller', price: 'about $8' },
-  { id: 'cleanout', item: 'Contractor bags, P2 dust mask, gloves', why: 'Clean-out day', price: 'about $25' },
-  { id: 'light', item: 'Rechargeable motion-sensor light (Click or Practa)', why: 'Only if the stuck-on one stays dead after fresh batteries or a charge', price: 'about $15' },
+  { id: 'light', item: 'Mercator 60cm 18W LED batten with switch, cord and plug', why: 'Model L4418TRI, Voyage II on the box. On/off switch on the end cap. The cord is only 1.2m, so it needs the extension lead below', price: '$39.90' },
+  { id: 'lead', item: 'Click 5m white extension lead', why: 'Carries power from the socket at the back to the light near the door. Loop the spare', price: '$7.43' },
+  { id: 'clips', item: 'Deta 10mm hook cable clips', why: 'Holds the light lead along the top of the wall. Nail into timber, hook facing up', price: '$5.77' },
 ];
 
-const borrow = ['A shop vac, borrowed if you can', 'A tarp or old sheet for the lawn', 'Drill or screwdriver', 'Fresh AA and AAA batteries for the light'];
+const borrow = ['A shop vac, borrowed if you can', 'A tarp or old sheet for the lawn', 'Drill and timber screws', 'Bags, mask and gloves'];
 
 const steps = [
+  { id: 'light', title: 'Put the light up first', body: 'The ceiling is clear, so it can go in before anything moves. Then you do the rest with the light on. Details below.' },
   { id: 'empty', title: 'Empty it completely onto a tarp on the lawn', body: 'Pick a dry day. Everything comes out, including the mower. Gloves, closed shoes and long sleeves, and tip pots and boxes out before you reach into them. Redbacks love a shed like this.' },
-  { id: 'sort', title: 'Sort into four piles as it comes out', body: 'Goes back in the shed. Belongs somewhere else. Bin. Hazardous: paint, old chemicals, anything with no label.' },
-  { id: 'vac', title: 'Vacuum the webs and egg sacs, then sweep', body: 'Vacuum first, because a broom spreads the egg sacs around. Then sweep the floor and look for where water or bugs are getting in.' },
-  { id: 'controller', title: 'Screw the irrigation controller back on', body: 'Follow its cable while the shed is empty so you know where the power comes from. Details below.' },
-  { id: 'light', title: 'Fix the light', body: 'Pull it off the wall and check the back. Details below.' },
-  { id: 'fitout', title: 'Put up the hooks and the high shelf', body: 'Before anything goes back in. The wall the controller is on gets the long tools. The shelf goes on the opposite wall at head height.' },
-  { id: 'load', title: 'Load back only the keep pile', body: 'Mower first, nose in against the back wall. If something has no hook, no spot on the shelf and no tub, it does not go back in.' },
+  { id: 'sort', title: 'Sort into four piles as it comes out', body: 'Goes back in the shed. Belongs somewhere else. Bin. Hazardous: paint, old chemicals, the old fluoro tube, anything with no label.' },
+  { id: 'vac', title: 'Vacuum the webs and egg sacs, then sweep', body: 'Vacuum first, because a broom spreads the egg sacs around. Sweep up the spilt fertiliser and scatter it on a bed. Don\'t hose the floor: there is a live power point and the wall frames sit on the slab.' },
+  { id: 'controller', title: 'Screw the irrigation controller on firmly', body: 'It is loose on the wall. Details below.' },
+  { id: 'nbn', title: 'Screw the NBN cable bracket back on', body: 'Different spot, outside wall of the house, same drill. Details below.' },
+  { id: 'decide', title: 'Stand in the empty shed and decide the layout', body: 'Only the keep pile goes back in. The starting layout further down is a suggestion to react to, not the plan.' },
   { id: 'dropoff', title: 'Take the paint and chemicals to a drop-off', body: 'Same week, so the hazardous pile does not move back in by default.' },
 ];
 
 const homes = [
   { what: 'Mower', where: 'Far end, nose in against the back wall. Nothing ever sits in its path to the door.' },
-  { what: 'Rake, spade, broom, long tools', where: 'Hooks on the controller wall, heads up.' },
-  { what: 'Eco-oil, Multiguard, PowerFeed, Eco-Seaweed, Epsom salts', where: 'The high shelf. Anything poisonous lives up here, out of a two-year-old\'s reach.' },
-  { what: 'Richgro, Osmocote Native, Sudden Impact, Experts Choice, potting mix', where: 'The two latching tubs on the floor under the shelf. Open bags on a shed floor go damp and bring rodents.' },
-  { what: 'Scissors, secateurs, hand fork', where: 'Hooks just inside the door, so you can grab them without stepping in.' },
-  { what: 'Irrigation spares', where: 'One small box on the shelf end nearest the controller.' },
+  { what: 'Rake, spade, broom, long tools', where: 'The black hooks with orange tips already on the right wall, past where the open door sits.' },
+  { what: 'Coil of black irrigation pipe', where: 'Hung on one of the same black hooks, off the floor.' },
+  { what: 'Eco-oil, Multiguard, PowerFeed, Eco-Seaweed, Epsom salts, weedkiller', where: 'The new high shelf on the left wall. Anything poisonous lives up here, out of a two-year-old\'s reach, not on the low ledge.' },
+  { what: 'Pots, gloves, twine, harmless bits', where: 'The low ledge already running along the left wall.' },
+  { what: 'Richgro, Osmocote Native, Sudden Impact, Experts Choice, potting mix', where: 'The two latching tubs on the floor under the ledge. Open bags on a shed floor go damp and bring rodents.' },
+  { what: 'Loppers, scissors, secateurs, hand fork', where: 'The two red rails already on the left wall.' },
+  { what: 'Irrigation spares', where: 'One small box on the ledge at the far end, nearest the controller.' },
 ];
 
 const disposal = [
@@ -45,63 +44,16 @@ const disposal = [
       <p class="font-medium text-terra uppercase tracking-widest text-sm mb-1">One-off job</p>
       <h1 class="text-4xl font-semibold mb-3">Shed clean-out</h1>
       <p class="text-ink-soft max-w-2xl">
-        Empty it, clean it, fix the light and the controller, then put back only what earns a spot.
-        The shed is 1.1m wide and 3m deep with timber walls, so everything hangs or sits against a
-        wall and the floor stays clear. Ticks on this page are remembered on this device.
+        Stage one: buy a good light, put it up, then empty the shed and clean it with the light on.
+        The layout gets decided after that, standing in the empty shed. Ticks on this page are
+        remembered on this device.
       </p>
     </div>
 
     <section class="mb-12">
-      <h2 class="font-display text-2xl font-semibold mb-4">Where everything goes</h2>
-      <div class="bg-paper rounded-xl border border-rule p-5">
-        <svg viewBox="0 0 680 300" role="img" aria-labelledby="shed-plan-title" class="w-full h-auto">
-          <title id="shed-plan-title">Floor plan of the shed seen from above: mower at the far end, long tools on one long wall, tubs under a high shelf on the other, hand tool hooks at the door</title>
-          <rect x="30" y="40" width="600" height="220" fill="var(--color-parchment)" stroke="var(--color-ink)" stroke-width="3" />
-          <line x1="630" y1="80" x2="630" y2="220" stroke="var(--color-parchment)" stroke-width="5" />
-          <line x1="630" y1="80" x2="672" y2="60" stroke="var(--color-ink-soft)" stroke-width="2" />
-          <path d="M 672 60 A 140 140 0 0 1 672 240" fill="none" stroke="var(--color-ink-faint)" stroke-width="1" stroke-dasharray="4 4" />
-
-          <rect x="42" y="92" width="110" height="116" rx="6" fill="var(--color-olive-soft)" stroke="var(--color-olive)" stroke-width="1.5" />
-          <text x="97" y="155" text-anchor="middle" font-size="16" font-weight="600" fill="var(--color-ink)">Mower</text>
-
-          <rect x="190" y="43" width="330" height="12" fill="var(--color-terra)" />
-          <text x="355" y="78" text-anchor="middle" font-size="15" fill="var(--color-ink)">Long tools on hooks, plus the controller</text>
-
-          <rect x="540" y="43" width="76" height="12" fill="var(--color-olive)" />
-          <text x="578" y="78" text-anchor="middle" font-size="15" fill="var(--color-ink)">Hand tools</text>
-
-          <rect x="190" y="178" width="116" height="78" rx="4" fill="var(--color-paper)" stroke="var(--color-ink-soft)" stroke-width="1.5" />
-          <rect x="314" y="178" width="116" height="78" rx="4" fill="var(--color-paper)" stroke="var(--color-ink-soft)" stroke-width="1.5" />
-          <text x="248" y="222" text-anchor="middle" font-size="15" fill="var(--color-ink)">Tub</text>
-          <text x="372" y="222" text-anchor="middle" font-size="15" fill="var(--color-ink)">Tub</text>
-          <rect x="182" y="206" width="256" height="50" fill="none" stroke="var(--color-terra)" stroke-width="1.5" stroke-dasharray="6 4" />
-          <text x="310" y="170" text-anchor="middle" font-size="15" fill="var(--color-ink)">High shelf above (dashed), tubs on the floor</text>
-
-          <text x="590" y="155" text-anchor="middle" font-size="15" fill="var(--color-ink-soft)">Door</text>
-          <text x="330" y="24" text-anchor="middle" font-size="14" fill="var(--color-ink-faint)">3m</text>
-          <text x="14" y="155" text-anchor="middle" font-size="14" fill="var(--color-ink-faint)" transform="rotate(-90 14 155)">1.1m</text>
-        </svg>
-        <p class="text-sm text-ink-soft mt-3 pt-3 border-t border-rule-light">
-          Seen from above, door on the right. The controller cannot move, so whichever long wall it is
-          on becomes the tool wall. The shelf and tubs go opposite. If it turns out to be the other
-          wall, flip the drawing.
-        </p>
-      </div>
-
-      <div class="mt-4 bg-paper rounded-xl border border-rule divide-y divide-rule-light">
-        {homes.map((h) => (
-          <div class="grid sm:grid-cols-[1fr_2fr] gap-x-6 gap-y-1 px-5 py-3">
-            <p class="font-semibold">{h.what}</p>
-            <p class="text-ink-soft">{h.where}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-
-    <section class="mb-12">
       <div class="flex items-baseline justify-between gap-4 mb-4">
         <h2 class="font-display text-2xl font-semibold">Shopping list, Bunnings</h2>
-        <p class="font-display text-xl font-semibold text-terra whitespace-nowrap">$120 to $140</p>
+        <p class="font-display text-xl font-semibold text-terra whitespace-nowrap">about $53</p>
       </div>
       <div class="bg-paper rounded-xl border border-rule divide-y divide-rule-light">
         {shopping.map((s) => (
@@ -116,8 +68,8 @@ const disposal = [
         ))}
       </div>
       <p class="text-sm text-ink-soft mt-3">
-        Prices are from online listings on 22 Nov 2026, check them in store. The total leaves out the
-        light. Have ready on the day: {borrow.join(', ').toLowerCase()}.
+        Price from the Bunnings listing on 14 Dec 2026. Nothing else to buy yet: a shelf or a second
+        tub waits until the layout is decided. Have ready on the day: {borrow.join(', ').toLowerCase()}.
       </p>
     </section>
 
@@ -140,26 +92,82 @@ const disposal = [
     </section>
 
     <section class="mb-12">
-      <h2 class="font-display text-2xl font-semibold mb-4">The two repairs</h2>
-      <div class="grid md:grid-cols-2 gap-4">
+      <h2 class="font-display text-2xl font-semibold mb-4">The light, the controller and the NBN bracket</h2>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="bg-paper rounded-xl border border-rule p-5">
+          <h3 class="font-display text-xl font-semibold mb-2">The light</h3>
+          <ol class="space-y-1.5 list-decimal pl-6">
+            <li>Switch the spare socket off and brush the dust and webs off the power point. Leave the controller's plug where it is.</li>
+            <li>Screw the light's clips to a ceiling batten near the door, with the switch end towards the door so your hand finds it.</li>
+            <li>The light's own cord is 1.2m, so join it to a short extension lead. Clip the lead along the top of the right wall and down a stud to the socket, with the join up off the floor.</li>
+            <li>Plug in and leave the socket switched on for good. The switch that comes with the light is the light switch.</li>
+          </ol>
+          <p class="text-sm text-ink-soft mt-3">The old fluoro light goes out with the paint. The tube has mercury in it, so it does not go in the bin.</p>
+        </div>
         <div class="bg-paper rounded-xl border border-rule p-5">
           <h3 class="font-display text-xl font-semibold mb-2">Irrigation controller</h3>
           <ol class="space-y-1.5 list-decimal pl-6">
-            <li>Follow the cable out of the bottom. A cord to a plug pack in a power point: unplug it. A cable going into the wall with no plug: it is hardwired, so leave the lower wiring cover shut.</li>
-            <li>Lift the unit off its top screw. Put a new timber screw into solid wood and hang the keyhole slot back on it.</li>
-            <li>Only if it still rocks: power off, open the wiring bay and put a second screw through the hole inside.</li>
+            <li>Switch it off at the power point. It is the plug already in the double socket on the right wall.</li>
+            <li>Lift the unit off its top screw. Put a new timber screw into a stud and hang the keyhole slot back on it.</li>
+            <li>Only if it still rocks: open the wiring bay and put a second screw through the hole inside.</li>
             <li>Power back on. Read the programme back against the <a href="/irrigation" class="text-olive font-semibold underline">Irrigation page</a> before closing the lid.</li>
           </ol>
         </div>
         <div class="bg-paper rounded-xl border border-rule p-5">
-          <h3 class="font-display text-xl font-semibold mb-2">The light</h3>
-          <p class="mb-2">Pull the stuck-on light off the wall and look at the back.</p>
-          <div class="divide-y divide-rule-light border-t border-rule-light">
-            <div class="py-2"><span class="font-semibold">A battery door.</span> <span class="text-ink-soft">Fresh batteries. Green crust on the contacts means bin it.</span></div>
-            <div class="py-2"><span class="font-semibold">A USB port.</span> <span class="text-ink-soft">Charge it inside overnight.</span></div>
-            <div class="py-2"><span class="font-semibold">Still dead.</span> <span class="text-ink-soft">Buy the motion-sensor one and stick it above the door frame, so it comes on as you walk in.</span></div>
-          </div>
+          <h3 class="font-display text-xl font-semibold mb-2">NBN cable bracket</h3>
+          <ol class="space-y-1.5 list-decimal pl-6">
+            <li>Hold the bracket back over its old holes with the cable sitting loose in it, not stretched or kinked.</li>
+            <li>Timber wall: a slightly fatter or longer screw into the same hole. Brick: a new wall plug in the old hole, or drill a fresh hole in the mortar beside it.</li>
+            <li>Keep the drill and screw well clear of the cable itself.</li>
+          </ol>
         </div>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="font-display text-2xl font-semibold mb-4">A starting layout, for after the clean-out</h2>
+      <div class="bg-paper rounded-xl border border-rule p-5">
+        <svg viewBox="0 0 680 300" role="img" aria-labelledby="shed-plan-title" class="w-full h-auto">
+          <title id="shed-plan-title">Floor plan of the shed seen from above: mower at the far end, long tools on the black hooks on the right wall past the door, tubs under the ledge and high shelf on the left wall, hand tools on the red rails</title>
+          <rect x="30" y="40" width="600" height="220" fill="var(--color-parchment)" stroke="var(--color-ink)" stroke-width="3" />
+          <line x1="630" y1="80" x2="630" y2="220" stroke="var(--color-parchment)" stroke-width="5" />
+          <line x1="630" y1="80" x2="492" y2="56" stroke="var(--color-ink-soft)" stroke-width="2" />
+          <path d="M 630 220 A 140 140 0 0 1 492 56" fill="none" stroke="var(--color-ink-faint)" stroke-width="1" stroke-dasharray="4 4" />
+
+          <rect x="42" y="92" width="110" height="116" rx="6" fill="var(--color-olive-soft)" stroke="var(--color-olive)" stroke-width="1.5" />
+          <text x="97" y="155" text-anchor="middle" font-size="16" font-weight="600" fill="var(--color-ink)">Mower</text>
+
+          <rect x="170" y="43" width="300" height="12" fill="var(--color-terra)" />
+          <text x="320" y="78" text-anchor="middle" font-size="15" fill="var(--color-ink)">Long tools on the black hooks, controller</text>
+
+          <rect x="452" y="245" width="110" height="12" fill="var(--color-olive)" />
+          <text x="507" y="236" text-anchor="middle" font-size="15" fill="var(--color-ink)">Red rails</text>
+
+          <rect x="190" y="178" width="116" height="78" rx="4" fill="var(--color-paper)" stroke="var(--color-ink-soft)" stroke-width="1.5" />
+          <rect x="314" y="178" width="116" height="78" rx="4" fill="var(--color-paper)" stroke="var(--color-ink-soft)" stroke-width="1.5" />
+          <text x="248" y="222" text-anchor="middle" font-size="15" fill="var(--color-ink)">Tub</text>
+          <text x="372" y="222" text-anchor="middle" font-size="15" fill="var(--color-ink)">Tub</text>
+          <rect x="182" y="206" width="256" height="50" fill="none" stroke="var(--color-terra)" stroke-width="1.5" stroke-dasharray="6 4" />
+          <text x="310" y="170" text-anchor="middle" font-size="15" fill="var(--color-ink)">Ledge and high shelf above (dashed), tubs below</text>
+
+          <text x="590" y="155" text-anchor="middle" font-size="15" fill="var(--color-ink-soft)">Door</text>
+          <text x="330" y="24" text-anchor="middle" font-size="14" fill="var(--color-ink-faint)">3m</text>
+          <text x="14" y="155" text-anchor="middle" font-size="14" fill="var(--color-ink-faint)" transform="rotate(-90 14 155)">1.1m</text>
+        </svg>
+        <p class="text-sm text-ink-soft mt-3 pt-3 border-t border-rule-light">
+          Seen from above, door on the right, drawn from the photos of 14 Dec 2026. The door swings in
+          and rests against the right wall, so nothing hangs in its first metre. The power point is
+          on the right wall too, with the controller plugged into it.
+        </p>
+      </div>
+
+      <div class="mt-4 bg-paper rounded-xl border border-rule divide-y divide-rule-light">
+        {homes.map((h) => (
+          <div class="grid sm:grid-cols-[1fr_2fr] gap-x-6 gap-y-1 px-5 py-3">
+            <p class="font-semibold">{h.what}</p>
+            <p class="text-ink-soft">{h.where}</p>
+          </div>
+        ))}
       </div>
     </section>
 
@@ -184,7 +192,7 @@ const disposal = [
     </section>
 
     <p class="text-sm text-ink-faint border-t border-rule-light pt-4">
-      The rule that keeps it this way: nothing lives on the floor except the mower and the two tubs.
+      The rule that keeps it this way: nothing lives on the floor except the mower and the tubs.
     </p>
   </div>
 </Layout>

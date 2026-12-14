@@ -5,7 +5,7 @@ location: All rooms
 healthStatus: good
 lastAssessed: 2026-10
 urgency: today
-nextAction: "Buy first (Bunnings): one 25-30L bag of premium potting mix (red Premium standard ticks on the bag, an indoor one if they have it) and a small bag of orchid bark for the hanging rhipsalis. Repot session, the indoor plants you've picked: one pot size up (3-5cm wider) with drainage holes, premium potting mix, plant at the same height it sat before, water once until it drains, then no feed for six weeks. Library plants last so nothing hitches a ride out of that room."
+nextAction: "Repot session once the Osmocote potting mix and orchid bark arrive, the indoor plants you've picked: one pot size up (3-5cm wider) with drainage holes, the Osmocote premium mix, plant at the same height it sat before, water once until it drains, then no feed for six weeks. Library plants last so nothing hitches a ride out of that room."
 photos:
   - src: /images/plants/IMG_4443.jpg
     caption: "Library group under the window (20 Nov 2026)"
@@ -49,6 +49,9 @@ tasks:
     task: "Quarter-turn and shuffle: give every pot a quarter turn so growth stays even, and move anything leaning hard toward the glass a step closer to it. Keep the library plants a hand's width apart from each other"
     category: general
 log:
+  - date: "2026-12-15"
+    entry: "Jay ordered online from Bunnings: Scotts Osmocote 25L premium potting mix and coarse orchid bark for the repots. Not arrived yet. The mix has slow-release fertiliser in it."
+    category: general
   - date: "2026-11-22"
     entry: "Jay: no good potting mix on hand, so the repots are waiting on a bag. Buy item added to the repot reminder."
     category: general
