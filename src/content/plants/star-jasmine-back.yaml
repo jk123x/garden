@@ -8,7 +8,7 @@ healthStatus: healthy
 lastAssessed: 2026-12
 log:
   - date: "2026-12-17"
-    entry: "Jay netted the top of the bee-hotel panel against possums (IMG_4860-4862): fine white mesh over the trellis extension above the fence, cable-tied along the top and along the bottom edge at about the top rail, with the edge billowing between ties. More sections to follow. Advice given: a tie between each existing pair so no gap takes a fist, pull the net taut before fastening, close the ends, keep it off the passionfruit, lift the bottom edge at each monthly tie session, net comes off in April."
+    entry: "Jay netted the top of the bee-hotel panel against possums (IMG_4860-4862): fine white mesh over the trellis extension above the fence, cable-tied along the top and along the bottom edge at about the top rail, with the edge billowing between ties. More sections to follow. Jay: possums only touch the top two grid rows, so the net only has to guard the top and the bottom edge can sit a little loose. Agreed. Advice given: close the ends, keep it off the passionfruit, lift the bottom edge at each monthly tie session, net comes off in April."
     category: general
   - date: "2026-12-01"
     entry: "December training and cohort ties done (Jay, all three runs). December row marked done."
@@ -135,7 +135,7 @@ tasks:
       - 1
       - 2
       - 3
-    task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. lead the newest laterals into the remaining low gaps while supple Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage. Netted sections: undo the net's bottom edge first, pull back any tip poking through the mesh, tie it along the wire, then fasten the edge again."
+    task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. lead the newest laterals into the remaining low gaps while supple Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage. Netted sections: pull back any tip poking through the mesh and tie it along the wire."
     category: general
     repeat: monthly
     completed: "2026-12"
