@@ -61,11 +61,14 @@ tasks:
       - 1
       - 2
       - 3
-    task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. tie the newest runners into the remaining bare trellis while they're still supple Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage."
+    task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. tie the newest runners into the remaining bare trellis while they're still supple Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage. Netted sections: pull back any tip poking through the mesh and tie it along the wire."
     category: general
     repeat: monthly
     completed: "2026-12"
 log:
+  - date: "2026-12-17"
+    entry: "Possum net up along the top of the side-path run (Jay, IMG_4865/4866; my read that this is the west run, not confirmed): fine white mesh over the top two grid rows above the fence, cable-tied. Jay is about halfway through netting all the runs. Advice: tie down the big loose flaps so wind can't lift the net, otherwise leave it. No extra water needed, irrigation runs every 3 days."
+    category: general
   - date: "2026-12-01"
     entry: "December training and cohort ties done (Jay, all three runs). December row marked done."
     category: general
