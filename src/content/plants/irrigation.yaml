@@ -83,6 +83,9 @@ tasks:
     task: "Turn the drip system OFF: once May rain is regular, close the one tap fully and set the controller to off, not paused. A tap left weeping through winter is what rots crowns in the flower beds. Rain covers everything until the spring turn-on."
     category: water
 log:
+  - date: "2026-12-18"
+    entry: "Controller loose on the shed wall (Jay's video IMG_4884): it hangs from one screw at the top of a horizontal timber rail and swings, because the rail is shorter than the cabinet and the lower fixing hole has no timber behind it. No bracket missing. Fix advised: screw a backing board to the rail, then fix the controller to the board with the top screw plus one through the hole inside the wiring bay, power off at the wall first."
+    category: general
   - date: "2026-12-15"
     entry: "Jay ordered a wifi dongle for the irrigation controller. Not arrived or fitted yet. The controller sits in the shed, plugged into the double power point there."
     category: general
