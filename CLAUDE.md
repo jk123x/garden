@@ -190,3 +190,10 @@ Plant YAMLs have a `log` field — array of `{ date, entry, category? }`. Use it
 
 - Jay wants all his garden, cleaning and DIY/home maintenance products logged so future projects start from what he owns. The list is `house-jobs/products.md` in the Obsidian Claude Context folder. **Whenever the shed work comes up, remind him to photograph the products and send them**, then add them there. Any product he mentions in passing goes on the list too.
 
+## 17-18 Dec 2026 session
+
+- **Irrigation on EVERY 2 DAYS from Sat 19 Dec 2026** (stage `summer` on irrigation.yaml), the summer step-up. Run times unchanged; stays there until April. The Jan-Feb summer frequency row is marked done for 2027.
+- Possum nets: back run (bee-hotel panel, frangipani corner) and part of the west run netted 17 Dec; rest of west + the east laundry stretch still to do.
+- Irrigation controller swings on one screw on a horizontal shed rail (lower fixing hole has no timber behind it). Fix advised: backing board. Jay could not get it off its screw 18 Dec; open.
+- Black eyed susan clump leaning over the bed edge: flop, not thirst. Passionfruit fruit damage read as possum.
+
