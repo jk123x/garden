@@ -185,3 +185,8 @@ Plant YAMLs have a `log` field — array of `{ date, entry, category? }`. Use it
 ## 5 Dec 2026 kangaroo paws
 
 - Front paws' tall flower stalks creased at the base and fell over the path (IMG_4639/4640 in `src/images/spring-2026/`). Plant healthy. Read as weather (about 65mm + repeated 45-55 km/h gusts, 20 Nov to 4 Dec) on soft stalks that all grew in one flush after the late August haircut. Do now job on the card: cut creased stalks at the base for the vase, leave leaners. When Jay reports it done: log, clear urgency/nextAction. The haircut belongs in March/April (the existing row), not August, so next year's stalks grow slower.
+
+## Product inventory (Jay, 18 Dec 2026)
+
+- Jay wants all his garden, cleaning and DIY/home maintenance products logged so future projects start from what he owns. The list is `house-jobs/products.md` in the Obsidian Claude Context folder. **Whenever the shed work comes up, remind him to photograph the products and send them**, then add them there. Any product he mentions in passing goes on the list too.
+
