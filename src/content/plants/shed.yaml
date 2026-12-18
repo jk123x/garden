@@ -1,13 +1,16 @@
 name: Shed
 type: groundcover
 location: Backyard, 1.1m x 3m, timber walls, door on the short end
-healthStatus: monitor
-health: "Cluttered: tools on the floor, old paint, bugs, no working light (the old plug-in fluoro is down and lying loose). Power point confirmed inside."
-lastAssessed: 2026-11
+healthStatus: good
+health: "18 Dec 2026: clean-out mostly done (Jay). Left: put the light up with the cable clips, and fix the swinging irrigation controller."
+lastAssessed: 2026-12
 urgency: later
-nextAction: "Shed, stage one: 1) When the Bunnings order lands (light, 5m lead, cable clips): screw the light to a ceiling batten near the door, switch end towards the door. 2) Join its cord to the extension lead, clip the lead along the top of the right wall and down to the spare socket, and leave the socket on; the switch is on the end of the light. 3) On a dry day empty everything onto a tarp, sort it (keep, elsewhere, bin, hazardous), vacuum the webs and sweep. 4) Same day: screw the loose irrigation controller back on and the NBN cable bracket on the house. Don't bin liquid paint or the old fluoro tube, they go to a drop-off. Steps on the Shed page."
+nextAction: "Put the shed light up: 1) Screw the light to a ceiling batten near the door, switch end towards the door. 2) Join its cord to the extension lead. 3) Clip the lead along the top of the right wall and down to the spare socket, a clip every 30cm, and leave the socket on. The switch is on the end of the light. Same visit: fix the irrigation controller to a backing board so it stops swinging, and photograph the products on the shelf for the inventory."
 notes: "Tracking entry, not a plant. The full clean-out plan, layout drawing, shopping list and repair steps live on the /shed page (planned 22 Nov 2026). Layout decided with Jay: he does not store much and does not want shelving units, so it is mower at the far end, long tools on the black hooks already on the right (controller) wall, ONE high plank shelf on the left wall for the bottles and anything poisonous (toddler reach), two latching tubs under the existing ledge for open fertiliser bags (he owns one black Ezy Storage tub already), hand tools on the two red rails already on the left wall. Plan revised 14 Dec 2026 from the photos. Jay then staged it: light first, clear and clean, and only then decide the layout, so the layout here is a starting suggestion and nothing beyond the light gets bought yet (he owns screws, bags and the like). Controller confirmed still loose. An NBN cable bracket on the outside of the house gets screwed back on the same day. The door looks to swing IN against the right wall in the photos (earlier note said out; not confirmed with Jay); Jay (187cm) stands comfortably inside. Photos 14 Dec 2026: there IS a double power point inside the shed (dusty weatherproof one on a stud against the black metal wall, the Rain Bird plugged into one socket). The old light is a previous owner's plug-in Arlec 18W fluoro tube on a cord, down and lying loose, not a stuck-on battery unit. Build: timber frame with open studs and ceiling battens, corrugated metal roof, pale sheet lining on the left wall with a narrow ledge shelf already there, black corrugated metal on the right, timber sheet at the back. Controller is on the right wall near the back. Jay wants a light mainly for daytime use (very dark inside) and nothing fiddly. When Jay reports the clean-out done: log it, clear urgency/nextAction, set healthStatus good, and trim the /shed page down to the 'where everything goes' reference."
 log:
+  - date: "2026-12-18"
+    entry: "Jay: the shed is mostly done. Still to do: put the light up with the clips. The irrigation controller is also still loose on its one screw. Product photos for the inventory not sent yet."
+    category: general
   - date: "2026-12-15"
     entry: "Jay ordered online from Bunnings: Mercator 60cm 18W LED batten (switch on the end cap, 1.2m cord), Click 5m white extension lead, Deta hook cable clips. Nothing fitted yet."
     category: general
