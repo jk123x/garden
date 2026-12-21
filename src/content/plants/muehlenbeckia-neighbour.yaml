@@ -55,6 +55,9 @@ tasks:
     category: feed
     completed: "2026-12"
 log:
+  - date: "2026-12-21"
+    entry: "Hosed in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Looked fine, no wilting."
+    category: water
   - date: "2026-12-07"
     entry: "December trim done on our face (Jay, all three fence vines trimmed the same session). Next pass is the January training row."
     category: prune

@@ -73,7 +73,11 @@ tasks:
     task: "Heat-day glance: on a 35°+ day, look at this run against the east and west fences. Wilting here and not there = the street tree's roots are taking the zone 1 water. Zone 1 to 20 min for that week, then back to 15. No hosing out the front"
     category: water
     heat: 35
+    completed: "2026-12-21"
 log:
+  - date: "2026-12-21"
+    entry: "Hosed in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Looked fine, no wilting."
+    category: water
   - date: "2026-12-07"
     entry: "December top shear done (Jay, all three fence vines trimmed the same session). Next pass is the January shear row."
     category: prune
