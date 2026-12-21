@@ -53,7 +53,12 @@ tasks:
     task: "Summer top-up: Richgro All Purpose, normal dose round the base, watered in. Heavy feeder in full growth, the September dose is spent by now"
     category: feed
     completed: "2026-12"
+urgency: week
+nextAction: "Check the taro's dripper: run zone 4 by hand for two minutes and watch the head at the taro. 1) A gentle drip or small spray = fine, nothing to do. 2) A solid jet, or a pool forming in seconds = the head has lost its cap: swap the body for a spare from the shed. Then check the east jasmine drippers further along are all running. Don't cut the taro's water, it likes wet feet."
 log:
+  - date: "2026-12-21"
+    entry: "Jay: ground at the taro still pretty wet in the evening after the morning run on a 38° day, while the east jasmine beside it looked quite dry. Likely shade, compost and bark holding the water; dripper check added to rule out a head that has lost its cap."
+    category: general
   - date: "2026-12-21"
     entry: "Root zone hosed in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Heat row ticked."
     category: water

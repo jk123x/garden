@@ -125,6 +125,15 @@ tasks:
     category: mulch
     completed: 2026-09
 log:
+  - date: "2026-12-21"
+    entry: "Hosed the east run in the evening ahead of the heat (Jay): soil looked quite dry beside a wet taro bed. 38° today, about 40° forecast for 22 Dec."
+    category: water
+  - date: "2026-12-21"
+    entry: "Jay has been tip pruning this run."
+    category: prune
+  - date: "2026-12-21"
+    entry: "Jay has been putting possum netting over the top to protect the regrowth on this run."
+    category: general
   - date: "2026-12-01"
     entry: "December training and cohort ties done (Jay, all three runs). December row marked done."
     category: general
