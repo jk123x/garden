@@ -197,3 +197,11 @@ Plant YAMLs have a `log` field — array of `{ date, entry, category? }`. Use it
 - Irrigation controller swings on one screw on a horizontal shed rail (lower fixing hole has no timber behind it). Fix advised: backing board. Jay could not get it off its screw 18 Dec; open.
 - Black eyed susan clump leaning over the bed edge: flop, not thirst. Passionfruit fruit damage read as possum.
 
+
+## 21 Dec 2026 heat session
+
+- 38° on 21 Dec, about 40° forecast 22 Dec, 40mm forecast 23 Dec. Jay hosed every heat-row plant the evening of 21 Dec, plus all three muehlenbeckias and the east jasmine run; all logged, heat rows ticked `2026-12-21`. He used the hose out the front by his own choice; the no-front-hose rule for what I write still stands.
+- **Possum nets are up on all three jasmine runs** (east finished, west essentially finished, 21 Dec). The one April nets-off row on star-jasmine-back covers every run; all three cohort-ties rows carry the netted-sections sentence.
+- **The front porch hanging plant is a HOYA, not string of hearts** (card renamed `hoya-front-porch.yaml`, probably 'Mathilde' or obovata, a flower settles it, don't ask). Bare runners are normal growth; only brown snap-dry ones get cut; never cut the flower spurs. It has a 35° heat row (unhook it and sit it in shade). It hangs outside but stays `indoor: true`.
+- **Westringia domes: both renovation cuts have taken.** The ground-level one is regrowing strongly, the 30cm one is stable. 20 Dec stump check done. Next is the March shaping.
+- Taro ground staying wet after a run is shade, compost and bark; Jay checked the dripper, cap on, fine. Jasmine deep-water question answered: trust the 60 min drip, hose only if soft tips are still drooping once the evening has cooled.
