@@ -1,30 +1,11 @@
 ---
 import Layout from '../layouts/layout.astro';
 
-const shopping = [
-  { id: 'light', item: 'Mercator 60cm 18W LED batten with switch, cord and plug', why: 'Model L4418TRI, Voyage II on the box. On/off switch on the end cap. The cord is only 1.2m, so it needs the extension lead below', price: '$39.90' },
-  { id: 'lead', item: 'Click 5m white extension lead', why: 'Carries power from the socket at the back to the light near the door. Loop the spare', price: '$7.43' },
-  { id: 'clips', item: 'Deta 10mm hook cable clips', why: 'Holds the light lead along the top of the wall. Nail into timber, hook facing up', price: '$5.77' },
-];
-
-const borrow = ['A shop vac, borrowed if you can', 'A tarp or old sheet for the lawn', 'Drill and timber screws', 'Bags, mask and gloves'];
-
-const steps = [
-  { id: 'light', title: 'Put the light up first', body: 'The ceiling is clear, so it can go in before anything moves. Then you do the rest with the light on. Details below.' },
-  { id: 'empty', title: 'Empty it completely onto a tarp on the lawn', body: 'Pick a dry day. Everything comes out, including the mower. Gloves, closed shoes and long sleeves, and tip pots and boxes out before you reach into them. Redbacks love a shed like this.' },
-  { id: 'sort', title: 'Sort into four piles as it comes out', body: 'Goes back in the shed. Belongs somewhere else. Bin. Hazardous: paint, old chemicals, the old fluoro tube, anything with no label.' },
-  { id: 'vac', title: 'Vacuum the webs and egg sacs, then sweep', body: 'Vacuum first, because a broom spreads the egg sacs around. Sweep up the spilt fertiliser and scatter it on a bed. Don\'t hose the floor: there is a live power point and the wall frames sit on the slab.' },
-  { id: 'controller', title: 'Screw the irrigation controller on firmly', body: 'It is loose on the wall. Details below.' },
-  { id: 'nbn', title: 'Screw the NBN cable bracket back on', body: 'Different spot, outside wall of the house, same drill. Details below.' },
-  { id: 'decide', title: 'Stand in the empty shed and decide the layout', body: 'Only the keep pile goes back in. The starting layout further down is a suggestion to react to, not the plan.' },
-  { id: 'dropoff', title: 'Take the paint and chemicals to a drop-off', body: 'Same week, so the hazardous pile does not move back in by default.' },
-];
-
 const homes = [
   { what: 'Mower', where: 'Far end, nose in against the back wall. Nothing ever sits in its path to the door.' },
   { what: 'Rake, spade, broom, long tools', where: 'The black hooks with orange tips already on the right wall, past where the open door sits.' },
   { what: 'Coil of black irrigation pipe', where: 'Hung on one of the same black hooks, off the floor.' },
-  { what: 'Eco-oil, Multiguard, PowerFeed, Eco-Seaweed, Epsom salts, weedkiller', where: 'The new high shelf on the left wall. Anything poisonous lives up here, out of a two-year-old\'s reach, not on the low ledge.' },
+  { what: 'Eco-oil, Multiguard, PowerFeed, Eco-Seaweed, Epsom salts, weedkiller', where: 'Up high on the left wall. Anything poisonous lives out of a two-year-old\'s reach, not on the low ledge.' },
   { what: 'Pots, gloves, twine, harmless bits', where: 'The low ledge already running along the left wall.' },
   { what: 'Richgro, Osmocote Native, Sudden Impact, Experts Choice, potting mix', where: 'The two latching tubs on the floor under the ledge. Open bags on a shed floor go damp and bring rodents.' },
   { what: 'Loppers, scissors, secateurs, hand fork', where: 'The two red rails already on the left wall.' },
@@ -41,69 +22,17 @@ const disposal = [
 <Layout title="Shed — Garden">
   <div class="animate-in">
     <div class="mb-10">
-      <p class="font-medium text-terra uppercase tracking-widest text-sm mb-1">One-off job</p>
-      <h1 class="text-4xl font-semibold mb-3">Shed clean-out</h1>
+      <p class="font-medium text-terra uppercase tracking-widest text-sm mb-1">Reference</p>
+      <h1 class="text-4xl font-semibold mb-3">Shed</h1>
       <p class="text-ink-soft max-w-2xl">
-        Stage one: buy a good light, put it up, then empty the shed and clean it with the light on.
-        The layout gets decided after that, standing in the empty shed. Ticks on this page are
-        remembered on this device.
+        Cleaned out and the light went up in December 2026. This page is now the reference for
+        where things live, plus how to get rid of paint and old chemicals.
       </p>
     </div>
 
     <section class="mb-12">
-      <div class="flex items-baseline justify-between gap-4 mb-4">
-        <h2 class="font-display text-2xl font-semibold">Shopping list, Bunnings</h2>
-        <p class="font-display text-xl font-semibold text-terra whitespace-nowrap">about $53</p>
-      </div>
-      <div class="bg-paper rounded-xl border border-rule divide-y divide-rule-light">
-        {shopping.map((s) => (
-          <label class="flex gap-4 items-start px-5 py-3 cursor-pointer">
-            <input type="checkbox" data-check={`buy-${s.id}`} class="mt-1.5 w-5 h-5 accent-olive shrink-0" />
-            <span class="flex-1">
-              <span class="font-semibold" data-check-label>{s.item}</span>
-              <span class="block text-sm text-ink-soft">{s.why}</span>
-            </span>
-            <span class="text-sm text-ink-soft whitespace-nowrap pt-1">{s.price}</span>
-          </label>
-        ))}
-      </div>
-      <p class="text-sm text-ink-soft mt-3">
-        Price from the Bunnings listing on 14 Dec 2026. Nothing else to buy yet: a shelf or a second
-        tub waits until the layout is decided. Have ready on the day: {borrow.join(', ').toLowerCase()}.
-      </p>
-    </section>
-
-    <section class="mb-12">
-      <h2 class="font-display text-2xl font-semibold mb-4">Clean-out day, in this order</h2>
-      <ol class="bg-paper rounded-xl border border-rule divide-y divide-rule-light">
-        {steps.map((s, i) => (
-          <li>
-            <label class="flex gap-4 items-start px-5 py-4 cursor-pointer">
-              <input type="checkbox" data-check={`step-${s.id}`} class="mt-1.5 w-5 h-5 accent-olive shrink-0" />
-              <span class="font-display text-2xl font-semibold text-terra leading-none pt-0.5 w-6 shrink-0">{i + 1}</span>
-              <span class="flex-1">
-                <span class="font-semibold" data-check-label>{s.title}</span>
-                <span class="block text-ink-soft">{s.body}</span>
-              </span>
-            </label>
-          </li>
-        ))}
-      </ol>
-    </section>
-
-    <section class="mb-12">
-      <h2 class="font-display text-2xl font-semibold mb-4">The light, the controller and the NBN bracket</h2>
-      <div class="grid md:grid-cols-3 gap-4">
-        <div class="bg-paper rounded-xl border border-rule p-5">
-          <h3 class="font-display text-xl font-semibold mb-2">The light</h3>
-          <ol class="space-y-1.5 list-decimal pl-6">
-            <li>Switch the spare socket off and brush the dust and webs off the power point. Leave the controller's plug where it is.</li>
-            <li>Screw the light's clips to a ceiling batten near the door, with the switch end towards the door so your hand finds it.</li>
-            <li>The light's own cord is 1.2m, so join it to a short extension lead. Clip the lead along the top of the right wall and down a stud to the socket, with the join up off the floor.</li>
-            <li>Plug in and leave the socket switched on for good. The switch that comes with the light is the light switch.</li>
-          </ol>
-          <p class="text-sm text-ink-soft mt-3">The old fluoro light goes out with the paint. The tube has mercury in it, so it does not go in the bin.</p>
-        </div>
+      <h2 class="font-display text-2xl font-semibold mb-4">Two small fixes</h2>
+      <div class="grid md:grid-cols-2 gap-4">
         <div class="bg-paper rounded-xl border border-rule p-5">
           <h3 class="font-display text-xl font-semibold mb-2">Irrigation controller</h3>
           <ol class="space-y-1.5 list-decimal pl-6">
@@ -125,7 +54,7 @@ const disposal = [
     </section>
 
     <section class="mb-12">
-      <h2 class="font-display text-2xl font-semibold mb-4">A starting layout, for after the clean-out</h2>
+      <h2 class="font-display text-2xl font-semibold mb-4">Where everything goes</h2>
       <div class="bg-paper rounded-xl border border-rule p-5">
         <svg viewBox="0 0 680 300" role="img" aria-labelledby="shed-plan-title" class="w-full h-auto">
           <title id="shed-plan-title">Floor plan of the shed seen from above: mower at the far end, long tools on the black hooks on the right wall past the door, tubs under the ledge and high shelf on the left wall, hand tools on the red rails</title>
@@ -196,22 +125,3 @@ const disposal = [
     </p>
   </div>
 </Layout>
-
-<script>
-  const KEY = 'shed-checks';
-  const saved: Record<string, boolean> = JSON.parse(localStorage.getItem(KEY) || '{}');
-  const paint = (box: HTMLInputElement) => {
-    const label = box.closest('label')?.querySelector('[data-check-label]');
-    label?.classList.toggle('line-through', box.checked);
-    label?.classList.toggle('text-ink-faint', box.checked);
-  };
-  document.querySelectorAll<HTMLInputElement>('[data-check]').forEach((box) => {
-    box.checked = !!saved[box.dataset.check!];
-    paint(box);
-    box.addEventListener('change', () => {
-      saved[box.dataset.check!] = box.checked;
-      localStorage.setItem(KEY, JSON.stringify(saved));
-      paint(box);
-    });
-  });
-</script>
