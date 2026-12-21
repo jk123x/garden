@@ -103,7 +103,7 @@ tasks:
       - 1
       - 2
       - 3
-    task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. tie the newest batch of runners into the remaining laundry-side gaps while they're still supple — each month's growth is a fresh chance to fill fence Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage."
+    task: "Cohort ties: one leader per wire per direction, Highlander rule. Untwine any new runner competing on an already-led wire and reroute it to bare wire or a gap; no gap in reach = snip it to 2-3 leaves as a fill lateral. tie the newest batch of runners into the remaining laundry-side gaps while they're still supple — each month's growth is a fresh chance to fill fence Pinch rule: a runner heading into bare fence is NOT pinched, lead it horizontally and let it run until it reaches the far edge of the gap, then pinch so it fills back. Pinch only shoots over already-covered fence and anything racing above the top wire. A wire's leader is never tipped until it reaches the end of its wire: pinching makes density, running makes coverage. Netted sections: pull back any tip poking through the mesh and tie it along the wire."
     category: general
     repeat: monthly
     completed: "2026-12"
@@ -125,6 +125,9 @@ tasks:
     category: mulch
     completed: 2026-09
 log:
+  - date: "2026-12-21"
+    entry: "Possum netting on the east run finished (Jay): the whole top of this run is now netted. Nets come off in April (row on the back jasmine card covers every run)."
+    category: general
   - date: "2026-12-21"
     entry: "Hosed the east run in the evening ahead of the heat (Jay): soil looked quite dry beside a wet taro bed. 38° today, about 40° forecast for 22 Dec."
     category: water
