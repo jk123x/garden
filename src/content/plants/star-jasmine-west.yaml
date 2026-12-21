@@ -66,6 +66,9 @@ tasks:
     repeat: monthly
     completed: "2026-12"
 log:
+  - date: "2026-12-21"
+    entry: "Possum netting on the west run essentially finished (Jay), maybe a tiny bit more to go up. All three runs are now netted. Nets come off in April (row on the back jasmine card covers every run)."
+    category: general
   - date: "2026-12-17"
     entry: "Possum net up along the top of the side-path run (Jay, IMG_4865/4866; my read that this is the west run, not confirmed): fine white mesh over the top two grid rows above the fence, cable-tied. Jay is about halfway through netting all the runs. Advice: tie down the big loose flaps so wind can't lift the net, otherwise leave it. No extra water needed, irrigation runs every 3 days."
     category: general
