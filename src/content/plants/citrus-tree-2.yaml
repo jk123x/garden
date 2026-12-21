@@ -24,6 +24,9 @@ photos:
     caption: April 2026 assessment
 notes: "Grapefruit — ID confirmed by Jay July 2026 (was 'unknown backyard citrus'). Fairly big tree out the back, near the deck. The pale lime-green tone compared to the orange suggests it's not getting enough nutrients — being treated with regular feeds + Epsom. Same citrus care as the others: light Experts Choice doses only (gall wasp caution), gall checks each winter/spring."
 log:
+  - date: "2026-12-21"
+    entry: "Tub hosed in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Heat row ticked."
+    category: water
   - date: "2026-12-11"
     entry: "Trace element drench done (Jay), with the orange. Response check on new growth is the 25 Jan row on the orange card."
     category: feed
@@ -101,7 +104,7 @@ tasks:
     task: "Hot-day tub check: the evening before a 32°+ day, push a finger into the tub soil. Dry 5cm down = hose the tub slowly until water runs out the bottom. Damp = leave it. A tub heats and dries far faster than the ground, so this tree feels a hot day before the other citrus do"
     category: water
     heat: 32
-    completed: "2026-12-11"
+    completed: "2026-12-21"
   - months:
       - 9
     task: "Late-winter feed: Experts Choice fruit & citrus, LIGHT dose, scattered under the outer canopy edge (not against the trunk) and watered in. Light on purpose: soft nitrogen-fed growth is exactly what gall wasps lay eggs into."

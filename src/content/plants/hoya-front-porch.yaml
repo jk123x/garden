@@ -1,0 +1,41 @@
+name: Hoya (Front Porch)
+type: succulent
+indoor: true
+location: Front porch (hanging)
+health: Good. About three times the leaf it had in April, trailing well. Leaves paler than April (sun). A few dead brown runners to snip
+healthStatus: good
+lastAssessed: 2026-12
+image: /images/plants/IMG_4964.jpg
+photos:
+  - src: /images/plants/IMG_4964.jpg
+    caption: "Much fuller, long bare runners reaching out, leaves lime in the low sun (21 Dec 2026)"
+  - src: /images/plants/IMG_0951.jpg
+    caption: "April 2026: sparse, dark green, a few bare runners"
+notes: "A hoya, NOT string of hearts (card renamed 21 Dec 2026): thick round waxy leaves with silver flecks on stiff stems. Probably Hoya 'Mathilde' or obovata, a flower settles which. Long bare runners are how it grows: it sends a leafless runner out to find something to climb and leafs it up later, so green bendy runners stay. Loop them up round the hanging wires and they leaf up faster. Brown runners that snap dry are dead and can go, cut back to the last leaf pair. Never cut the short stubby spurs along the stems: the flowers come off the same spur every year. Paler leaves mean more sun, which is fine and helps flowering; crisp brown patches mean too much. Watering: fully dry between drinks, monthly in winter, weekly in summer heat."
+tasks:
+  - months:
+      - 12
+      - 1
+      - 2
+    task: "Heat-day shade: the evening before a 35°+ day, water the pot until it drips, then unhook it and sit it on the deck against the house wall, out of the afternoon sun. Hang it back up when the heat passes. Thick hoya leaves scorch in hot direct sun and a small hanging pot dries out in a day"
+    category: water
+    heat: 35
+    completed: "2026-12-21"
+  - months:
+      - 9
+      - 10
+    task: "Runner tidy (scissors): bend each bare runner. Brown and snaps dry = dead, cut it back to the last leaf pair. Green and bendy = alive, loop it up round a hanging wire. Leave the short stubby spurs alone, the flowers come from them"
+    category: prune
+log:
+  - date: "2026-12-21"
+    entry: "Pot watered by hose in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Heat row ticked."
+    category: water
+  - date: "2026-12-21"
+    entry: "Photo check (IMG_4964): much fuller than April, long trails, leaves paler in the sun. Several bare runners, some brown and dead at the top left. ID corrected: this is a hoya, not string of hearts; card renamed."
+    category: general
+  - date: "2026-10-17"
+    entry: "Card audit 17 Oct 2026: 5 generic rows removed (watering, wiping, rotating, gnat checks, light moves, the monthly feed). Watering rule now in notes; shared jobs live on the Indoor Collection card."
+    category: general
+  - date: "2026-10-16"
+    entry: Watered with PowerFeed (October monthly feed done, whole indoor collection in one pass).
+    category: feed

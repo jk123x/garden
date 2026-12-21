@@ -7,6 +7,9 @@ health: "11 Nov 2026 (IMG_4373, IMG_4374): two rosettes by the deck and one furt
 healthStatus: good
 lastAssessed: 2026-11
 log:
+  - date: "2026-12-21"
+    entry: "Watered by hose in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Heat row ticked."
+    category: water
   - date: "2026-11-11"
     entry: "Watered and fed with half-strength PowerFeed on the soil round each rosette (Jay). Sunburn watch on the first 30° days stands."
     category: feed
@@ -62,3 +65,4 @@ tasks:
     task: "Heat check: on any forecast 35+ day, water the root zone the evening before and drape shade cloth or an old sheet over it for the afternoon. Crisp brown frond margins after a hot day mean it needed this. Drip covers normal summer days"
     category: water
     heat: 35
+    completed: "2026-12-21"

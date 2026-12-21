@@ -47,8 +47,11 @@ tasks:
     task: "Hot-day hose: the big soft leaves flag by mid-afternoon on a 32°+ day. Hose the root zone slowly in the evening. It lives off the lawn zone's overspray, which is nowhere near enough in heat"
     category: water
     heat: 32
-    completed: "2026-12-11"
+    completed: "2026-12-21"
 log:
+  - date: "2026-12-21"
+    entry: "Root zone hosed in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Heat row ticked."
+    category: water
   - date: "2026-12-11"
     entry: "Root zone hosed the evening before a 34° day (Jay)."
     category: water

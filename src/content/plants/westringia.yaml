@@ -3,10 +3,13 @@ type: shrub
 location: Front yard
 zones:
   - 1
-health: "10 Nov 2026: both domes renovated the same day. Dome 1 taken to the ground (IMG_4328/4329), a 10-15cm woody crown with a few leafy basal sprigs. Dome 2 cut to about 30cm (IMG_4330/4331), a wide radiating crown of thick clean-cut poles with plenty of low leafy twigs around it, the better of the two. Caveat: dichondra threads through this bed, so some of the low green under both is groundcover, not the shrub. Verdict on reshooting due 20 Dec."
+health: "21 Dec 2026 (Jay): the dome taken to the ground on 10 Nov is growing back strongly; the 30cm one is holding steady. Both renovation cuts have taken. Nothing to do until the March shaping. Dichondra threads through this bed: round leaf on an upright woody twig = shrub, kidney leaf on a runner = groundcover."
 healthStatus: healthy
 lastAssessed: 2026-12
 log:
+  - date: "2026-12-21"
+    entry: "Jay: the cut-to-the-ground dome has definitely started growing back heartily, the 30cm one looks stable. Stump check row marked done. Next is the March shaping."
+    category: general
   - date: "2026-12-03"
     entry: "Second can of Eco-Seaweed on both stumps (Jay). That is the last one, seaweed plan complete. Row marked done. Next is the 20 Dec stump check."
     category: feed
@@ -82,6 +85,7 @@ tasks:
     day: 20
     task: "Westringia stump check, both domes. Scratch a stub with a thumbnail: green and damp under the bark = alive, leave it. New shoots on the stubs or the basal sprigs thickening and leafing up = it has taken, keep the bark off the crown and do nothing until March. Brown and dry under the bark on every stub = the crown is finished and the sprigs are the plant; cut the dead stubs to the ground and keep the sprigs staked. Pull any grass that has come back."
     category: prune
+    completed: "2026-12"
   - months:
       - 3
     task: "Westringia stumps, March (secateurs). Shoots up: tip each new shoot back by a third so it branches, aiming at a loose dome, and cut every dead stub to its base. Stubs still bare: scratch test, brown and dry = cut to the ground and the basal sprigs are the plant. Then a light shear after each flush from here on; because a leafy skin over bare poles is what forced this cut, and shearing little and often stops it building again."
