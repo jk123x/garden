@@ -34,7 +34,7 @@ tasks:
     task: "Heat-day deep water: on a 35°+ day, or when the big leaves are drooping by mid-morning, run the hose slowly on the root zone for a couple of minutes on top of the drip. Afternoon droop alone is normal, it recovers overnight."
     category: water
     heat: 35
-    completed: "2026-12-21"
+    completed: "2026-12-28"
   - months:
       - 6
       - 7
@@ -54,6 +54,9 @@ tasks:
     category: feed
     completed: "2026-12"
 log:
+  - date: "2026-12-28"
+    entry: "Root zone hosed in the evening ahead of the heat (Jay, heat round confirmed 30 Dec): 34° on 28 Dec, 39° forecast for 29 Dec. Heat row ticked."
+    category: water
   - date: "2026-12-21"
     entry: "Jay checked the taro's dripper: cap on, head looks fine. The wet ground is shade, compost and bark holding water. Dripper check closed."
     category: general

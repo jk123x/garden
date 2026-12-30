@@ -7,6 +7,9 @@ health: "11 Nov 2026 (IMG_4373, IMG_4374): two rosettes by the deck and one furt
 healthStatus: good
 lastAssessed: 2026-11
 log:
+  - date: "2026-12-28"
+    entry: "Watered in the evening ahead of the heat (Jay, heat round confirmed 30 Dec): 34° on 28 Dec, 39° forecast for 29 Dec. Heat row ticked."
+    category: water
   - date: "2026-12-21"
     entry: "Watered by hose in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Heat row ticked."
     category: water
@@ -65,4 +68,4 @@ tasks:
     task: "Heat check: on any forecast 35+ day, water the root zone the evening before and drape shade cloth or an old sheet over it for the afternoon. Crisp brown frond margins after a hot day mean it needed this. Drip covers normal summer days"
     category: water
     heat: 35
-    completed: "2026-12-21"
+    completed: "2026-12-28"

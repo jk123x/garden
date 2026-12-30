@@ -17,7 +17,7 @@ tasks:
     task: "Hot-day hose: the evening before a 32°+ day, hose the soil under the strawberry leaves until it is wet a finger deep. Keep the water off the fruit, because wet berries rot. Shallow roots and ripening fruit cook first in heat, and the drip run alone does not carry them through it"
     category: water
     heat: 32
-    completed: "2026-12-21"
+    completed: "2026-12-28"
   - months:
       - 3
     task: "Autumn feed: Richgro All Purpose, normal dose scattered between the plants and watered in. Autumn is when next spring's crowns build, so this is the feed that sets the crop."
@@ -54,6 +54,9 @@ tasks:
     task: "Runner sort (scissors): 1) each runner keeps its first plantlet, press it onto bare soil so it roots, snip the stem beyond it. 2) Runners crossing the path = cut off at the mother. 3) Pull the tired old mothers (woody crown, small leaves, poor fruit this season), the daughters replace them. Letting them run is the renewal plan, so this sort is what keeps the patch from becoming a mat 4) Any runner that has crept under the dusty miller's outer leaves = cut at the mother, it will never fruit in that shade."
     category: prune
 log:
+  - date: "2026-12-28"
+    entry: "Hosed the soil under the plants in the evening ahead of the heat (Jay, heat round confirmed 30 Dec): 34° on 28 Dec, 39° forecast for 29 Dec. Heat row ticked."
+    category: water
   - date: "2026-12-21"
     entry: "Hosed the soil under the plants in the evening ahead of the heat (Jay): 38° today, about 40° forecast for 22 Dec. Heat row ticked."
     category: water
