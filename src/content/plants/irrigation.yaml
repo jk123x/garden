@@ -84,6 +84,9 @@ tasks:
     task: "Turn the drip system OFF: once May rain is regular, close the one tap fully and set the controller to off, not paused. A tap left weeping through winter is what rots crowns in the flower beds. Rain covers everything until the spring turn-on."
     category: water
 log:
+  - date: "2026-12-30"
+    entry: "Jay got the controller's dongle working, so the schedule can now be changed from his phone instead of at the shed."
+    category: general
   - date: "2026-12-18"
     entry: "Jay set the controller to every 2 days, first run Sat 19 Dec. This is the summer step-up (under 10mm in the previous fortnight, 36-38° forecast for 21-22 Dec). Run times unchanged. Stays on every 2 days until April; the Jan-Feb summer frequency row is marked done."
     category: general
